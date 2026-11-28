@@ -1626,6 +1626,25 @@
         "feed": "6b0b1ad86deb644351cb498c",
         "story": "6b0b1ae364285fb337281d20"
       }
+    },
+    {
+      "id": "andernach-befragung-oestliche-altstadt-2026-12-23",
+      "quelle": "Stadt Andernach (Blick aktuell), Antenne Koblenz",
+      "url": "https://www.blick-aktuell.de/Andernach/Stadt-Andernach-laedt-zur-Befragung-fuer-Entwicklung-der-Oestlichen-Altstadt-2026-682906.html",
+      "postedAt": "2026-11-28T20:10:43+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-23-andernach-befragung-oestliche-altstadt.png",
+        "public/social/2026-12-23-andernach-befragung-oestliche-altstadt-2.png",
+        "public/social/2026-12-23-andernach-befragung-oestliche-altstadt-3.png",
+        "public/social/2026-12-23-andernach-befragung-oestliche-altstadt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-altstadt-gasse.jpg",
+        "urheber": "Asif Masimov masimovasif.net",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_Gasse.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1634,6 +1653,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 20
+    "2026-11-28": 21
   }
 }
