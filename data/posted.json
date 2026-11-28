@@ -1437,6 +1437,10 @@
         "urheber": "Tohma",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Bahnhof.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ad34d0f9559e0ce1475ec",
+        "story": "6b0ad358b8ec87c6cec89677"
       }
     },
     {
@@ -1456,6 +1460,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Unkel_036.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ad362b793a21e71e654ca",
+        "story": "6b0ad36cc6d7f1e72244c274"
       }
     },
     {
@@ -1475,6 +1483,10 @@
         "urheber": "Garry Knight from London, England",
         "lizenz": "CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Where_There%27s_Brass_(photo_by_Garry_Knight).jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ad3768e7dd71de78f2fa0",
+        "story": "6b0ad381b793a21e71e65f75"
       }
     }
   ],
