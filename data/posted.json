@@ -1534,6 +1534,25 @@
         "feed": "6b0ae133be536564e4363861",
         "story": "6b0ae13ebe536564e4363af0"
       }
+    },
+    {
+      "id": "koblenz-stadtbibliothek-buecherflohmarkt-2026-12-05",
+      "quelle": "Antenne Koblenz / Stadtbibliothek Koblenz",
+      "url": "https://antenne-koblenz.de/buecher-stoebern-weihnachten-basteln-was-am-5-dezember-in-der-stadtbibliothek-laeuft/",
+      "postedAt": "2026-11-28T16:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-koblenz-stadtbibliothek-buecherflohmarkt.png",
+        "public/social/2026-11-28-koblenz-stadtbibliothek-buecherflohmarkt-2.png",
+        "public/social/2026-11-28-koblenz-stadtbibliothek-buecherflohmarkt-3.png",
+        "public/social/2026-11-28-koblenz-stadtbibliothek-buecherflohmarkt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/buecherregal-antiquarisch.jpg",
+        "urheber": "Annie Spratt",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Antique_books_and_encyclopedias_(Unsplash).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1542,6 +1561,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 16
+    "2026-11-28": 17
   }
 }
