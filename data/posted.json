@@ -1562,7 +1562,7 @@
       "id": "neuwied-stadtgalerie-grosses-kino-kinoplakate-2026",
       "quelle": "Stadt Neuwied / news-koblenz.de",
       "url": "https://news-koblenz.de/grosses-kino-in-der-stadtgalerie-mennonitenkirche_57539.html",
-      "postedAt": "2026-11-28T17:30:00+01:00",
+      "postedAt": "2026-11-28T17:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-11-29-neuwied-grosses-kino-stadtgalerie.png",
@@ -1575,6 +1575,10 @@
         "urheber": "Thomas Hummel",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Mennonitenkirche_(Neuwied)_07.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0afd3ac2294c5dfcdc1f82",
+        "story": "6b0afd4587a1e2d7ec764543"
       }
     }
   ],
