@@ -1419,6 +1419,63 @@
         "feed": "6b0ac5828e7dd71de7889275",
         "story": "6b0ac58db793a21e71dfd72d"
       }
+    },
+    {
+      "id": "neuwied-krimi-stadtfuehrung-2026-11-29",
+      "quelle": "Tourist-Information Neuwied / NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/178368-neuwieds-dunklen-geheimnissen-auf-der-spur--stadtfuehrung-zu-historischen-verbrechensschauplaetzen",
+      "postedAt": "2026-11-28T14:45:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-neuwied-krimi-stadtfuehrung.png",
+        "public/social/2026-11-28-neuwied-krimi-stadtfuehrung-2.png",
+        "public/social/2026-11-28-neuwied-krimi-stadtfuehrung-3.png",
+        "public/social/2026-11-28-neuwied-krimi-stadtfuehrung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-bahnhof.jpg",
+        "urheber": "Tohma",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Bahnhof.jpg"
+      }
+    },
+    {
+      "id": "unkel-nikolausmarkt-2026-12-04",
+      "quelle": "Kunstverein Unkel am Rhein / NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/178813-unkeler-nikolausmarkt--vorweihnachtliche-atmosphaere-und-kreative-angebote",
+      "postedAt": "2026-11-28T14:45:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-unkel-nikolausmarkt.png",
+        "public/social/2026-11-28-unkel-nikolausmarkt-2.png",
+        "public/social/2026-11-28-unkel-nikolausmarkt-3.png",
+        "public/social/2026-11-28-unkel-nikolausmarkt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/unkel-rhein-luftbild.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Unkel_036.jpg"
+      }
+    },
+    {
+      "id": "leubsdorf-when-christmas-swings-2026-12-05",
+      "quelle": "Musikzug der Feuerwehr Leubsdorf / NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/178808--when-christmas-swings----musikzug-der-feuerwehr-leubsdorf-laedt-zu-festlichen-konzerten-ein",
+      "postedAt": "2026-11-28T14:45:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-leubsdorf-when-christmas-swings.png",
+        "public/social/2026-11-28-leubsdorf-when-christmas-swings-2.png",
+        "public/social/2026-11-28-leubsdorf-when-christmas-swings-3.png",
+        "public/social/2026-11-28-leubsdorf-when-christmas-swings-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/blechblas-instrumente.jpg",
+        "urheber": "Garry Knight from London, England",
+        "lizenz": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Where_There%27s_Brass_(photo_by_Garry_Knight).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1427,6 +1484,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 11
+    "2026-11-28": 14
   }
 }
