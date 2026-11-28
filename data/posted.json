@@ -1539,7 +1539,7 @@
       "id": "koblenz-stadtbibliothek-buecherflohmarkt-2026-12-05",
       "quelle": "Antenne Koblenz / Stadtbibliothek Koblenz",
       "url": "https://antenne-koblenz.de/buecher-stoebern-weihnachten-basteln-was-am-5-dezember-in-der-stadtbibliothek-laeuft/",
-      "postedAt": "2026-11-28T16:30:00+01:00",
+      "postedAt": "2026-11-28T16:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-11-28-koblenz-stadtbibliothek-buecherflohmarkt.png",
@@ -1552,6 +1552,10 @@
         "urheber": "Annie Spratt",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:Antique_books_and_encyclopedias_(Unsplash).jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0aef36b8ec87c6ced53ae7",
+        "story": "6b0aef418e7dd71de79bc892"
       }
     }
   ],
