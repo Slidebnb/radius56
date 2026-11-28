@@ -1506,6 +1506,10 @@
         "urheber": "ChillingGrizzly",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Plaidt.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ae11ec6d7f1e7224ae12b",
+        "story": "6b0ae128b793a21e71ec89c1"
       }
     },
     {
@@ -1525,6 +1529,10 @@
         "urheber": "Matti Blume",
         "lizenz": "CC BY 2.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Oberraden.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ae133be536564e4363861",
+        "story": "6b0ae13ebe536564e4363af0"
       }
     }
   ],
