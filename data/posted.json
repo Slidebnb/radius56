@@ -1488,6 +1488,44 @@
         "feed": "6b0ad3768e7dd71de78f2fa0",
         "story": "6b0ad381b793a21e71e65f75"
       }
+    },
+    {
+      "id": "pdko-6399714-wohnhausbrand-plaidt",
+      "quelle": "Polizeidirektion Koblenz / PI Andernach",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6399714",
+      "postedAt": "2026-11-28T15:11:12+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-plaidt-garagenbrand-wohnhaus.png",
+        "public/social/2026-11-28-plaidt-garagenbrand-wohnhaus-2.png",
+        "public/social/2026-11-28-plaidt-garagenbrand-wohnhaus-3.png",
+        "public/social/2026-11-28-plaidt-garagenbrand-wohnhaus-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/plaidt-panorama.jpg",
+        "urheber": "ChillingGrizzly",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Plaidt.jpg"
+      }
+    },
+    {
+      "id": "pdnr-6399719-unfall-oberraden-l266-l265",
+      "quelle": "Polizeidirektion Neuwied/Rhein",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6399719",
+      "postedAt": "2026-11-28T15:11:12+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-28-oberraden-unfall-vier-verletzte.png",
+        "public/social/2026-11-28-oberraden-unfall-vier-verletzte-2.png",
+        "public/social/2026-11-28-oberraden-unfall-vier-verletzte-3.png",
+        "public/social/2026-11-28-oberraden-unfall-vier-verletzte-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/oberraden-ansicht.jpg",
+        "urheber": "Matti Blume",
+        "lizenz": "CC BY 2.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Oberraden.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1496,6 +1534,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 14
+    "2026-11-28": 16
   }
 }
