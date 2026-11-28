@@ -1580,6 +1580,44 @@
         "feed": "6b0afd3ac2294c5dfcdc1f82",
         "story": "6b0afd4587a1e2d7ec764543"
       }
+    },
+    {
+      "id": "montabaur-weihnachtszauber-verkaufsoffen-2026-11-29",
+      "quelle": "WW-Kurier / Montabaur live",
+      "url": "https://www.ww-kurier.de/artikel/178895-eroeffnung--weihnachtszauber--und-empfang-der-sparkasse-westerwald-sieg-in-montabaur",
+      "postedAt": "2026-11-28T19:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-montabaur-weihnachtszauber.png",
+        "public/social/2026-11-29-montabaur-weihnachtszauber-2.png",
+        "public/social/2026-11-29-montabaur-weihnachtszauber-3.png",
+        "public/social/2026-11-29-montabaur-weihnachtszauber-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/montabaur-altstadt-fachwerk.jpg",
+        "urheber": "LoKiLeCh",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hinterer_Rebstock_Montabaur_2.jpg"
+      }
+    },
+    {
+      "id": "lahnstein-nikolaus-krimitour-2026-12-05",
+      "quelle": "Stadt Lahnstein / news-koblenz.de",
+      "url": "https://news-koblenz.de/tatort-lahnstein-auf-verbrecherjagd-in-der-adventszeit_57423.html",
+      "postedAt": "2026-11-28T19:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-05-lahnstein-nikolaus-krimitour.png",
+        "public/social/2026-12-05-lahnstein-nikolaus-krimitour-2.png",
+        "public/social/2026-12-05-lahnstein-nikolaus-krimitour-3.png",
+        "public/social/2026-12-05-lahnstein-nikolaus-krimitour-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/lahnstein-altes-rathaus.jpg",
+        "urheber": "Uwe Barghaan",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1588,6 +1626,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 18
+    "2026-11-28": 20
   }
 }
