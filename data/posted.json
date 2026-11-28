@@ -1598,6 +1598,10 @@
         "urheber": "LoKiLeCh",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Hinterer_Rebstock_Montabaur_2.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0b1ac11a50ad4050583ebf",
+        "story": "6b0b1acdc2c05b6cf48fb385"
       }
     },
     {
@@ -1617,6 +1621,10 @@
         "urheber": "Uwe Barghaan",
         "lizenz": "CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0b1ad86deb644351cb498c",
+        "story": "6b0b1ae364285fb337281d20"
       }
     }
   ],
