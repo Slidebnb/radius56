@@ -1557,6 +1557,25 @@
         "feed": "6b0aef36b8ec87c6ced53ae7",
         "story": "6b0aef418e7dd71de79bc892"
       }
+    },
+    {
+      "id": "neuwied-stadtgalerie-grosses-kino-kinoplakate-2026",
+      "quelle": "Stadt Neuwied / news-koblenz.de",
+      "url": "https://news-koblenz.de/grosses-kino-in-der-stadtgalerie-mennonitenkirche_57539.html",
+      "postedAt": "2026-11-28T17:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-neuwied-grosses-kino-stadtgalerie.png",
+        "public/social/2026-11-29-neuwied-grosses-kino-stadtgalerie-2.png",
+        "public/social/2026-11-29-neuwied-grosses-kino-stadtgalerie-3.png",
+        "public/social/2026-11-29-neuwied-grosses-kino-stadtgalerie-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-mennonitenkirche.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Mennonitenkirche_(Neuwied)_07.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1565,6 +1584,6 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 17
+    "2026-11-28": 18
   }
 }
