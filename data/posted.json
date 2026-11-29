@@ -1947,6 +1947,10 @@
         "urheber": "Leit",
         "lizenz": "Public domain",
         "url": "https://commons.wikimedia.org/wiki/File:Kleinmaischeid_Kirche.JPG"
+      },
+      "bufferIds": {
+        "feed": "6b0c4ebdf3fb62025647c667",
+        "story": "6b0c4ec87409e3e8628f9696"
       }
     },
     {
@@ -1966,6 +1970,10 @@
         "urheber": "tohma (Photo), Olaf Höhnen (Well)",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Roentgen-Museum_Neuwied.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0c4ed17409e3e8628fa3ff",
+        "story": "6b0c4edc29c771e720b8f7e5"
       }
     }
   ],
