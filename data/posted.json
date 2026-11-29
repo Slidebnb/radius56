@@ -1854,6 +1854,10 @@
         "urheber": "Chris06",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:St._Medardus_(Bendorf)2.JPG"
+      },
+      "bufferIds": {
+        "feed": "6b0c1661ddde5ee10f23fb75",
+        "story": "6b0c16707efd61abd3353fe1"
       }
     },
     {
@@ -1873,6 +1877,10 @@
         "urheber": "Raimond Spekking",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_H%C3%B6nningen-075716.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0c1679d3271b9fa21a2ed2",
+        "story": "6b0c1684ddde5ee10f241453"
       }
     }
   ],
