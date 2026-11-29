@@ -1695,6 +1695,46 @@
         "feed": "6b0bde80c7ca1e95efb69e48",
         "story": "6b0bde8a16ff01c0e50bac34"
       }
+    },
+    {
+      "id": "koblenz-repair-cafe-hochschule-2026-12-03",
+      "quelle": "Antenne Koblenz",
+      "url": "https://antenne-koblenz.de/reparieren-statt-wegwerfen-was-sich-im-koblenzer-repair-cafe-gerade-tut/",
+      "postedAt": "2026-11-29T10:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-koblenz-repair-cafe-2026-12-03.png",
+        "public/social/2026-11-29-koblenz-repair-cafe-2026-12-03-2.png",
+        "public/social/2026-11-29-koblenz-repair-cafe-2026-12-03-3.png",
+        "public/social/2026-11-29-koblenz-repair-cafe-2026-12-03-4.png",
+        "public/social/2026-11-29-koblenz-repair-cafe-2026-12-03-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/loetpistole-werkzeug.jpg",
+        "urheber": "VANOCE2022",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:TRAFOPAJKA_20260102_142243.jpg"
+      }
+    },
+    {
+      "id": "lahnstein-advent-buergerturm-pulverturm-2026-11-29",
+      "quelle": "Antenne Koblenz, News Koblenz",
+      "url": "https://antenne-koblenz.de/adventliches-treiben-am-buergerturm-lahnstein-wird-weihnachtlich/",
+      "postedAt": "2026-11-29T10:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-lahnstein-advent-buergerturm-pulverturm.png",
+        "public/social/2026-11-29-lahnstein-advent-buergerturm-pulverturm-2.png",
+        "public/social/2026-11-29-lahnstein-advent-buergerturm-pulverturm-3.png",
+        "public/social/2026-11-29-lahnstein-advent-buergerturm-pulverturm-4.png",
+        "public/social/2026-11-29-lahnstein-advent-buergerturm-pulverturm-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/lahnstein-altes-rathaus.jpg",
+        "urheber": "Uwe Barghaan",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1704,6 +1744,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 2
+    "2026-11-29": 4
   }
 }
