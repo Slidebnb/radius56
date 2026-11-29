@@ -1714,6 +1714,10 @@
         "urheber": "VANOCE2022",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:TRAFOPAJKA_20260102_142243.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0bec91ddde5ee10f11003b",
+        "story": "6b0bec9c6bb6589bea5ff4f3"
       }
     },
     {
@@ -1734,6 +1738,10 @@
         "urheber": "Uwe Barghaan",
         "lizenz": "CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0bec7cd3271b9fa206626c",
+        "story": "6b0bec87d3271b9fa20665e2"
       }
     }
   ],
