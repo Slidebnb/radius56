@@ -1929,6 +1929,44 @@
         "feed": "6b0c32c2fdca5b4894d40aed",
         "story": "6b0c32cdccd8867028fdfa31"
       }
+    },
+    {
+      "id": "pdnr-6400019-kleinmaischeid-unfallflucht-k117",
+      "quelle": "Polizeidirektion Neuwied/Rhein / PI Straßenhaus",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6400019",
+      "postedAt": "2026-11-29T17:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-kleinmaischeid-unfallflucht-k117.png",
+        "public/social/2026-11-29-kleinmaischeid-unfallflucht-k117-2.png",
+        "public/social/2026-11-29-kleinmaischeid-unfallflucht-k117-3.png",
+        "public/social/2026-11-29-kleinmaischeid-unfallflucht-k117-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kleinmaischeid-kirche.jpg",
+        "urheber": "Leit",
+        "lizenz": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Kleinmaischeid_Kirche.JPG"
+      }
+    },
+    {
+      "id": "neuwied-roentgen-museum-weihnachtskonzert-niess-2026-12-05",
+      "quelle": "Roentgen-Museum / Kreis Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/178935-festlicher-klangzauber--weihnachtskonzert-mit-literarischem-flair-im-roentgen-museum",
+      "postedAt": "2026-11-29T17:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-roentgen-museum-weihnachtskonzert-niess.png",
+        "public/social/2026-11-29-roentgen-museum-weihnachtskonzert-niess-2.png",
+        "public/social/2026-11-29-roentgen-museum-weihnachtskonzert-niess-3.png",
+        "public/social/2026-11-29-roentgen-museum-weihnachtskonzert-niess-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-roentgen-museum.jpg",
+        "urheber": "tohma (Photo), Olaf Höhnen (Well)",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Roentgen-Museum_Neuwied.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1938,6 +1976,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 12
+    "2026-11-29": 14
   }
 }
