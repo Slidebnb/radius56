@@ -1882,6 +1882,26 @@
         "feed": "6b0c1679d3271b9fa21a2ed2",
         "story": "6b0c1684ddde5ee10f241453"
       }
+    },
+    {
+      "id": "mayen-weihnachtszauber-2026-11-27-bis-12-23",
+      "quelle": "Stadt Mayen / MY-Gemeinschaft (via Blick aktuell)",
+      "url": "https://www.blick-aktuell.de/Mayen/Mayener-Weihnachtszauber-2026-680750.html",
+      "postedAt": "2026-11-29T14:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-mayen-weihnachtszauber.png",
+        "public/social/2026-11-29-mayen-weihnachtszauber-2.png",
+        "public/social/2026-11-29-mayen-weihnachtszauber-3.png",
+        "public/social/2026-11-29-mayen-weihnachtszauber-4.png",
+        "public/social/2026-11-29-mayen-weihnachtszauber-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/mayen-genovevaburg.jpg",
+        "urheber": "onnola",
+        "lizenz": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Genovevaburg_05.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1891,6 +1911,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 10
+    "2026-11-29": 11
   }
 }
