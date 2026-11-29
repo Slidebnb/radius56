@@ -1672,6 +1672,25 @@
         "feed": "6b0bb3f464285fb33764d493",
         "story": "6b0bb3ff6deb6443510831d5"
       }
+    },
+    {
+      "id": "neuwied-theater-zwischen-uns-ist-krieg-2026-12-04",
+      "quelle": "NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/178703-jugenddrama--zwischen-uns-ist-krieg--gastiert-in-neuwied",
+      "postedAt": "2026-11-29T09:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-neuwied-theater-zwischen-uns-ist-krieg.png",
+        "public/social/2026-11-29-neuwied-theater-zwischen-uns-ist-krieg-2.png",
+        "public/social/2026-11-29-neuwied-theater-zwischen-uns-ist-krieg-3.png",
+        "public/social/2026-11-29-neuwied-theater-zwischen-uns-ist-krieg-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kinosaal-vorhang.jpg",
+        "urheber": "Back ache",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Alhambra_Cinema_Keswick_main_auditorium.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1681,6 +1700,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 1
+    "2026-11-29": 2
   }
 }
