@@ -1999,6 +1999,26 @@
         "feed": "6b0c5d767409e3e862974196",
         "story": "6b0c5d8129c771e720c02423"
       }
+    },
+    {
+      "id": "wochenrueckblick-2026-w48",
+      "quelle": "Radius56-Meldungen KW 48 (Stadt Koblenz, LBM, VRM, Stadt Neuwied u. a.)",
+      "url": "",
+      "postedAt": "2026-11-29T19:20:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-wochenrueckblick-kw48.png",
+        "public/social/2026-11-29-wochenrueckblick-kw48-2.png",
+        "public/social/2026-11-29-wochenrueckblick-kw48-3.png",
+        "public/social/2026-11-29-wochenrueckblick-kw48-4.png",
+        "public/social/2026-11-29-wochenrueckblick-kw48-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/pfaffendorfer-bruecke-koblenz-2014.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2008,6 +2028,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 15
+    "2026-11-29": 16
   }
 }
