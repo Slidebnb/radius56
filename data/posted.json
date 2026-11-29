@@ -1836,6 +1836,44 @@
         "feed": "6b0bfcf4ddde5ee10f182618",
         "story": "6b0bfcfeddde5ee10f182810"
       }
+    },
+    {
+      "id": "pdko-6399784-bendorf-unfallflucht-bahnhofstrasse",
+      "quelle": "Polizeidirektion Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6399784",
+      "postedAt": "2026-11-29T13:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-bendorf-unfallflucht-bahnhofstrasse.png",
+        "public/social/2026-11-29-bendorf-unfallflucht-bahnhofstrasse-2.png",
+        "public/social/2026-11-29-bendorf-unfallflucht-bahnhofstrasse-3.png",
+        "public/social/2026-11-29-bendorf-unfallflucht-bahnhofstrasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bendorf-st-medardus.jpg",
+        "urheber": "Chris06",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Medardus_(Bendorf)2.JPG"
+      }
+    },
+    {
+      "id": "bad-hoenningen-adventszauber-2026-11-29",
+      "quelle": "Antenne Koblenz",
+      "url": "https://antenne-koblenz.de/adventszauber-in-bad-hoenningen-drei-tage-lichter-musik-und-handwerk/",
+      "postedAt": "2026-11-29T13:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-bad-hoenningen-adventszauber.png",
+        "public/social/2026-11-29-bad-hoenningen-adventszauber-2.png",
+        "public/social/2026-11-29-bad-hoenningen-adventszauber-3.png",
+        "public/social/2026-11-29-bad-hoenningen-adventszauber-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bad-hoenningen-rathaus.jpg",
+        "urheber": "Raimond Spekking",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_H%C3%B6nningen-075716.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1845,6 +1883,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 8
+    "2026-11-29": 10
   }
 }
