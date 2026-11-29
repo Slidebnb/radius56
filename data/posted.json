@@ -1994,7 +1994,11 @@
         "lizenz": "eigen",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b0c5d767409e3e862974196",
+        "story": "6b0c5d8129c771e720c02423"
+      }
     }
   ],
   "feedCount": {
