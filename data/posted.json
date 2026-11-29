@@ -1649,6 +1649,25 @@
         "feed": "6b0b2747c2c05b6cf4951015",
         "story": "6b0b27531a50ad40505db7e9"
       }
+    },
+    {
+      "id": "hoehr-grenzhausen-hillscheid-weihnachtskonzert-2026-12-06",
+      "quelle": "Musikverein Hillscheid / WW-Kurier",
+      "url": "https://www.ww-kurier.de/artikel/178907-hoehr-grenzhausen--musikverein-hillscheid-verzaubert-am-6--dezember-mit-weihnachtsklaengen",
+      "postedAt": "2026-11-29T06:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-hillscheid-weihnachtskonzert.png",
+        "public/social/2026-11-29-hillscheid-weihnachtskonzert-2.png",
+        "public/social/2026-11-29-hillscheid-weihnachtskonzert-3.png",
+        "public/social/2026-11-29-hillscheid-weihnachtskonzert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/blechblas-instrumente.jpg",
+        "urheber": "Garry Knight from London, England",
+        "lizenz": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Where_There%27s_Brass_(photo_by_Garry_Knight).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1657,6 +1676,7 @@
     "2026-11-26": 16,
     "2026-11-27": 18,
     "2026-11-23": 1,
-    "2026-11-28": 21
+    "2026-11-28": 21,
+    "2026-11-29": 1
   }
 }
