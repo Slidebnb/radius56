@@ -1906,6 +1906,25 @@
         "feed": "6b0c246eb0c89c1e602f8b64",
         "story": "6b0c2479c0909a51061cf978"
       }
+    },
+    {
+      "id": "koblenz-koju-weihnachtskonzert-2026-12-06",
+      "quelle": "Romantischer Rhein / Koblenzer Jugendtheater",
+      "url": "https://www.romantischer-rhein.de/e-koju-weihnachtskonzert",
+      "postedAt": "2026-11-29T15:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-koblenz-koju-weihnachtskonzert.png",
+        "public/social/2026-11-29-koblenz-koju-weihnachtskonzert-2.png",
+        "public/social/2026-11-29-koblenz-koju-weihnachtskonzert-3.png",
+        "public/social/2026-11-29-koblenz-koju-weihnachtskonzert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-kulturfabrik.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Kulturfabrik_Koblenz.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -1915,6 +1934,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 11
+    "2026-11-29": 12
   }
 }
