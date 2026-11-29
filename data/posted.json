@@ -1975,6 +1975,26 @@
         "feed": "6b0c4ed17409e3e8628fa3ff",
         "story": "6b0c4edc29c771e720b8f7e5"
       }
+    },
+    {
+      "id": "neuwied-tafel-spendenaktion-advent-2026",
+      "quelle": "Tafel Neuwied (via NR-Kurier, Lebendiges Neuwied)",
+      "url": "https://www.nr-kurier.de/artikel/178945-tafel-neuwied-sammelt-rund-80-kisten-mit-spenden-zum-advent",
+      "postedAt": "2026-11-29T18:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-29-tafel-neuwied-spendenaktion-advent.png",
+        "public/social/2026-11-29-tafel-neuwied-spendenaktion-advent-2.png",
+        "public/social/2026-11-29-tafel-neuwied-spendenaktion-advent-3.png",
+        "public/social/2026-11-29-tafel-neuwied-spendenaktion-advent-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-lebensmittelspenden-kisten.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "eigen",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -1984,6 +2004,6 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 14
+    "2026-11-29": 15
   }
 }
