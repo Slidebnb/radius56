@@ -2070,6 +2070,26 @@
         "feed": "6b0d21f829c771e72019d059",
         "story": "6b0d2203fdca5b489442683c"
       }
+    },
+    {
+      "id": "koblenz-karriereberatung-frauen-2026-12-02",
+      "quelle": "Beratungsstelle Frau & Beruf / Gleichstellungsstelle Stadt Koblenz (via News Koblenz)",
+      "url": "https://news-koblenz.de/kostenfreie-einzeltermine-fuer-karriere-und-laufbahnberatung-fuer-frauen-am-2-dezember_57505.html",
+      "postedAt": "2026-11-30T09:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-koblenz-karriereberatung-frauen.png",
+        "public/social/2026-12-02-koblenz-karriereberatung-frauen-2.png",
+        "public/social/2026-12-02-koblenz-karriereberatung-frauen-3.png",
+        "public/social/2026-12-02-koblenz-karriereberatung-frauen-4.png",
+        "public/social/2026-12-02-koblenz-karriereberatung-frauen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-rathaus-portal-nacht.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Jesuitenplatz_(Koblenz)_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2080,6 +2100,6 @@
     "2026-11-23": 1,
     "2026-11-28": 21,
     "2026-11-29": 16,
-    "2026-11-30": 2
+    "2026-11-30": 3
   }
 }
