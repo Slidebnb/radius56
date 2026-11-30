@@ -2141,6 +2141,25 @@
         "feed": "6b0d4bcce350c670c706bf40",
         "story": "6b0d4bd7e350c670c706c351"
       }
+    },
+    {
+      "id": "neuwied-big-house-jugendflohmarkt-2026-12-04",
+      "quelle": "Stadt Neuwied / Jugendzentrum Big House (via Lebendiges Neuwied)",
+      "url": "https://lebendiges-neuwied.de/Schedule-show-Alte-Schaetze-suchen-neue-Besitzer-event-1316.html",
+      "postedAt": "2026-11-30T12:14:34+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-neuwied-big-house-flohmarkt.png",
+        "public/social/2026-12-04-neuwied-big-house-flohmarkt-2.png",
+        "public/social/2026-12-04-neuwied-big-house-flohmarkt-3.png",
+        "public/social/2026-12-04-neuwied-big-house-flohmarkt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/flohmarkt-trodel-tisch.jpg",
+        "urheber": "Continentaleurope",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Birgu_flea_market_03.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2151,6 +2170,6 @@
     "2026-11-23": 1,
     "2026-11-28": 21,
     "2026-11-29": 16,
-    "2026-11-30": 5
+    "2026-11-30": 6
   }
 }
