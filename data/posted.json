@@ -2094,6 +2094,45 @@
         "feed": "6b0d3011c1f25bc86531dfd9",
         "story": "6b0d301cc1f25bc86531e523"
       }
+    },
+    {
+      "id": "neuwied-zoo-wunschzettel-advent-2026",
+      "quelle": "Zoo Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/178966-tierische-wuensche--weihnachtsfreude-fuer-den-zoo-neuwied",
+      "postedAt": "2026-11-30T11:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-11-30-zoo-neuwied-wunschzettel.png",
+        "public/social/2026-11-30-zoo-neuwied-wunschzettel-2.png",
+        "public/social/2026-11-30-zoo-neuwied-wunschzettel-3.png",
+        "public/social/2026-11-30-zoo-neuwied-wunschzettel-4.png",
+        "public/social/2026-11-30-zoo-neuwied-wunschzettel-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/steinkauz-nische.jpg",
+        "urheber": "Hobbyfotowiki",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Little_owl_(Athene_noctua),.jpg"
+      }
+    },
+    {
+      "id": "linz-first-friday-2026-12-04",
+      "quelle": "Pressemitteilung via NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/178931-line-dance-und-weihnachtszauber--linz-feiert-den-letzten-first-friday",
+      "postedAt": "2026-11-30T11:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-linz-first-friday.png",
+        "public/social/2026-12-04-linz-first-friday-2.png",
+        "public/social/2026-12-04-linz-first-friday-3.png",
+        "public/social/2026-12-04-linz-first-friday-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/linz-rathaus-winter.jpg",
+        "urheber": "Image-Improver Bonn",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Linz_am_Rhein_Marktplatz_14_Rathaus.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2104,6 +2143,6 @@
     "2026-11-23": 1,
     "2026-11-28": 21,
     "2026-11-29": 16,
-    "2026-11-30": 3
+    "2026-11-30": 5
   }
 }
