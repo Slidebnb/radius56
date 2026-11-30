@@ -2028,7 +2028,7 @@
       "id": "pdko-6400074-koblenz-pkw-auf-bahngleis-horchheim",
       "quelle": "Polizeidirektion Koblenz",
       "url": "https://www.presseportal.de/blaulicht/pm/117712/6400074",
-      "postedAt": "2026-11-30T06:35:00+01:00",
+      "postedAt": "2026-11-30T06:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-11-30-koblenz-pkw-auf-bahngleis-horchheim.png",
@@ -2042,6 +2042,10 @@
         "urheber": "Killarnee",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_railroad_crossing_Brunnenst%C3%BCckweg,_Karlsruhe-R%C3%BCppurr_-_2.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0d05953e3c7401221aee29",
+        "story": "6b0d05a03e3c7401221af1e7"
       }
     }
   ],
@@ -2052,6 +2056,7 @@
     "2026-11-27": 18,
     "2026-11-23": 1,
     "2026-11-28": 21,
-    "2026-11-29": 16
+    "2026-11-29": 16,
+    "2026-11-30": 1
   }
 }
