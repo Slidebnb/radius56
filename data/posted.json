@@ -2113,6 +2113,10 @@
         "urheber": "Hobbyfotowiki",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:Little_owl_(Athene_noctua),.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0d4bb93a3630f4b68e42b6",
+        "story": "6b0d4bc49e65ea32c191560f"
       }
     },
     {
@@ -2132,6 +2136,10 @@
         "urheber": "Image-Improver Bonn",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Linz_am_Rhein_Marktplatz_14_Rathaus.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0d4bcce350c670c706bf40",
+        "story": "6b0d4bd7e350c670c706c351"
       }
     }
   ],
