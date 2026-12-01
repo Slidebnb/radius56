@@ -2413,6 +2413,25 @@
         "feed": "6b0ec746ccf97bc066deb326",
         "story": "6b0ec7526f322e97fbf13deb"
       }
+    },
+    {
+      "id": "neuwied-weihnachtsfeier-beduerftige-cafe-wertvoll-2026-12-09",
+      "quelle": "NR-Kurier",
+      "url": "https://www.nr-kurier.de/artikel/179028-traditionelle-weihnachtsfeier-fuer-beduerftige-in-neuwied",
+      "postedAt": "2026-12-01T19:11:30+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/adventskranz-kerzen.jpg",
+        "urheber": "PHILIP János",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not.png",
+        "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-2.png",
+        "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-3.png",
+        "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -2424,6 +2443,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 10
+    "2026-12-01": 11
   }
 }
