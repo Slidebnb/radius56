@@ -2367,6 +2367,25 @@
         "feed": "6b0e9dac419fa750010802ab",
         "story": "6b0e9db8c46c85e3a4cbf940"
       }
+    },
+    {
+      "id": "ppko-6401371-neuwied-fahndung-ec-karte-oberbieber",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6401371",
+      "postedAt": "2026-12-01T12:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-01-neuwied-fahndung-ec-karte-oberbieber.png",
+        "public/social/2026-12-01-neuwied-fahndung-ec-karte-oberbieber-2.png",
+        "public/social/2026-12-01-neuwied-fahndung-ec-karte-oberbieber-3.png",
+        "public/social/2026-12-01-neuwied-fahndung-ec-karte-oberbieber-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/oberbieber-schwanenteich.jpg",
+        "urheber": "Privy",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Schwanenteich(Oberbieber).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2378,6 +2397,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 8
+    "2026-12-01": 9
   }
 }
