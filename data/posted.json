@@ -2431,7 +2431,11 @@
         "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-2.png",
         "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-3.png",
         "public/social/2026-12-01-neuwied-weihnachtsfeier-menschen-in-not-story.png"
-      ]
+      ],
+      "buffer": {
+        "feed": "6b0f0de79c02625c8853d028",
+        "story": "6b0f0df232ecba1ae674ae44"
+      }
     }
   ],
   "feedCount": {
