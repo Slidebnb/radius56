@@ -2436,6 +2436,25 @@
         "feed": "6b0f0de79c02625c8853d028",
         "story": "6b0f0df232ecba1ae674ae44"
       }
+    },
+    {
+      "id": "wwk-montabaurer-hoehe-jagd-k126-sperrung-2026-12-05",
+      "quelle": "Kreisverwaltung Westerwaldkreis",
+      "url": "https://www.westerwaldkreis.de/aktuelles/presse/pressemitteilungen/2026/dezember/revieruebergreifende-jagden-im-bereich-montabaurer-hoehe/",
+      "postedAt": "2026-12-01T21:09:09+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/symbol-forstweg.jpg",
+        "urheber": "Lugrund",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2024_Luttergrund_P20303.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-05-montabaurer-hoehe-jagd-k126-sperrung.png",
+        "public/social/2026-12-05-montabaurer-hoehe-jagd-k126-sperrung-2.png",
+        "public/social/2026-12-05-montabaurer-hoehe-jagd-k126-sperrung-3.png",
+        "public/social/2026-12-05-montabaurer-hoehe-jagd-k126-sperrung-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -2447,6 +2466,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 11
+    "2026-12-01": 12
   }
 }
