@@ -2298,6 +2298,44 @@
         "feed": "6b0e655fea667602cb9236d6",
         "story": "6b0e656a48bc0a8b6ee6a133"
       }
+    },
+    {
+      "id": "koblenz-leinpfad-rheinradweg-freigabe-2026-12-11",
+      "quelle": "Stadt Koblenz / Kreisverwaltung Mayen-Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261130-verkehrsfreigabe-des-rheinradwegs-auf-dem-leinpfad-zwischen-koblenz-ehrenbreitstein-und-urbar-ab-mitte-dezember/",
+      "postedAt": "2026-12-01T08:10:49+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-01-leinpfad-rheinradweg-freigabe.png",
+        "public/social/2026-12-01-leinpfad-rheinradweg-freigabe-2.png",
+        "public/social/2026-12-01-leinpfad-rheinradweg-freigabe-3.png",
+        "public/social/2026-12-01-leinpfad-rheinradweg-freigabe-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
+    },
+    {
+      "id": "koblenz-stadtbibliothek-nikolaus-vorlesestunde-2026-12-03",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261130-vorfreude-auf-nikolaus-vorlesestunde-und-wunschzettelbasteln-in-der-stadtbibliothek/",
+      "postedAt": "2026-12-01T08:10:49+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-koblenz-nikolaus-vorlesestunde.png",
+        "public/social/2026-12-03-koblenz-nikolaus-vorlesestunde-2.png",
+        "public/social/2026-12-03-koblenz-nikolaus-vorlesestunde-3.png",
+        "public/social/2026-12-03-koblenz-nikolaus-vorlesestunde-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/forum-confluentes-koblenz.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Forum_Confluentes_%2B_Mittelrhein_01_Koblenz_2013.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2309,6 +2347,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 5
+    "2026-12-01": 7
   }
 }
