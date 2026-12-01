@@ -2408,7 +2408,11 @@
         "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-2.png",
         "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-3.png",
         "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-story.png"
-      ]
+      ],
+      "buffer": {
+        "feed": "6b0ec746ccf97bc066deb326",
+        "story": "6b0ec7526f322e97fbf13deb"
+      }
     }
   ],
   "feedCount": {
