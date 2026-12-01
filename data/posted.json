@@ -2390,6 +2390,25 @@
         "feed": "6b0eab461aaeadf702c94670",
         "story": "6b0eab513e0f4d90993e9d4e"
       }
+    },
+    {
+      "id": "lbm-b256-weissenthurm-auffahrt-b9-sperrung-2026-12-07",
+      "quelle": "LBM Cochem-Koblenz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/schutzplanken-an-der-b-256-auffahrt-zur-b-9-am-7-und-8-dezember-gesperrt/",
+      "postedAt": "2026-12-01T14:25:00+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "bilder": [
+        "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung.png",
+        "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-2.png",
+        "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-3.png",
+        "public/social/2026-12-01-weissenthurm-b256-auffahrt-b9-sperrung-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -2401,6 +2420,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 9
+    "2026-12-01": 10
   }
 }
