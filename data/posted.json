@@ -2344,6 +2344,29 @@
         "feed": "6b0e733248bc0a8b6eecbb4a",
         "story": "6b0e733d10c83b182a9f3113"
       }
+    },
+    {
+      "id": "pdnr-6401242-dernbach-einbruch-firmengebaeude",
+      "quelle": "Polizeidirektion Neuwied/Rhein",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6401242",
+      "postedAt": "2026-12-01T11:13:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-01-dernbach-einbruch-firmengebaeude.png",
+        "public/social/2026-12-01-dernbach-einbruch-firmengebaeude-2.png",
+        "public/social/2026-12-01-dernbach-einbruch-firmengebaeude-3.png",
+        "public/social/2026-12-01-dernbach-einbruch-firmengebaeude-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/dernbach-eiche.jpg",
+        "urheber": "el_tommo",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Dernbach_NR_Eiche.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0e9dac419fa750010802ab",
+        "story": "6b0e9db8c46c85e3a4cbf940"
+      }
     }
   ],
   "feedCount": {
@@ -2355,6 +2378,6 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 7
+    "2026-12-01": 8
   }
 }
