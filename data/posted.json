@@ -2654,7 +2654,7 @@
       "id": "bendorf-goethe-passage-nachts-geschlossen-2026-12-01",
       "quelle": "Stadt Bendorf",
       "url": "https://www.bendorf.de/stadt-buerger/aktuelles/goethe-passage-nachts-geschlossen/",
-      "postedAt": "2026-12-02T11:40:00+01:00",
+      "postedAt": "2026-12-02T11:12:03+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-02-bendorf-goethe-passage-nachts-zu.png",
@@ -2668,6 +2668,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Bendorf_005.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0feef371e0130981821b1d",
+        "story": "6b0feefe71e0130981822423"
       }
     }
   ],
