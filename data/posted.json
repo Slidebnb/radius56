@@ -2909,6 +2909,25 @@
         "feed": "6b105fdc31ffad8380f94c60",
         "story": "6b105fe7ed0bd03a811a29f2"
       }
+    },
+    {
+      "id": "pdnr-6402594-neuwied-motorradfahrerin-bismarckstrasse",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Neuwied)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6402594",
+      "postedAt": "2026-12-02T20:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-neuwied-motorradunfall-bismarckstrasse.png",
+        "public/social/2026-12-02-neuwied-motorradunfall-bismarckstrasse-2.png",
+        "public/social/2026-12-02-neuwied-motorradunfall-bismarckstrasse-3.png",
+        "public/social/2026-12-02-neuwied-motorradunfall-bismarckstrasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-luftbild-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2921,6 +2940,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 19
+    "2026-12-02": 20
   }
 }
