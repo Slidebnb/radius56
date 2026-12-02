@@ -2791,6 +2791,25 @@
         "feed": "6b1018e0aca318e85e6ad64f",
         "story": "6b1018eb35fdc3d8fec8b5e9"
       }
+    },
+    {
+      "id": "pdnr-6402368-hausen-wied-reuschenbach-verkehrskontrollen",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Straßenhaus)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6402368",
+      "postedAt": "2026-12-02T15:20:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-hausen-wied-reuschenbach-verkehrskontrollen.png",
+        "public/social/2026-12-02-hausen-wied-reuschenbach-verkehrskontrollen-2.png",
+        "public/social/2026-12-02-hausen-wied-reuschenbach-verkehrskontrollen-3.png",
+        "public/social/2026-12-02-hausen-wied-reuschenbach-verkehrskontrollen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/verbot-fahrzeuge-aller-art-nacht.jpg",
+        "urheber": "RandomDuck5000",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Verbot_f%C3%BCr_Fahrzeuge_aller_Art_-_03.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2803,6 +2822,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 14
+    "2026-12-02": 15
   }
 }
