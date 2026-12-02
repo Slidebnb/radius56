@@ -2932,6 +2932,45 @@
         "feed": "6b106d5d441e758183ff9092",
         "story": "6b106d686848f3010c7c42dc"
       }
+    },
+    {
+      "id": "vz-rlp-spendenbetrug-weihnachten-2026-12-02",
+      "quelle": "Verbraucherzentrale Rheinland-Pfalz (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179066-spenden-zur-weihnachtszeit--vorsicht-vor-betruegern-",
+      "postedAt": "2026-12-02T21:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-spendenbetrug-weihnachten.png",
+        "public/social/2026-12-02-spendenbetrug-weihnachten-2.png",
+        "public/social/2026-12-02-spendenbetrug-weihnachten-3.png",
+        "public/social/2026-12-02-spendenbetrug-weihnachten-4.png",
+        "public/social/2026-12-02-spendenbetrug-weihnachten-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/spendenbox-metall.jpg",
+        "urheber": "David Ratledge",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Outdoor_Metal_Donation_Box_-_Knoxville,_Tennessee_-_October_25,_2014.jpg"
+      }
+    },
+    {
+      "id": "neuwied-st-matthias-adventsmusiken-2026-12-05",
+      "quelle": "Kath. Kirchengemeinde St. Matthias Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179062-adventsmusiken-in-st--matthias--traditionelle-klaenge-zur-mittagszeit",
+      "postedAt": "2026-12-02T21:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-neuwied-st-matthias-adventsmusiken.png",
+        "public/social/2026-12-02-neuwied-st-matthias-adventsmusiken-2.png",
+        "public/social/2026-12-02-neuwied-st-matthias-adventsmusiken-3.png",
+        "public/social/2026-12-02-neuwied-st-matthias-adventsmusiken-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-st-matthias-innen-orgel.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Matthias_(Neuwied)_17.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2944,6 +2983,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 20
+    "2026-12-02": 22
   }
 }
