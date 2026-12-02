@@ -2601,6 +2601,46 @@
         "feed": "6b0fd2ce137ce17cbbbfc939",
         "story": "6b0fd2d9137ce17cbbbfd25a"
       }
+    },
+    {
+      "id": "ppko-6401961-vermisst-andernach-85-jaehriger",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6401961",
+      "postedAt": "2026-12-02T10:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-vermisst-andernach-85-jaehriger.png",
+        "public/social/2026-12-02-vermisst-andernach-85-jaehriger-2.png",
+        "public/social/2026-12-02-vermisst-andernach-85-jaehriger-3.png",
+        "public/social/2026-12-02-vermisst-andernach-85-jaehriger-4.png",
+        "public/social/2026-12-02-vermisst-andernach-85-jaehriger-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bad-toenisstein-mauer.jpg",
+        "urheber": "LigaDue",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:BadToenissteinKellAndernach1.jpg"
+      },
+      "hinweis": "Vermisstenfahndung – bei Aufhebung Buffer-Posts löschen"
+    },
+    {
+      "id": "neuwied-kitaplus-neu-vormerken-2026-12-01",
+      "quelle": "Stadt Neuwied (via Antenne Koblenz)",
+      "url": "https://www.neuwied.de/detailseite/neues-kita-portal-kitaplus-eltern-muessen-ab-1-dezember-ihre-kinder-erneut-vormerken",
+      "postedAt": "2026-12-02T10:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-neuwied-kitaplus-neu-anmelden.png",
+        "public/social/2026-12-02-neuwied-kitaplus-neu-anmelden-2.png",
+        "public/social/2026-12-02-neuwied-kitaplus-neu-anmelden-3.png",
+        "public/social/2026-12-02-neuwied-kitaplus-neu-anmelden-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bauklotz-wagen-holz.jpg",
+        "urheber": "Hannes Grobe",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Building-bricks_hg.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2613,6 +2653,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 6
+    "2026-12-02": 8
   }
 }
