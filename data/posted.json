@@ -2838,6 +2838,25 @@
         "feed": "6b1035824a5b2d7f9f82d2c9",
         "story": "6b10358dff593e8eb8a85915"
       }
+    },
+    {
+      "id": "neuwied-engers-cdh-benefizkonzert-vorverkauf-2026-12-01",
+      "quelle": "Ev. Kirchengemeinde Engers (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/konzert-fuer-den-guten-zweck-cdh-singt-fuer-die-kirche-in-engers/",
+      "postedAt": "2026-12-02T17:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-engers-cdh-benefizkonzert-vorverkauf.png",
+        "public/social/2026-12-02-engers-cdh-benefizkonzert-vorverkauf-2.png",
+        "public/social/2026-12-02-engers-cdh-benefizkonzert-vorverkauf-3.png",
+        "public/social/2026-12-02-engers-cdh-benefizkonzert-vorverkauf-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-engers-evangelische-kirche.jpg",
+        "urheber": "tohma",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Evangelische_Pfarrkirche_Engers.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2850,6 +2869,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 16
+    "2026-12-02": 17
   }
 }
