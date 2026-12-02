@@ -2721,6 +2721,44 @@
         "feed": "6b0ffdc9b7370d9bdffe2118",
         "story": "6b0ffdd436ff560ac7a404c6"
       }
+    },
+    {
+      "id": "koblenz-db-museum-nikolausfest-2026-12-06",
+      "quelle": "DB Museum Koblenz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/nikolausfest-im-db-museum-lok-mitfahrt-und-zug-simulator-am-6-dezember/",
+      "postedAt": "2026-12-02T13:15:42+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-db-museum-koblenz-nikolausfest.png",
+        "public/social/2026-12-02-db-museum-koblenz-nikolausfest-2.png",
+        "public/social/2026-12-02-db-museum-koblenz-nikolausfest-3.png",
+        "public/social/2026-12-02-db-museum-koblenz-nikolausfest-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/db-museum-koblenz-lok.jpg",
+        "urheber": "Leonhard. 628",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:322_641-2_DB_Museum_Koblenz.jpg"
+      }
+    },
+    {
+      "id": "puderbach-weihnachtskabarett-alter-bahnhof-2026-12-05",
+      "quelle": "Projektgruppe Jugend, Kultur & Soziales der VG Puderbach (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179020-weihnachtskabarett-mit-konstantin-schmidt--humorvolle-tuerchen-zur-besinnlichkeit",
+      "postedAt": "2026-12-02T13:15:42+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-puderbach-weihnachtskabarett.png",
+        "public/social/2026-12-02-puderbach-weihnachtskabarett-2.png",
+        "public/social/2026-12-02-puderbach-weihnachtskabarett-3.png",
+        "public/social/2026-12-02-puderbach-weihnachtskabarett-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/puderbach-winter.jpg",
+        "urheber": "Otto Fetti",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_winterliche_Puderbach-LF.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -2733,6 +2771,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 11
+    "2026-12-02": 13
   }
 }
