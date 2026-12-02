@@ -2459,6 +2459,44 @@
         "feed": "6b0f297a306cdf2338e9c3bf",
         "story": "6b0f2984afe7d4ff7a8882b6"
       }
+    },
+    {
+      "id": "pdko-6401785-muelheim-kaerlich-toedlicher-motorradunfall",
+      "quelle": "Polizeidirektion Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6401785",
+      "postedAt": "2026-12-02T06:12:13+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/muelheim-kaerlich-schlossplatz.jpg",
+        "urheber": "Lothar Spurzem",
+        "lizenz": "CC BY-SA 2.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:M%C3%BClheim-K%C3%A4rlich,_Schlossplatz_mit_Historienstein_(2022-05-03_Sp_19).JPG"
+      },
+      "bilder": [
+        "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall.png",
+        "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-2.png",
+        "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-3.png",
+        "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-story.png"
+      ]
+    },
+    {
+      "id": "ofd-elster-phishing-warnung-2026-12-01",
+      "quelle": "Steuerverwaltung Rheinland-Pfalz / Oberfinanzdirektion Koblenz (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Warnung-Weiterhin-betruegerische-E-Mails-im-Namen-von-ELSTER-im-Umlauf-item-9396.html",
+      "postedAt": "2026-12-02T06:12:13+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/phishing-mail-illustration.jpg",
+        "urheber": "Mohamed Hassan",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Scam-phishing-fraud-email-attack-mail-online-system-cybercrime-information-access-credit-money-hack-hacker-laptop-malware-password-protection-software-steal-text-graphic-design-illustration-Material-property-techno.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-02-warnung-elster-phishing-mails.png",
+        "public/social/2026-12-02-warnung-elster-phishing-mails-2.png",
+        "public/social/2026-12-02-warnung-elster-phishing-mails-3.png",
+        "public/social/2026-12-02-warnung-elster-phishing-mails-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -2470,6 +2508,7 @@
     "2026-11-28": 21,
     "2026-11-29": 16,
     "2026-11-30": 7,
-    "2026-12-01": 12
+    "2026-12-01": 12,
+    "2026-12-02": 2
   }
 }
