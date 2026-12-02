@@ -2576,6 +2576,27 @@
         "feed": "6b0fc4dbdaec19e797f97587",
         "story": "6b0fc4e79d8ac2ded16f323a"
       }
+    },
+    {
+      "id": "pdko-6401845-vdko-6401846-unfaelle-b9-kettig-a48-bendorf",
+      "quelle": "Polizeidirektion Koblenz / Verkehrsdirektion Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6401845",
+      "url2": "https://www.presseportal.de/blaulicht/pm/117713/6401846",
+      "postedAt": "2026-12-02T09:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-unfaelle-berufsverkehr-b9-a48.png",
+        "public/social/2026-12-02-unfaelle-berufsverkehr-b9-a48-2.png",
+        "public/social/2026-12-02-unfaelle-berufsverkehr-b9-a48-3.png",
+        "public/social/2026-12-02-unfaelle-berufsverkehr-b9-a48-4.png",
+        "public/social/2026-12-02-unfaelle-berufsverkehr-b9-a48-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/a48-koblenz-nord-schilder.jpg",
+        "urheber": "Bahnfrend",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:A_48_Koblenz-Nord,_2014.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -2588,6 +2609,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 5
+    "2026-12-02": 6
   }
 }
