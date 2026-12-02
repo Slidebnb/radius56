@@ -2477,7 +2477,11 @@
         "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-2.png",
         "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-3.png",
         "public/social/2026-12-02-muelheim-kaerlich-toedlicher-motorradunfall-story.png"
-      ]
+      ],
+      "buffer": {
+        "feed": "6b0fa8caa547c92df8430e37",
+        "story": "6b0fa8d5667b9591ec112f44"
+      }
     },
     {
       "id": "ofd-elster-phishing-warnung-2026-12-01",
@@ -2496,7 +2500,11 @@
         "public/social/2026-12-02-warnung-elster-phishing-mails-2.png",
         "public/social/2026-12-02-warnung-elster-phishing-mails-3.png",
         "public/social/2026-12-02-warnung-elster-phishing-mails-story.png"
-      ]
+      ],
+      "buffer": {
+        "feed": "6b0fa8dec64318af526d44b1",
+        "story": "6b0fa8e9f77e1a4f4ab22d24"
+      }
     }
   ],
   "feedCount": {
