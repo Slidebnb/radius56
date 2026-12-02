@@ -2673,6 +2673,46 @@
         "feed": "6b0feef371e0130981821b1d",
         "story": "6b0feefe71e0130981822423"
       }
+    },
+    {
+      "id": "dierdorf-advent-am-schlosspark-2026-12-04",
+      "quelle": "Stadt Dierdorf",
+      "url": "https://dierdorf.de/veranstaltung/adventmarkt-im-schlossgarten/",
+      "url2": "https://dierdorf.de/wp-content/uploads/2026/02/Flyer-Hochkant.pdf",
+      "postedAt": "2026-12-02T12:14:22+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-dierdorf-advent-schlosspark.png",
+        "public/social/2026-12-02-dierdorf-advent-schlosspark-2.png",
+        "public/social/2026-12-02-dierdorf-advent-schlosspark-3.png",
+        "public/social/2026-12-02-dierdorf-advent-schlosspark-4.png",
+        "public/social/2026-12-02-dierdorf-advent-schlosspark-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/dierdorf-schlossweiher.jpg",
+        "urheber": "De.Update",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Dierdorf_Schlosspark.jpg"
+      }
+    },
+    {
+      "id": "rommersdorfer-weihnachtsmarkt-2026-12-05",
+      "quelle": "Bürgergemeinschaft Pro Heimbach-Weis (via BLICK aktuell)",
+      "url": "https://www.blick-aktuell.de/Neuwied/13-Rommersdorfer-Weihnachtsmarkt-in-Heimbach-Weis-mit-Ausstelleranmeldung-673066.html",
+      "postedAt": "2026-12-02T12:14:22+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-rommersdorfer-weihnachtsmarkt.png",
+        "public/social/2026-12-02-rommersdorfer-weihnachtsmarkt-2.png",
+        "public/social/2026-12-02-rommersdorfer-weihnachtsmarkt-3.png",
+        "public/social/2026-12-02-rommersdorfer-weihnachtsmarkt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/abtei-rommersdorf-garten.jpg",
+        "urheber": "GFreihalter",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Abtei_Rommersdorf_39.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -2685,6 +2725,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 9
+    "2026-12-02": 11
   }
 }
