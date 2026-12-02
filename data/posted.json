@@ -2861,6 +2861,46 @@
         "feed": "6b10436a3b4016e2f38173ca",
         "story": "6b1043755b9407ddf095c9eb"
       }
+    },
+    {
+      "id": "pdko-6402595-bendorf-e-scooter-kontrolle-karl-fries-schule",
+      "quelle": "Polizeidirektion Koblenz (PI Bendorf)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6402595",
+      "postedAt": "2026-12-02T19:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-bendorf-e-scooter-kontrolle.png",
+        "public/social/2026-12-02-bendorf-e-scooter-kontrolle-2.png",
+        "public/social/2026-12-02-bendorf-e-scooter-kontrolle-3.png",
+        "public/social/2026-12-02-bendorf-e-scooter-kontrolle-4.png",
+        "public/social/2026-12-02-bendorf-e-scooter-kontrolle-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/e-scooter-geparkt-strasse.jpg",
+        "urheber": "Wikitarisch",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parked_electric_kick_scooters_in_Benediktbeuerer_Stra%C3%9Fe_(Munich)_02.jpg"
+      }
+    },
+    {
+      "id": "sbn-servicebetriebe-bendorf-neuwied-start-2027-01-01",
+      "quelle": "Servicebetriebe Neuwied / Stadt Bendorf (via NR-Kurier, bendorf.de)",
+      "url": "https://www.nr-kurier.de/artikel/179067-zusammenschluss-der-servicebetriebe-neuwied-und-bendorf--start-im-januar",
+      "postedAt": "2026-12-02T19:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-servicebetriebe-bendorf-neuwied-2027.png",
+        "public/social/2026-12-02-servicebetriebe-bendorf-neuwied-2027-2.png",
+        "public/social/2026-12-02-servicebetriebe-bendorf-neuwied-2027-3.png",
+        "public/social/2026-12-02-servicebetriebe-bendorf-neuwied-2027-4.png",
+        "public/social/2026-12-02-servicebetriebe-bendorf-neuwied-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kehrmaschine-buerste-nah.jpg",
+        "urheber": "Tessa Bury",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Street_Sweeper_Brush_Disc_Close-Up_Wiesbaden.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2873,6 +2913,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 17
+    "2026-12-02": 19
   }
 }
