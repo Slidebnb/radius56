@@ -2547,6 +2547,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0fc4c8587c7033f5a35609",
+        "story": "6b0fc4d3c25c1952e83b88b4"
       }
     },
     {
@@ -2567,6 +2571,10 @@
         "urheber": "Symbolbild (KI, Higgsfield)",
         "lizenz": "KI-generiert",
         "url": ""
+      },
+      "bufferIds": {
+        "feed": "6b0fc4dbdaec19e797f97587",
+        "story": "6b0fc4e79d8ac2ded16f323a"
       }
     }
   ],
