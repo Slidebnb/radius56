@@ -67,6 +67,17 @@ Linz, Bad Hönningen, Dierdorf, Montabaur, Mayen-Koblenz). Instagram: @radius56.
    lizenzfreien Hintergrundfoto (siehe „Lizenzfreie Fotos“).
 7. Caption: kurze Meldung in eigenen Worten, Quelle nennen („Quelle: Polizeipräsidium Koblenz“),
    3–5 Hashtags, immer `#radius56`. Ohne Gewähr bei Terminen.
+   **Welche Quelle nennen? (Entscheidung Wladi, 02.12.2026):** In Caption und auf der Folie
+   (`"quelle"`) immer den **eigentlichen Urheber** nennen, nicht die Zeitung, über die man die
+   Info gefunden hat:
+   - Pressemitteilung (Polizei, Feuerwehr, Stadt, Kreis, Abfallwirtschaft, Verein …), die eine
+     Zeitung nur abdruckt → Urheber nennen, Zeitung weglassen (z. B. „Quelle: Stadt Neuwied“).
+   - Termine → Veranstalter bzw. Stadt nennen.
+   - Eigene Recherche einer Zeitung (Exklusivmeldung, Interview, eigene Vor-Ort-Infos) → möglichst
+     über eine offizielle Stelle bestätigen und diese nennen; geht das nicht, die Zeitung nennen
+     (z. B. „Quelle: NR-Kurier“) – oder im Zweifel nicht posten.
+   In `data/posted.json` bleibt `url` die tatsächlich gelesene Seite; `quelle` darf „(via …)“
+   enthalten, damit nachvollziehbar bleibt, wo die Info gefunden wurde.
 8. Im Zweifel nicht posten.
 9. **Grenzgebiet weglassen (Entscheidung Wladi, 25.11.2026):** Meldungen aus Orten am Rand oder
    außerhalb des 30-km-Gebiets (z. B. Kreis Altenkirchen wie Rettersen/B 8) nicht posten.
