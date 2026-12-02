@@ -2693,6 +2693,10 @@
         "urheber": "De.Update",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Dierdorf_Schlosspark.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0ffdb3f15b5e1147c42aff",
+        "story": "6b0ffdbe36ff560ac7a3f7d2"
       }
     },
     {
@@ -2712,6 +2716,10 @@
         "urheber": "GFreihalter",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Abtei_Rommersdorf_39.JPG"
+      },
+      "bufferIds": {
+        "feed": "6b0ffdc9b7370d9bdffe2118",
+        "story": "6b0ffdd436ff560ac7a404c6"
       }
     }
   ],
