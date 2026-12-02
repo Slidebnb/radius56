@@ -2621,7 +2621,11 @@
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:BadToenissteinKellAndernach1.jpg"
       },
-      "hinweis": "Vermisstenfahndung – bei Aufhebung Buffer-Posts löschen"
+      "hinweis": "Vermisstenfahndung – bei Aufhebung Buffer-Posts löschen",
+      "bufferIds": {
+        "feed": "6b0fe0cb6a3cd0dbebc421da",
+        "story": "6b0fe0d60a296cf1966a219c"
+      }
     },
     {
       "id": "neuwied-kitaplus-neu-vormerken-2026-12-01",
@@ -2640,6 +2644,10 @@
         "urheber": "Hannes Grobe",
         "lizenz": "CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Building-bricks_hg.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b0fe0df0ce02d2e2965c1ca",
+        "story": "6b0fe0ea6a3cd0dbebc430d0"
       }
     }
   ],
