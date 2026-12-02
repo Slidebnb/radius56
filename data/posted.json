@@ -2814,6 +2814,26 @@
         "feed": "6b10272a0601ddd966fe8db9",
         "story": "6b102735f0480a8d700a4b1f"
       }
+    },
+    {
+      "id": "linz-weihnachtsmarkt-hopping-2026-12-05",
+      "quelle": "Stadt Linz am Rhein (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/weihnachtsmarkt-hopping-2026-jetzt-mit-drittem-stopp-auf-schloss-arenfels/",
+      "postedAt": "2026-12-02T16:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-02-linz-weihnachtsmarkt-hopping.png",
+        "public/social/2026-12-02-linz-weihnachtsmarkt-hopping-2.png",
+        "public/social/2026-12-02-linz-weihnachtsmarkt-hopping-3.png",
+        "public/social/2026-12-02-linz-weihnachtsmarkt-hopping-4.png",
+        "public/social/2026-12-02-linz-weihnachtsmarkt-hopping-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kasbachtalbahn-schienenbus-kalenborn.jpg",
+        "urheber": "Tohma",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Kasbachtalbahn_Kalenborn.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -2826,6 +2846,6 @@
     "2026-11-29": 16,
     "2026-11-30": 7,
     "2026-12-01": 12,
-    "2026-12-02": 15
+    "2026-12-02": 16
   }
 }
