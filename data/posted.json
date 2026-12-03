@@ -3142,6 +3142,44 @@
         "feed": "6b11405dd954e760aeac574e",
         "story": "6b114069d954e760aeac5ab6"
       }
+    },
+    {
+      "id": "lahnstein-bergstrasse-vollsperrung-2026-12-21",
+      "quelle": "Mobilitätsatlas Rheinland-Pfalz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/bergstrasse-in-niederlahnstein-vollsperrung-bis-21-dezember/",
+      "postedAt": "2026-12-03T12:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-lahnstein-bergstrasse-vollsperrung.png",
+        "public/social/2026-12-03-lahnstein-bergstrasse-vollsperrung-2.png",
+        "public/social/2026-12-03-lahnstein-bergstrasse-vollsperrung-3.png",
+        "public/social/2026-12-03-lahnstein-bergstrasse-vollsperrung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
+    },
+    {
+      "id": "koblenz-schlafsaecke-isomatten-wohnungslose-2026-12-02",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261202-hilfe-in-der-kalten-jahreszeit-uebergabe-von-schlafsaecken-und-isomatten-fuer-wohnungslose-menschen/",
+      "postedAt": "2026-12-03T12:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-koblenz-schlafsaecke-wohnungslose.png",
+        "public/social/2026-12-03-koblenz-schlafsaecke-wohnungslose-2.png",
+        "public/social/2026-12-03-koblenz-schlafsaecke-wohnungslose-3.png",
+        "public/social/2026-12-03-koblenz-schlafsaecke-wohnungslose-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schlafsack-mumienform.jpg",
+        "urheber": "Smack",
+        "lizenz": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Mummy_bag.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3155,6 +3193,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 7
+    "2026-12-03": 9
   }
 }
