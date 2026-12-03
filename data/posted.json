@@ -3025,6 +3025,44 @@
         "feed": "6b10fa3cf0f85dd52c5984fc",
         "story": "6b10fa476393f7b525e0ab57"
       }
+    },
+    {
+      "id": "neuwied-hm-filiale-schliessung-2026-12-31",
+      "quelle": "Antenne Koblenz (nach Bericht der Rhein-Zeitung)",
+      "url": "https://antenne-koblenz.de/hm-in-neuwied-schliesst-filiale-verabschiedet-sich-zum-jahresende/",
+      "postedAt": "2026-12-03T08:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-neuwied-hm-filiale-schliesst.png",
+        "public/social/2026-12-03-neuwied-hm-filiale-schliesst-2.png",
+        "public/social/2026-12-03-neuwied-hm-filiale-schliesst-3.png",
+        "public/social/2026-12-03-neuwied-hm-filiale-schliesst-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-modegeschaeft-kleiderstange.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
+    },
+    {
+      "id": "andernach-irish-christmas-show-christuskirche-2026-12-10",
+      "quelle": "Woodwind & Steel (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/irischer-weihnachtszauber-in-der-andernacher-christuskirche/",
+      "postedAt": "2026-12-03T08:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-andernach-irish-christmas-show.png",
+        "public/social/2026-12-03-andernach-irish-christmas-show-2.png",
+        "public/social/2026-12-03-andernach-irish-christmas-show-3.png",
+        "public/social/2026-12-03-andernach-irish-christmas-show-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-christuskirche.jpg",
+        "urheber": "Chris06",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Christuskirche_(Andernach)_(5).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3038,6 +3076,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 2
+    "2026-12-03": 4
   }
 }
