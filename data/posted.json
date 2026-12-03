@@ -3281,6 +3281,45 @@
         "feed": "6b1177ba0e91d24230cfa2a2",
         "story": "6b1177c5b513ce2087232a0c"
       }
+    },
+    {
+      "id": "koblenz-pfaffendorfer-bruecke-asphalt-2026-12-09",
+      "quelle": "Stadt Koblenz (via Antenne Koblenz / 56Aktuell)",
+      "url": "https://antenne-koblenz.de/asphaltarbeiten-die-pfaffendorfer-bruecke-wird-ab-mittwoch-eng/",
+      "postedAt": "2026-12-03T17:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-pfaffendorfer-bruecke-asphalt.png",
+        "public/social/2026-12-03-pfaffendorfer-bruecke-asphalt-2.png",
+        "public/social/2026-12-03-pfaffendorfer-bruecke-asphalt-3.png",
+        "public/social/2026-12-03-pfaffendorfer-bruecke-asphalt-4.png",
+        "public/social/2026-12-03-pfaffendorfer-bruecke-asphalt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/pfaffendorfer-bruecke-koblenz-2014.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      }
+    },
+    {
+      "id": "pdnr-dierdorf-unfallflucht-hachenburger-strasse-2026-12-02",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Straßenhaus) (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179106-zeugen-gesucht--unfallflucht-in-dierdorf",
+      "postedAt": "2026-12-03T17:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-dierdorf-unfallflucht-hachenburger-strasse.png",
+        "public/social/2026-12-03-dierdorf-unfallflucht-hachenburger-strasse-2.png",
+        "public/social/2026-12-03-dierdorf-unfallflucht-hachenburger-strasse-3.png",
+        "public/social/2026-12-03-dierdorf-unfallflucht-hachenburger-strasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/dierdorf-schlossweiher.jpg",
+        "urheber": "De.Update",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Dierdorf_Schlosspark.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3294,6 +3333,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 13
+    "2026-12-03": 15
   }
 }
