@@ -2984,7 +2984,7 @@
       "id": "pdko-6402619-andernach-fundkatze-spay",
       "quelle": "Polizeidirektion Koblenz (PI Andernach)",
       "url": "https://www.presseportal.de/blaulicht/pm/117712/6402619",
-      "postedAt": "2026-12-03T06:35:00+01:00",
+      "postedAt": "2026-12-03T06:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-03-andernach-fundkatze-spay.png",
@@ -2997,13 +2997,17 @@
         "urheber": "Takashi(aes256)",
         "lizenz": "CC BY-SA 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Persian_in_Cat_Cafe.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b10fa29f2ff418fa8aff10e",
+        "story": "6b10fa3429c7a3183cd06840"
       }
     },
     {
       "id": "koveb-festungsaufzug-ausser-betrieb-2026-12-04",
       "quelle": "Koblenzer Verkehrsbetriebe (koveb)",
       "url": "https://www.koveb.de/verkehrs-infos/festungsaufzug-ausser-betrieb/",
-      "postedAt": "2026-12-03T06:35:00+01:00",
+      "postedAt": "2026-12-03T06:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-03-koblenz-festungsaufzug-ausser-betrieb.png",
@@ -3016,6 +3020,10 @@
         "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b10fa3cf0f85dd52c5984fc",
+        "story": "6b10fa476393f7b525e0ab57"
       }
     }
   ],
