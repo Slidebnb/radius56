@@ -3043,6 +3043,10 @@
         "urheber": "Symbolbild (KI, Higgsfield)",
         "lizenz": "KI-generiert",
         "url": ""
+      },
+      "bufferIds": {
+        "feed": "6b1117285b599d9ceaba8570",
+        "story": "6b111733d3dcc50e95250421"
       }
     },
     {
@@ -3062,6 +3066,10 @@
         "urheber": "Chris06",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Christuskirche_(Andernach)_(5).jpg"
+      },
+      "bufferIds": {
+        "feed": "6b11173c6393f7b525ed8b33",
+        "story": "6b111747f2ff418fa8bcf411"
       }
     }
   ],
