@@ -3119,6 +3119,25 @@
         "feed": "6b11246b5e55b99b94a8bbb2",
         "story": "6b1124765e9ca1697743a12e"
       }
+    },
+    {
+      "id": "neuwied-niederbieber-schaefer-baecker-cafe-eroeffnung-2026-12-03",
+      "quelle": "Schäfer – Dein Bäcker (Pressemitteilung via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179086-neues-baecker-cafe-in-niederbieber--kunden-stehen-zur-eroeffnung-schlange",
+      "postedAt": "2026-12-03T11:11:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-niederbieber-baecker-cafe-eroeffnet.png",
+        "public/social/2026-12-03-niederbieber-baecker-cafe-eroeffnet-2.png",
+        "public/social/2026-12-03-niederbieber-baecker-cafe-eroeffnet-3.png",
+        "public/social/2026-12-03-niederbieber-baecker-cafe-eroeffnet-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/broetchen-korb-sesam.jpg",
+        "urheber": "Jeremy Keith from Brighton & Hove, United Kingdom",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bread_rolls_(5959546878).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3132,6 +3151,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 6
+    "2026-12-03": 7
   }
 }
