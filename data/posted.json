@@ -3300,6 +3300,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1195160e4296bf98f8c990",
+        "story": "6b119521aab5fe0e6216fbd2"
       }
     },
     {
@@ -3319,6 +3323,10 @@
         "urheber": "De.Update",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Dierdorf_Schlosspark.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1195290b6844dfee25aac3",
+        "story": "6b1195340e4296bf98f8d657"
       }
     }
   ],
