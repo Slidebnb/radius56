@@ -3188,6 +3188,44 @@
         "feed": "6b114f1a8bf2d5522a15c919",
         "story": "6b114f00fb2975e9ec3b471b"
       }
+    },
+    {
+      "id": "lbm-b9-anteltalbruecke-andernach-einspurig-2026-12-09",
+      "quelle": "LBM Cochem-Koblenz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/anteltalbruecke-bei-andernach-die-b-9-wird-bis-zum-neubau-ertuechtigt/",
+      "postedAt": "2026-12-03T14:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-andernach-anteltalbruecke-b9.png",
+        "public/social/2026-12-03-andernach-anteltalbruecke-b9-2.png",
+        "public/social/2026-12-03-andernach-anteltalbruecke-b9-3.png",
+        "public/social/2026-12-03-andernach-anteltalbruecke-b9-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
+    },
+    {
+      "id": "koblenz-st-hedwig-adventskonzert-musikschule-2026-12-06",
+      "quelle": "Musikschule der Stadt Koblenz / Pfarrei St. Hedwig (via News Koblenz)",
+      "url": "https://news-koblenz.de/festliches-adventskonzert-der-musikschule-in-st-hedwig_57613.html",
+      "postedAt": "2026-12-03T14:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-koblenz-st-hedwig-adventskonzert-musikschule.png",
+        "public/social/2026-12-03-koblenz-st-hedwig-adventskonzert-musikschule-2.png",
+        "public/social/2026-12-03-koblenz-st-hedwig-adventskonzert-musikschule-3.png",
+        "public/social/2026-12-03-koblenz-st-hedwig-adventskonzert-musikschule-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/blechblas-instrumente.jpg",
+        "urheber": "Garry Knight from London, England",
+        "lizenz": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Where_There%27s_Brass_(photo_by_Garry_Knight).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3201,6 +3239,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 9
+    "2026-12-03": 11
   }
 }
