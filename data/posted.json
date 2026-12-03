@@ -3160,6 +3160,10 @@
         "urheber": "Symbolbild (KI, Higgsfield)",
         "lizenz": "KI-generiert",
         "url": ""
+      },
+      "bufferIds": {
+        "feed": "6b114ee6a89de4ba5f583a08",
+        "story": "6b114ef1a89de4ba5f583f03"
       }
     },
     {
@@ -3179,6 +3183,10 @@
         "urheber": "Smack",
         "lizenz": "Public domain",
         "url": "https://commons.wikimedia.org/wiki/File:Mummy_bag.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b114f1a8bf2d5522a15c919",
+        "story": "6b114f00fb2975e9ec3b471b"
       }
     }
   ],
