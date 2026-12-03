@@ -3076,7 +3076,7 @@
       "id": "db-rechte-rheinstrecke-zugverkehr-ab-2026-12-13",
       "quelle": "Deutsche Bahn / DB InfraGO (via Stadt Koblenz)",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261202-korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten/",
-      "postedAt": "2026-12-03T09:35:00+01:00",
+      "postedAt": "2026-12-03T09:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-03-rechte-rheinstrecke-zuege-ab-13-12.png",
@@ -3089,13 +3089,17 @@
         "urheber": "Tohma",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Bahnhof.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1124585e9ca16977439740",
+        "story": "6b1124635e55b99b94a8b9be"
       }
     },
     {
       "id": "koblenz-jugendratswahl-2026-12-10",
       "quelle": "Stadt Koblenz",
       "url": "https://www.koblenz.de/aktuelles/jugendratswahl/",
-      "postedAt": "2026-12-03T09:35:00+01:00",
+      "postedAt": "2026-12-03T09:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-03-koblenz-jugendratswahl.png",
@@ -3109,6 +3113,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Rhein-Mosel-Halle_02_Koblenz_2013.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b11246b5e55b99b94a8bbb2",
+        "story": "6b1124765e9ca1697743a12e"
       }
     }
   ],
