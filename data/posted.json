@@ -3328,6 +3328,25 @@
         "feed": "6b1195290b6844dfee25aac3",
         "story": "6b1195340e4296bf98f8d657"
       }
+    },
+    {
+      "id": "neuwied-fackelfuehrung-deich-2026-12-30",
+      "quelle": "Tourist-Information Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179105-fackelschein-auf-dem-neuwieder-deich--letzte-stadtfuehrung-des-jahres",
+      "postedAt": "2026-12-03T19:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-neuwied-fackelfuehrung-deich.png",
+        "public/social/2026-12-03-neuwied-fackelfuehrung-deich-2.png",
+        "public/social/2026-12-03-neuwied-fackelfuehrung-deich-3.png",
+        "public/social/2026-12-03-neuwied-fackelfuehrung-deich-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-deich-pegelturm.jpg",
+        "urheber": "Denkmalfotograf",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      }
     }
   ],
   "feedCount": {
