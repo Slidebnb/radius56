@@ -3234,6 +3234,45 @@
         "feed": "6b116ba6b513ce20871c6b54",
         "story": "6b116bb10e91d24230c8fe42"
       }
+    },
+    {
+      "id": "kreis-nr-ofenfuehrerschein-seminar-2026-12-10",
+      "quelle": "Kreisverwaltung Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179089-kreis-neuwied-bietet-kostenlosen-ofenfuehrerschein-und-onlineseminar-an",
+      "postedAt": "2026-12-03T15:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-kreis-neuwied-ofenfuehrerschein.png",
+        "public/social/2026-12-03-kreis-neuwied-ofenfuehrerschein-2.png",
+        "public/social/2026-12-03-kreis-neuwied-ofenfuehrerschein-3.png",
+        "public/social/2026-12-03-kreis-neuwied-ofenfuehrerschein-4.png",
+        "public/social/2026-12-03-kreis-neuwied-ofenfuehrerschein-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kaminofen-feuer.jpg",
+        "urheber": "Acabashi",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wood-burning_stove_at_The_Black_Horse_Inn,_Nuthurst,_West_Sussex.jpg"
+      }
+    },
+    {
+      "id": "pdnr-6403329-l307-engers-block-verkehrskontrollen",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Neuwied)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6403329",
+      "postedAt": "2026-12-03T15:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-03-neuwied-l307-engers-block-kontrollen.png",
+        "public/social/2026-12-03-neuwied-l307-engers-block-kontrollen-2.png",
+        "public/social/2026-12-03-neuwied-l307-engers-block-kontrollen-3.png",
+        "public/social/2026-12-03-neuwied-l307-engers-block-kontrollen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/landstrasse-winter-baeume.jpg",
+        "urheber": "Dietmar Rabich",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Dernekamp,_Wirtschaftsweg_--_2021_--_9407.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3247,6 +3286,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 11
+    "2026-12-03": 13
   }
 }
