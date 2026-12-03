@@ -3346,6 +3346,10 @@
         "urheber": "Denkmalfotograf",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b11b0f8e7e84c9dad009134",
+        "story": "6b11b103410771d67efa829d"
       }
     }
   ],
@@ -3360,6 +3364,6 @@
     "2026-11-30": 7,
     "2026-12-01": 12,
     "2026-12-02": 22,
-    "2026-12-03": 15
+    "2026-12-03": 16
   }
 }
