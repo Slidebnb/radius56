@@ -3469,6 +3469,44 @@
         "feed": "6b1275c757351355013d9f50",
         "story": "6b1275d3d3e9383dde5e4e8a"
       }
+    },
+    {
+      "id": "koblenz-jubuez-karthause-spieleabend-2026-12-09",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261202-spieleabend-fuer-alle-generationen-im-jubuez-karthause/",
+      "postedAt": "2026-12-04T10:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-koblenz-jubuez-spieleabend.png",
+        "public/social/2026-12-04-koblenz-jubuez-spieleabend-2.png",
+        "public/social/2026-12-04-koblenz-jubuez-spieleabend-3.png",
+        "public/social/2026-12-04-koblenz-jubuez-spieleabend-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/brettspiel-fliesen-cc0.jpg",
+        "urheber": "Gepsimos",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Azul_board_game.jpg"
+      }
+    },
+    {
+      "id": "koblenz-theater-landesfoerderung-8-3-mio-2026-12-03",
+      "quelle": "Stadt Koblenz / Kulturministerium RLP",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261203-land-staerkt-theater-im-land-rund-8-3-millionen-euro-fuer-theater-koblenz/",
+      "postedAt": "2026-12-04T10:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-theater-koblenz-landesfoerderung.png",
+        "public/social/2026-12-04-theater-koblenz-landesfoerderung-2.png",
+        "public/social/2026-12-04-theater-koblenz-landesfoerderung-3.png",
+        "public/social/2026-12-04-theater-koblenz-landesfoerderung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/theater-koblenz-laternen.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Theater_(Koblenz)_01.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3483,6 +3521,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 5
+    "2026-12-04": 7
   }
 }
