@@ -3376,6 +3376,44 @@
         "feed": "6b124b72a18c5738a017f321",
         "story": "6b124b7da18c5738a017f5af"
       }
+    },
+    {
+      "id": "neuwied-lions-adventssingen-schlosspark-2026-12-16",
+      "quelle": "Lions Club Neuwied-Andernach (via NR-Kurier/Antenne Koblenz)",
+      "url": "https://www.nr-kurier.de/artikel/179084-adventssingen-im-neuwieder-schlosspark-geht-in-die-zweite-runde",
+      "postedAt": "2026-12-04T07:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-neuwied-adventssingen-schlosspark.png",
+        "public/social/2026-12-04-neuwied-adventssingen-schlosspark-2.png",
+        "public/social/2026-12-04-neuwied-adventssingen-schlosspark-3.png",
+        "public/social/2026-12-04-neuwied-adventssingen-schlosspark-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-schloss-park.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuwied_34.jpg"
+      }
+    },
+    {
+      "id": "plaidt-charity-heavy-advent-2026-12-12",
+      "quelle": "MYtalhead (via BLICK aktuell)",
+      "url": "https://www.blick-aktuell.de/Andernach/Charity-Heavy-Advent-in-Plaidt-mit-Metal-Karaoke-und-Spendenaktion-684067.html",
+      "postedAt": "2026-12-04T07:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-plaidt-charity-heavy-advent.png",
+        "public/social/2026-12-04-plaidt-charity-heavy-advent-2.png",
+        "public/social/2026-12-04-plaidt-charity-heavy-advent-3.png",
+        "public/social/2026-12-04-plaidt-charity-heavy-advent-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/plaidt-panorama.jpg",
+        "urheber": "ChillingGrizzly",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Plaidt.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3390,6 +3428,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 1
+    "2026-12-04": 3
   }
 }
