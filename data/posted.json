@@ -3556,6 +3556,10 @@
         "urheber": "Lamiot",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:EVA-_Lanxmeer_Green_roof2_2009.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b12a08ee15760e45b659a06",
+        "story": "6b12a099cb86ad79094671e9"
       }
     },
     {
@@ -3575,6 +3579,10 @@
         "urheber": "MichaellaaRubio",
         "lizenz": "CC BY 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Classroom_with_greenchairs.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b12a0a2c9d39a7dab2e44db",
+        "story": "6b12a0ade15760e45b65a55f"
       }
     }
   ],
