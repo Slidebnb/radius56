@@ -3450,7 +3450,7 @@
       "id": "kreis-nr-b42-lkw-verbot-pruefung-2026-12-03",
       "quelle": "Kreisverwaltung Neuwied (via Antenne Koblenz)",
       "url": "https://antenne-koblenz.de/lkw-verbot-auf-der-b42-kreis-neuwied-prueft-die-regel-von-1992/",
-      "postedAt": "2026-12-04T09:30:00+01:00",
+      "postedAt": "2026-12-04T09:12:00+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-04-b42-lkw-verbot-pruefung.png",
@@ -3464,6 +3464,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Leutesdorf_001.JPG"
+      },
+      "bufferIds": {
+        "feed": "6b1275c757351355013d9f50",
+        "story": "6b1275d3d3e9383dde5e4e8a"
       }
     }
   ],
