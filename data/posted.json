@@ -3608,6 +3608,45 @@
         "feed": "6b12ae377c1731ef54a27bca",
         "story": "6b12ae42cb86ad79094e388d"
       }
+    },
+    {
+      "id": "neuwied-bahnbruecke-mittelweg-sperrung-maerz-2027",
+      "quelle": "Pressemitteilung (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179134-bauverzoegerungen-bei-bahnbruecke-in-neuwied--fertigstellung-erst-im-maerz-2027-erwartet",
+      "postedAt": "2026-12-04T14:10+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-neuwied-bahnbruecke-mittelweg-maerz-2027.png",
+        "public/social/2026-12-04-neuwied-bahnbruecke-mittelweg-maerz-2027-2.png",
+        "public/social/2026-12-04-neuwied-bahnbruecke-mittelweg-maerz-2027-3.png",
+        "public/social/2026-12-04-neuwied-bahnbruecke-mittelweg-maerz-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
+    },
+    {
+      "id": "nkvm-jahresgaben-andernach-neuwied-2026-12-04",
+      "quelle": "Neuer Kunstverein Mittelrhein (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-JAHRESGABEN-zweitausendsechsundzwanzig-item-9413.html",
+      "postedAt": "2026-12-04T14:10+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-nkvm-jahresgaben-andernach-neuwied.png",
+        "public/social/2026-12-04-nkvm-jahresgaben-andernach-neuwied-2.png",
+        "public/social/2026-12-04-nkvm-jahresgaben-andernach-neuwied-3.png",
+        "public/social/2026-12-04-nkvm-jahresgaben-andernach-neuwied-4.png",
+        "public/social/2026-12-04-nkvm-jahresgaben-andernach-neuwied-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/galerie-bilder-holzwand.jpg",
+        "urheber": "Joshua Tree National Park",
+        "lizenz": "Public Domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Marcia_Geiger_Exhibition_at_Black_Rock_Art_Gallery_(54378367019).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3622,6 +3661,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 11
+    "2026-12-04": 13
   }
 }
