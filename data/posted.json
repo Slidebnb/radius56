@@ -3445,6 +3445,26 @@
         "feed": "6b12677f5735135501369723",
         "story": "6b1267898bc82fb2c6121f18"
       }
+    },
+    {
+      "id": "kreis-nr-b42-lkw-verbot-pruefung-2026-12-03",
+      "quelle": "Kreisverwaltung Neuwied (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/lkw-verbot-auf-der-b42-kreis-neuwied-prueft-die-regel-von-1992/",
+      "postedAt": "2026-12-04T09:30:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-b42-lkw-verbot-pruefung.png",
+        "public/social/2026-12-04-b42-lkw-verbot-pruefung-2.png",
+        "public/social/2026-12-04-b42-lkw-verbot-pruefung-3.png",
+        "public/social/2026-12-04-b42-lkw-verbot-pruefung-4.png",
+        "public/social/2026-12-04-b42-lkw-verbot-pruefung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/leutesdorf-weinberge-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Leutesdorf_001.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -3459,6 +3479,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 4
+    "2026-12-04": 5
   }
 }
