@@ -3538,6 +3538,44 @@
         "feed": "6b12919d6e4a4454e3abf7ff",
         "story": "6b1291a909786b2fd7367bbe"
       }
+    },
+    {
+      "id": "koblenz-eigentuemerbefragung-klimaanpassung-2026-12-03",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261203-eigentuemerbefragung-zur-klimaanpassung-an-gebaeuden/",
+      "postedAt": "2026-12-04T12:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-koblenz-umfrage-klimaanpassung.png",
+        "public/social/2026-12-04-koblenz-umfrage-klimaanpassung-2.png",
+        "public/social/2026-12-04-koblenz-umfrage-klimaanpassung-3.png",
+        "public/social/2026-12-04-koblenz-umfrage-klimaanpassung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/gruendach-sedum-regenrinne.jpg",
+        "urheber": "Lamiot",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:EVA-_Lanxmeer_Green_roof2_2009.jpg"
+      }
+    },
+    {
+      "id": "neuwied-vhs-leitungswechsel-2026-12-04",
+      "quelle": "Stadt Neuwied (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Wechsel-an-der-Spitze-der-Volkshochschule-Neuwied-item-9414.html",
+      "postedAt": "2026-12-04T12:40:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-neuwied-vhs-neue-leitung.png",
+        "public/social/2026-12-04-neuwied-vhs-neue-leitung-2.png",
+        "public/social/2026-12-04-neuwied-vhs-neue-leitung-3.png",
+        "public/social/2026-12-04-neuwied-vhs-neue-leitung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/seminarraum-gruene-stuehle.jpg",
+        "urheber": "MichaellaaRubio",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Classroom_with_greenchairs.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3552,6 +3590,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 8
+    "2026-12-04": 10
   }
 }
