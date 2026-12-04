@@ -3487,6 +3487,10 @@
         "urheber": "Gepsimos",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:Azul_board_game.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1283aeff444ce6afffbcac",
+        "story": "6b1283b91f7dc009b2e34843"
       }
     },
     {
@@ -3506,6 +3510,10 @@
         "urheber": "Thomas Hummel",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Theater_(Koblenz)_01.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1283c2ff444ce6afffc1ee",
+        "story": "6b1283cd881f644bb5ccd306"
       }
     }
   ],
