@@ -3422,6 +3422,25 @@
         "feed": "6b12597455e39afb9a4ef9b5",
         "story": "6b12597f2fdb99400be7a659"
       }
+    },
+    {
+      "id": "koblenz-staedtebaufoerderung-2-9-mio-2026-12-03",
+      "quelle": "Land Rheinland-Pfalz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/staedtebau-geld-rund-29-millionen-euro-fuer-koblenzer-innenstadt-und-stadtteile/",
+      "postedAt": "2026-12-04T08:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-koblenz-staedtebaufoerderung.png",
+        "public/social/2026-12-04-koblenz-staedtebaufoerderung-2.png",
+        "public/social/2026-12-04-koblenz-staedtebaufoerderung-3.png",
+        "public/social/2026-12-04-koblenz-staedtebaufoerderung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-innenstadt-einkaufsstrasse.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Evakuierung_03_Koblenz_2011.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3436,6 +3455,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 3
+    "2026-12-04": 4
   }
 }
