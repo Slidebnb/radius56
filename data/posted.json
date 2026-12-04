@@ -3533,6 +3533,10 @@
         "urheber": "Wikitarisch",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Parked_electric_kick_scooters_in_Benediktbeuerer_Stra%C3%9Fe_(Munich)_02.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b12919d6e4a4454e3abf7ff",
+        "story": "6b1291a909786b2fd7367bbe"
       }
     }
   ],
@@ -3548,6 +3552,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 7
+    "2026-12-04": 8
   }
 }
