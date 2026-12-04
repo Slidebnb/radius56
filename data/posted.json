@@ -3515,6 +3515,25 @@
         "feed": "6b1283c2ff444ce6afffc1ee",
         "story": "6b1283cd881f644bb5ccd306"
       }
+    },
+    {
+      "id": "ppko-6403684-koblenz-fussgaengerzone-kontrollen",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6403684",
+      "postedAt": "2026-12-04T11:25:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-koblenz-fussgaengerzone-kontrollen.png",
+        "public/social/2026-12-04-koblenz-fussgaengerzone-kontrollen-2.png",
+        "public/social/2026-12-04-koblenz-fussgaengerzone-kontrollen-3.png",
+        "public/social/2026-12-04-koblenz-fussgaengerzone-kontrollen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/e-scooter-geparkt-strasse.jpg",
+        "urheber": "Wikitarisch",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parked_electric_kick_scooters_in_Benediktbeuerer_Stra%C3%9Fe_(Munich)_02.jpg"
+      }
     }
   ],
   "feedCount": {
