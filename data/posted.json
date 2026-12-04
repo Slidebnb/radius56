@@ -3584,6 +3584,26 @@
         "feed": "6b12a0a2c9d39a7dab2e44db",
         "story": "6b12a0ade15760e45b65a55f"
       }
+    },
+    {
+      "id": "andernach-koelsche-weihnacht-paveier-2026-12-04",
+      "quelle": "Festausschuss des Andernacher Karnevals / Andernach.net (via BLICK aktuell)",
+      "url": "https://www.blick-aktuell.de/Berichte/Koelsche-Weihnacht-Die-Paveier-bringen-vorweihnachtliche-Stimmung-nach-Andernach-680108.html",
+      "postedAt": "2026-12-04T13:35:00+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-04-andernach-koelsche-weihnacht-paveier.png",
+        "public/social/2026-12-04-andernach-koelsche-weihnacht-paveier-2.png",
+        "public/social/2026-12-04-andernach-koelsche-weihnacht-paveier-3.png",
+        "public/social/2026-12-04-andernach-koelsche-weihnacht-paveier-4.png",
+        "public/social/2026-12-04-andernach-koelsche-weihnacht-paveier-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-mittelrheinhalle.jpg",
+        "urheber": "Frank Vincentz",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_-_Konrad-Adenauer-Allee_-_Mittelrheinhalle_01_ies.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3598,6 +3618,6 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 10
+    "2026-12-04": 11
   }
 }
