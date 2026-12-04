@@ -3626,6 +3626,10 @@
         "urheber": "Symbolbild (KI, Higgsfield)",
         "lizenz": "KI-generiert",
         "url": ""
+      },
+      "bufferIds": {
+        "feed": "6b12bbf0b8335b08b400fe06",
+        "story": "6b12bbfb60279ccfc29ec942"
       }
     },
     {
@@ -3646,6 +3650,10 @@
         "urheber": "Joshua Tree National Park",
         "lizenz": "Public Domain",
         "url": "https://commons.wikimedia.org/wiki/File:Marcia_Geiger_Exhibition_at_Black_Rock_Art_Gallery_(54378367019).jpg"
+      },
+      "bufferIds": {
+        "feed": "6b12bc0389e9db00187ec062",
+        "story": "6b12bc0e60279ccfc29ed1b7"
       }
     }
   ],
