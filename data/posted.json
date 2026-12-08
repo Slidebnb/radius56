@@ -4236,7 +4236,8 @@
       "bufferIds": {
         "feed": "6b181df3800d63eb533a6909",
         "story": "6b181dfe8230dc0148e95026"
-      }
+      },
+      "offen": "Feed NICHT veröffentlicht (Buffer-Fehler 'daily posting limit', 08.12. 16:10) – nur Story ist online; Feed am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
     },
     {
       "id": "kreis-nr-muellabfuhr-feiertage-2026-27",
@@ -4259,7 +4260,8 @@
       "bufferIds": {
         "feed": "6b181e0a800d63eb533a811d",
         "story": "6b181e158670b4ddc99ae771"
-      }
+      },
+      "offen": "Feed NICHT veröffentlicht (Buffer-Fehler, Tageslimit 08.12.) – nur Story ist online; Feed am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
     },
     {
       "id": "koblenz-caritas-heiligabend-in-gemeinschaft-2026-12-24",
@@ -4282,7 +4284,8 @@
       "bufferIds": {
         "feed": "6b181e208230dc0148e9682f",
         "story": "6b181e2bf4c89940b4bc4c73"
-      }
+      },
+      "offen": "Feed UND Story NICHT veröffentlicht (Buffer-Fehler, Tageslimit 08.12.) – beides am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
     },
     {
       "id": "lahnstein-jagd-niederlahnstein-2026-12-18",
@@ -4318,6 +4321,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 27
+    "2026-12-08": 24
   }
 }
