@@ -4026,6 +4026,46 @@
         "feed": "6b17d7d6bd0c3ba47c0ff448",
         "story": "6b17d7e1f2d1e54d1c7cbbc4"
       }
+    },
+    {
+      "id": "neuwied-friedenslicht-niederbieber-2026-12-13",
+      "quelle": "Pfadfinder Stamm St. Bonifatius (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179156-symbol-des-miteinanders--pfadfinder-bringen-das-friedenslicht-nach-niederbieber",
+      "postedAt": "2026-12-08T12:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-13-neuwied-friedenslicht-niederbieber.png",
+        "public/social/2026-12-13-neuwied-friedenslicht-niederbieber-2.png",
+        "public/social/2026-12-13-neuwied-friedenslicht-niederbieber-3.png",
+        "public/social/2026-12-13-neuwied-friedenslicht-niederbieber-4.png",
+        "public/social/2026-12-13-neuwied-friedenslicht-niederbieber-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/friedenslicht-laterne.jpg",
+        "urheber": "Simon Mannweiler",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Friedenslicht_Bethlehem_Bergkapelle_Illingen_(2019-03).jpg"
+      }
+    },
+    {
+      "id": "kreis-nr-abfalltipp-geschenkpapier-2026-12-07",
+      "quelle": "Abfallwirtschaft Kreis Neuwied (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Abfalltipp-Geschenke-muellfrei-verpacken-item-9435.html",
+      "postedAt": "2026-12-08T12:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier.png",
+        "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier-2.png",
+        "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier-3.png",
+        "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier-4.png",
+        "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/geschenkpapier-bunt.jpg",
+        "urheber": "Åsta",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Coloured_gift_paper.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4041,6 +4081,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 16
+    "2026-12-08": 18
   }
 }
