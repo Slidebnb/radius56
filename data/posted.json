@@ -4145,6 +4145,63 @@
         "feed": "6b1801f5c8594894df7cb629",
         "story": "6b1802004ae38077d692e2a5"
       }
+    },
+    {
+      "id": "neuwied-oberbieber-lucia-winterkonzert-talvik-2026-12-15",
+      "quelle": "Folk on the Rhine / Gastro Glück (Pressemitteilung, via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179048-sofia-talvik-bringt-schwedisches-winterkonzert-nach-neuwied-oberbieber",
+      "postedAt": "2026-12-08T15:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-oberbieber-lucia-winterkonzert.png",
+        "public/social/2026-12-08-neuwied-oberbieber-lucia-winterkonzert-2.png",
+        "public/social/2026-12-08-neuwied-oberbieber-lucia-winterkonzert-3.png",
+        "public/social/2026-12-08-neuwied-oberbieber-lucia-winterkonzert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/gitarre-akustik-closeup.jpg",
+        "urheber": "Pisethinfo",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Close-up_Acoustic_Guitar.jpg"
+      }
+    },
+    {
+      "id": "waldbreitbach-tonart-adventskonzert-2026-12-13",
+      "quelle": "Vokalensemble TonART Neuwied (Pressemitteilung, via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179192-adventskonzert-mit-tonart-neuwied-in-waldbreitbach",
+      "postedAt": "2026-12-08T15:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-waldbreitbach-tonart-adventskonzert.png",
+        "public/social/2026-12-08-waldbreitbach-tonart-adventskonzert-2.png",
+        "public/social/2026-12-08-waldbreitbach-tonart-adventskonzert-3.png",
+        "public/social/2026-12-08-waldbreitbach-tonart-adventskonzert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/adventskranz-kerzen.jpg",
+        "urheber": "PHILIP János",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg"
+      }
+    },
+    {
+      "id": "bendorf-sayner-huette-kleiner-lord-lesetheater-2026-12-19",
+      "quelle": "Stiftung Sayner Hütte (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Ein-Weihnachtsklassiker-auf-der-Sayner-Huette-Der-kleine-Lord-als-Lesetheater-item-9433.html",
+      "postedAt": "2026-12-08T15:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-bendorf-sayner-huette-kleiner-lord.png",
+        "public/social/2026-12-08-bendorf-sayner-huette-kleiner-lord-2.png",
+        "public/social/2026-12-08-bendorf-sayner-huette-kleiner-lord-3.png",
+        "public/social/2026-12-08-bendorf-sayner-huette-kleiner-lord-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/sayner-huette-giesshalle-innen.jpg",
+        "urheber": "Marion Halft",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2019_Giesshalle_Sayner_H%C3%BCtte_(02).jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4160,6 +4217,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 21
+    "2026-12-08": 24
   }
 }
