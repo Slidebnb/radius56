@@ -3910,6 +3910,44 @@
         "feed": "6b17bba06b08eb5005fc2f20",
         "story": "6b17bbab9f970713727b4a45"
       }
+    },
+    {
+      "id": "pdnr-6405767-b256-strassenhaus-bonefeld-unsicherer-pkw",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Straßenhaus)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6405767",
+      "postedAt": "2026-12-08T10:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-bonefeld-b256-unsicherer-pkw.png",
+        "public/social/2026-12-08-bonefeld-b256-unsicherer-pkw-2.png",
+        "public/social/2026-12-08-bonefeld-b256-unsicherer-pkw-3.png",
+        "public/social/2026-12-08-bonefeld-b256-unsicherer-pkw-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/landstrasse-winter-baeume.jpg",
+        "urheber": "Dietmar Rabich",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Dernekamp,_Wirtschaftsweg_--_2021_--_9407.jpg"
+      }
+    },
+    {
+      "id": "pdnr-6405739-puderbach-einbruch-einfamilienhaus",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Straßenhaus)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6405739",
+      "postedAt": "2026-12-08T10:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-puderbach-einbruch-einfamilienhaus.png",
+        "public/social/2026-12-08-puderbach-einbruch-einfamilienhaus-2.png",
+        "public/social/2026-12-08-puderbach-einbruch-einfamilienhaus-3.png",
+        "public/social/2026-12-08-puderbach-einbruch-einfamilienhaus-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/puderbach-winter.jpg",
+        "urheber": "Otto Fetti",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_winterliche_Puderbach-LF.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -3925,6 +3963,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 11
+    "2026-12-08": 13
   }
 }
