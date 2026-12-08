@@ -3956,6 +3956,64 @@
         "feed": "6b17c997ba8b7883dc96f027",
         "story": "6b17c9a20d89778d6203f5e6"
       }
+    },
+    {
+      "id": "neuwied-pegelalarm-heimagenten-deich-2026-12-06",
+      "quelle": "Stadt Neuwied (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Alarm-am-Deich-Jetzt-sind-die-Kinder-gefragt-item-9437.html",
+      "postedAt": "2026-12-08T11:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-pegelalarm-deich-schnitzeljagd.png",
+        "public/social/2026-12-08-neuwied-pegelalarm-deich-schnitzeljagd-2.png",
+        "public/social/2026-12-08-neuwied-pegelalarm-deich-schnitzeljagd-3.png",
+        "public/social/2026-12-08-neuwied-pegelalarm-deich-schnitzeljagd-4.png",
+        "public/social/2026-12-08-neuwied-pegelalarm-deich-schnitzeljagd-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-deich-pegelturm.jpg",
+        "urheber": "Denkmalfotograf",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      }
+    },
+    {
+      "id": "koblenz-stadtbibliothek-weihnachtliche-vorlesestunde-2026-12-10",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261204-weihnachtliche-vorlesestunde-fuer-kinder-in-der-stadtbibliothek/",
+      "postedAt": "2026-12-08T11:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-10-koblenz-stadtbibliothek-weihnachtliche-vorlesestunde.png",
+        "public/social/2026-12-10-koblenz-stadtbibliothek-weihnachtliche-vorlesestunde-2.png",
+        "public/social/2026-12-10-koblenz-stadtbibliothek-weihnachtliche-vorlesestunde-3.png",
+        "public/social/2026-12-10-koblenz-stadtbibliothek-weihnachtliche-vorlesestunde-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/forum-confluentes-koblenz.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Forum_Confluentes_%2B_Mittelrhein_01_Koblenz_2013.jpg"
+      }
+    },
+    {
+      "id": "andernach-muellsammelaktion-pro-rheinheit-2026-12-12",
+      "quelle": "Projektgruppe Pro R(h)einheit (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/muellsammeln-in-andernach-pro-rheinheit-ruft-am-12-dezember-zum-mitmachen-auf/",
+      "postedAt": "2026-12-08T11:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-andernach-muellsammelaktion-pro-rheinheit.png",
+        "public/social/2026-12-12-andernach-muellsammelaktion-pro-rheinheit-2.png",
+        "public/social/2026-12-12-andernach-muellsammelaktion-pro-rheinheit-3.png",
+        "public/social/2026-12-12-andernach-muellsammelaktion-pro-rheinheit-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-rheinanlagen-konrad-adenauer-allee.jpg",
+        "urheber": "Frank Vincentz",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_-_Konrad-Adenauer-Allee_-_Rheinanlagen_04_ies.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3971,6 +4029,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 13
+    "2026-12-08": 16
   }
 }
