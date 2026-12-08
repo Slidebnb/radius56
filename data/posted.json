@@ -4283,6 +4283,25 @@
         "feed": "6b181e208230dc0148e9682f",
         "story": "6b181e2bf4c89940b4bc4c73"
       }
+    },
+    {
+      "id": "lahnstein-jagd-niederlahnstein-2026-12-18",
+      "quelle": "Stadt Lahnstein (via News Koblenz)",
+      "url": "https://news-koblenz.de/jagd-am-18-dezember-in-lahnstein_57858.html",
+      "postedAt": "2026-12-08T17:25+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/symbol-forstweg.jpg",
+        "urheber": "Lugrund",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2024_Luttergrund_P20303.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-18-lahnstein-jagd-niederlahnstein.png",
+        "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-2.png",
+        "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-3.png",
+        "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -4298,6 +4317,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 27
+    "2026-12-08": 28
   }
 }
