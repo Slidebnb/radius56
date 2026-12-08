@@ -3975,6 +3975,10 @@
         "urheber": "Denkmalfotograf",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17d7adda1cd13e109c51c2",
+        "story": "6b17d7b8bd0c3ba47c0fde04"
       }
     },
     {
@@ -3994,6 +3998,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Forum_Confluentes_%2B_Mittelrhein_01_Koblenz_2013.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17d7c2bd0c3ba47c0fe510",
+        "story": "6b17d7ceda1cd13e109c695c"
       }
     },
     {
@@ -4013,6 +4021,10 @@
         "urheber": "Frank Vincentz",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Andernach_-_Konrad-Adenauer-Allee_-_Rheinanlagen_04_ies.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17d7d6bd0c3ba47c0ff448",
+        "story": "6b17d7e1f2d1e54d1c7cbbc4"
       }
     }
   ],
