@@ -3817,6 +3817,45 @@
         "feed": "6b179ff0a28b87b0a41ded74",
         "story": "6b179ffcee2d0d48821806b9"
       }
+    },
+    {
+      "id": "lahnstein-hallenbad-feiertage-schliesstage-2026",
+      "quelle": "Stadt Lahnstein / Bäderbetriebe (via WW-Kurier)",
+      "url": "https://www.ww-kurier.de/artikel/179238-geaenderte--ffnungszeiten-im-lahnsteiner-hallenbad-zur-weihnachtszeit",
+      "postedAt": "2026-12-08T08:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-lahnstein-hallenbad-feiertage.png",
+        "public/social/2026-12-08-lahnstein-hallenbad-feiertage-2.png",
+        "public/social/2026-12-08-lahnstein-hallenbad-feiertage-3.png",
+        "public/social/2026-12-08-lahnstein-hallenbad-feiertage-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schwimmbecken-startblock.jpg",
+        "urheber": "Markus Spiske",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      }
+    },
+    {
+      "id": "kvhs-neuwied-programm-semester-1-2027",
+      "quelle": "KreisVolkshochschule Neuwied (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Neues-entdecken-Zukunft-gestalten-item-9431.html",
+      "postedAt": "2026-12-08T08:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-kvhs-neuwied-semester-2027.png",
+        "public/social/2026-12-08-kvhs-neuwied-semester-2027-2.png",
+        "public/social/2026-12-08-kvhs-neuwied-semester-2027-3.png",
+        "public/social/2026-12-08-kvhs-neuwied-semester-2027-4.png",
+        "public/social/2026-12-08-kvhs-neuwied-semester-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/seminarraum-gruene-stuehle.jpg",
+        "urheber": "MichaellaaRubio",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Classroom_with_greenchairs.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3832,6 +3871,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 7
+    "2026-12-08": 9
   }
 }
