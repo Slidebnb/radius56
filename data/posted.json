@@ -4079,7 +4079,7 @@
       "id": "kreis-nr-schulbau-foerderung-1-1-mio-2026-12-08",
       "quelle": "Bildungsministerium RLP (via Antenne Koblenz / BLICK aktuell)",
       "url": "https://antenne-koblenz.de/schulbau-im-kreis-neuwied-1-124-081-euro-vom-land-fuer-vier-projekte/",
-      "postedAt": "2026-12-08T13:25+01:00",
+      "postedAt": "2026-12-08T13:12+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-08-kreis-nr-schulbau-foerderung-1-1-mio.png",
@@ -4092,13 +4092,17 @@
         "urheber": "Abaddon1337",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17f3f103b357dfac9d9a0a",
+        "story": "6b17f3fc03b357dfac9da229"
       }
     },
     {
       "id": "neuwied-raiffeisenring-anlaufstelle-sparkasse-2026-12-08",
       "quelle": "Stadt Neuwied / Sparkasse Neuwied / GSG (via Antenne Koblenz / BLICK aktuell)",
       "url": "https://antenne-koblenz.de/neue-anlaufstelle-im-raiffeisenring-quartier-soziales-und-bank-unter-einem-dach/",
-      "postedAt": "2026-12-08T13:25+01:00",
+      "postedAt": "2026-12-08T13:12+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse.png",
@@ -4112,6 +4116,10 @@
         "urheber": "Frila",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Heddesdorf_1.JPG"
+      },
+      "bufferIds": {
+        "feed": "6b17f40464c225a487223a33",
+        "story": "6b17f40f03b357dfac9dacff"
       }
     }
   ],
