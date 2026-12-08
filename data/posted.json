@@ -3655,6 +3655,82 @@
         "feed": "6b12bc0389e9db00187ec062",
         "story": "6b12bc0e60279ccfc29ed1b7"
       }
+    },
+    {
+      "id": "pdnr-6405613-rengsdorf-feuerwerk-b256",
+      "quelle": "Polizeidirektion Neuwied/Rhein (PI Straßenhaus)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6405613",
+      "postedAt": "2026-12-08T06:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-rengsdorf-feuerwerk-b256.png",
+        "public/social/2026-12-08-rengsdorf-feuerwerk-b256-2.png",
+        "public/social/2026-12-08-rengsdorf-feuerwerk-b256-3.png",
+        "public/social/2026-12-08-rengsdorf-feuerwerk-b256-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/rengsdorf-butterpfad-strasse.jpg",
+        "urheber": "Cyfal",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Butterpfad_near_Rengsdorf,_Germany,_view_in_eastern_direction.jpg"
+      }
+    },
+    {
+      "id": "koblenz-leinpfad-ehrenbreitstein-urbar-oeffnet-2026-12-11",
+      "quelle": "Kreisverwaltung Mayen-Koblenz / Stadt Koblenz (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/koblenz-baut-weiter-leinpfad-oeffnet-wieder-neues-ordnungsamt-im-gespraech/",
+      "postedAt": "2026-12-08T06:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-leinpfad-ehrenbreitstein-urbar-oeffnet.png",
+        "public/social/2026-12-08-leinpfad-ehrenbreitstein-urbar-oeffnet-2.png",
+        "public/social/2026-12-08-leinpfad-ehrenbreitstein-urbar-oeffnet-3.png",
+        "public/social/2026-12-08-leinpfad-ehrenbreitstein-urbar-oeffnet-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
+    },
+    {
+      "id": "neuwied-pulse-of-europe-europafeier-2026-12-12",
+      "quelle": "Pulse of Europe Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179234-adventliche-europafeier-in-neuwied--pulse-of-europe-laedt-ein",
+      "postedAt": "2026-12-08T06:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-europafeier-rheinanlagen.png",
+        "public/social/2026-12-08-neuwied-europafeier-rheinanlagen-2.png",
+        "public/social/2026-12-08-neuwied-europafeier-rheinanlagen-3.png",
+        "public/social/2026-12-08-neuwied-europafeier-rheinanlagen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-deich-pegelturm.jpg",
+        "urheber": "Denkmalfotograf",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      }
+    },
+    {
+      "id": "koblenz-voices-for-christmas-pfaffendorf-2026-12-12",
+      "quelle": "Benefizchor Michael Brill e.V. / Ev. Kirchengemeinde Koblenz-Pfaffendorf (via BLICK aktuell)",
+      "url": "https://www.blick-aktuell.de/Koblenz/Benefiz-Weihnachtskonzert-Voices-for-Christmas-in-Koblenz-unterstuetzt-Wunschbaum-Aktion-681306.html",
+      "postedAt": "2026-12-08T06:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-koblenz-voices-for-christmas-pfaffendorf.png",
+        "public/social/2026-12-08-koblenz-voices-for-christmas-pfaffendorf-2.png",
+        "public/social/2026-12-08-koblenz-voices-for-christmas-pfaffendorf-3.png",
+        "public/social/2026-12-08-koblenz-voices-for-christmas-pfaffendorf-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-pfaffendorf-ev-kirche.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Evangelische_Kirche_Pfaffendorf_04_Koblenz_2014.jpg"
+      }
     }
   ],
   "feedCount": {
