@@ -3864,6 +3864,44 @@
         "feed": "6b17ae34eec48920d0f66e6b",
         "story": "6b17ae3fe9a01f6c1cad53eb"
       }
+    },
+    {
+      "id": "pdnr-6405604-linz-unfallflucht-asbacher-strasse",
+      "quelle": "Polizeidirektion Neuwied/Rhein",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6405604",
+      "postedAt": "2026-12-08T09:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-linz-unfallflucht-asbacher-strasse.png",
+        "public/social/2026-12-08-linz-unfallflucht-asbacher-strasse-2.png",
+        "public/social/2026-12-08-linz-unfallflucht-asbacher-strasse-3.png",
+        "public/social/2026-12-08-linz-unfallflucht-asbacher-strasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/linz-rathaus-winter.jpg",
+        "urheber": "Image-Improver Bonn",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Linz_am_Rhein_Marktplatz_14_Rathaus.jpg"
+      }
+    },
+    {
+      "id": "neuwied-weihnachtstheater-67-einlass-1430-2026-12-10",
+      "quelle": "Stadt Neuwied (via NR-Kurier / Lebendiges Neuwied)",
+      "url": "https://www.nr-kurier.de/artikel/179260-weihnachtstheater-67--in-neuwied--einlass-fuer-dezembertermine-ab-14-30-uhr",
+      "postedAt": "2026-12-08T09:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-weihnachtstheater-67-einlass.png",
+        "public/social/2026-12-08-neuwied-weihnachtstheater-67-einlass-2.png",
+        "public/social/2026-12-08-neuwied-weihnachtstheater-67-einlass-3.png",
+        "public/social/2026-12-08-neuwied-weihnachtstheater-67-einlass-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-schloss-park.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuwied_34.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -3879,6 +3917,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 9
+    "2026-12-08": 11
   }
 }
