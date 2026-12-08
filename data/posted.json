@@ -4031,7 +4031,7 @@
       "id": "neuwied-friedenslicht-niederbieber-2026-12-13",
       "quelle": "Pfadfinder Stamm St. Bonifatius (via NR-Kurier)",
       "url": "https://www.nr-kurier.de/artikel/179156-symbol-des-miteinanders--pfadfinder-bringen-das-friedenslicht-nach-niederbieber",
-      "postedAt": "2026-12-08T12:35+01:00",
+      "postedAt": "2026-12-08T12:13+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-13-neuwied-friedenslicht-niederbieber.png",
@@ -4045,13 +4045,17 @@
         "urheber": "Simon Mannweiler",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Friedenslicht_Bethlehem_Bergkapelle_Illingen_(2019-03).jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17e6318962363c25044797",
+        "story": "6b17e63c2ad9763be737a224"
       }
     },
     {
       "id": "kreis-nr-abfalltipp-geschenkpapier-2026-12-07",
       "quelle": "Abfallwirtschaft Kreis Neuwied (via Lebendiges Neuwied)",
       "url": "https://www.lebendiges-neuwied.de/News-Abfalltipp-Geschenke-muellfrei-verpacken-item-9435.html",
-      "postedAt": "2026-12-08T12:35+01:00",
+      "postedAt": "2026-12-08T12:13+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-07-kreis-nr-abfalltipp-geschenkpapier.png",
@@ -4065,6 +4069,10 @@
         "urheber": "Åsta",
         "lizenz": "CC BY 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Coloured_gift_paper.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b17e646f8ddceb224c70d02",
+        "story": "6b17e65107c0aaa851da3581"
       }
     }
   ],
