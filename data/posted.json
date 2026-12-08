@@ -4074,6 +4074,45 @@
         "feed": "6b17e646f8ddceb224c70d02",
         "story": "6b17e65107c0aaa851da3581"
       }
+    },
+    {
+      "id": "kreis-nr-schulbau-foerderung-1-1-mio-2026-12-08",
+      "quelle": "Bildungsministerium RLP (via Antenne Koblenz / BLICK aktuell)",
+      "url": "https://antenne-koblenz.de/schulbau-im-kreis-neuwied-1-124-081-euro-vom-land-fuer-vier-projekte/",
+      "postedAt": "2026-12-08T13:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-kreis-nr-schulbau-foerderung-1-1-mio.png",
+        "public/social/2026-12-08-kreis-nr-schulbau-foerderung-1-1-mio-2.png",
+        "public/social/2026-12-08-kreis-nr-schulbau-foerderung-1-1-mio-3.png",
+        "public/social/2026-12-08-kreis-nr-schulbau-foerderung-1-1-mio-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/klassenzimmer-grundschule.jpg",
+        "urheber": "Abaddon1337",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+      }
+    },
+    {
+      "id": "neuwied-raiffeisenring-anlaufstelle-sparkasse-2026-12-08",
+      "quelle": "Stadt Neuwied / Sparkasse Neuwied / GSG (via Antenne Koblenz / BLICK aktuell)",
+      "url": "https://antenne-koblenz.de/neue-anlaufstelle-im-raiffeisenring-quartier-soziales-und-bank-unter-einem-dach/",
+      "postedAt": "2026-12-08T13:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse.png",
+        "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse-2.png",
+        "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse-3.png",
+        "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse-4.png",
+        "public/social/2026-12-08-neuwied-raiffeisenring-anlaufstelle-sparkasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-heddesdorf-ev-kirche.jpg",
+        "urheber": "Frila",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Heddesdorf_1.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -4089,6 +4128,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 18
+    "2026-12-08": 20
   }
 }
