@@ -4121,6 +4121,26 @@
         "feed": "6b17f40464c225a487223a33",
         "story": "6b17f40f03b357dfac9dacff"
       }
+    },
+    {
+      "id": "neuwied-zoo-soforthilfe-stadtrat-2026-12-10",
+      "quelle": "Antrag von CDU, Grüne, BSW, FWG, FDP, Ich tu's, SPD im Stadtrat Neuwied (Pressemitteilung, via NR-Kurier / Lebendiges Neuwied)",
+      "url": "https://www.nr-kurier.de/artikel/179173-der-zoo-neuwied-benoetigt-dringend-unterstuetzung",
+      "postedAt": "2026-12-08T14:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-neuwied-zoo-soforthilfe-stadtrat.png",
+        "public/social/2026-12-08-neuwied-zoo-soforthilfe-stadtrat-2.png",
+        "public/social/2026-12-08-neuwied-zoo-soforthilfe-stadtrat-3.png",
+        "public/social/2026-12-08-neuwied-zoo-soforthilfe-stadtrat-4.png",
+        "public/social/2026-12-08-neuwied-zoo-soforthilfe-stadtrat-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-zoo-eingang.jpg",
+        "urheber": "A.Savin",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Zoo-neuwied-eingang.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4136,6 +4156,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 20
+    "2026-12-08": 21
   }
 }
