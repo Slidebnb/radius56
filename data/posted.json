@@ -3673,6 +3673,10 @@
         "urheber": "Cyfal",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Butterpfad_near_Rengsdorf,_Germany,_view_in_eastern_direction.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1791b7633bd0885bb58b2d",
+        "story": "6b1791c2ca111b1e8732300f"
       }
     },
     {
@@ -3692,6 +3696,10 @@
         "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1791c98f7a00e624f88b27",
+        "story": "6b1791d4fefd84487b457add"
       }
     },
     {
@@ -3711,6 +3719,10 @@
         "urheber": "Denkmalfotograf",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1791dcca111b1e873237bd",
+        "story": "6b1791e78f7a00e624f89685"
       }
     },
     {
@@ -3730,6 +3742,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Evangelische_Kirche_Pfaffendorf_04_Koblenz_2014.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1791f28f7a00e624f89b94",
+        "story": "6b1791fd633bd0885bb5ae50"
       }
     }
   ],
@@ -3745,6 +3761,7 @@
     "2026-12-01": 12,
     "2026-12-02": 22,
     "2026-12-03": 16,
-    "2026-12-04": 13
+    "2026-12-04": 13,
+    "2026-12-08": 4
   }
 }
