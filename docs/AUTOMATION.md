@@ -55,10 +55,25 @@ Linz, Bad Hönningen, Dierdorf, Montabaur, Mayen-Koblenz). Instagram: @radius56.
    Sport, Wetter, Service-Tipps. Wenn es keine frische Eilmeldung gibt, aktiv nach solchen
    allgemeinen Themen der kommenden Tage suchen und daraus posten.
 2. Keine Doppelten: jede Meldung bekommt eine `id`, abgleichen mit `data/posted.json`.
-3. **Feed UND Story, kein Limit (Entscheidung Wladi, 24.11.2026, ersetzt das frühere 4er-Limit):**
-   Jede geeignete Meldung wird IMMER zweimal veröffentlicht – als Feed-Beitrag (format "feed")
-   und als Story (format "story"). Keine Obergrenze pro Tag; `feedCount` wird nur noch gezählt,
-   nicht begrenzt. **Sofort veröffentlichen, nichts einplanen:** alles direkt mit `shareNow`.
+3. **Feed UND Story, max. 15 Beiträge pro Tag (Entscheidung Wladi, 08.12.2026, ersetzt „kein Limit“
+   vom 24.11.2026):** Jede gepostete Meldung wird IMMER zweimal veröffentlicht – als Feed-Beitrag
+   (format "feed") und als Story (format "story"). Pro Kalendertag höchstens **15 Feed-Beiträge**
+   (= 15 Meldungen, mit Stories 30 Instagram-Posts – sicher unter Instagrams Grenze von 50 pro Tag,
+   die am 08.12.2026 überschritten wurde). `feedCount[<Datum>]` in `data/posted.json` vor jedem
+   Post prüfen; bei 15 wird an diesem Tag nichts mehr gepostet (Ausnahme: siehe unten).
+   **Nur die wichtigsten Meldungen posten** – Reihenfolge:
+   1. Gefahr/Warnung: Unwetter, Hochwasser, aktive Vermisstenfahndungen, Warnungen der Polizei,
+      größere Brände/Unfälle mit Auswirkungen, Zeugenaufrufe zu schweren Taten
+   2. Verkehr & Alltag: Sperrungen, Umleitungen, Bus/Bahn, Müllabfuhr, Öffnungszeiten, Fristen
+   3. Große Termine mit vielen Besuchern (Weihnachtsmärkte, Feste, große Konzerte) und feste
+      Formate (Dein Wochenende, Frage der Woche, Wochenrückblick)
+   4. Wichtige Beschlüsse/Nachrichten aus Städten und Kreisen (Geld, Bauprojekte, Eröffnungen)
+   Kleinkram weglassen (kleine Lesungen, Vereinsinterna, Ehrungen, Routine-Kontrollen, kleine
+   Einbrüche/Unfallfluchten ohne Zeugenwert) – solche Termine lieber im „Dein Wochenende“ sammeln.
+   **Über den Tag verteilen:** bis 12 Uhr höchstens 6, bis 18 Uhr höchstens 12 Beiträge, damit
+   für Eilmeldungen am Abend Platz bleibt. Ausnahme: echte Gefahrenlage (Stufe 1) darf auch nach
+   dem 15. Beitrag gepostet werden, solange Instagrams Grenze nicht erreicht ist.
+   **Sofort veröffentlichen, nichts einplanen:** alles direkt mit `shareNow`.
 4. In `data/posted.json` pro Meldung ein Eintrag mit `"format": "feed+story"`.
 5. Keine Namen, Kennzeichen, Hausnummern oder Fotos von Betroffenen. Bei Unfällen keine
    Spekulation über Schuld. Bei Vermisstenfahndungen nur aktive Fahndungen der Polizei, mit Link.
