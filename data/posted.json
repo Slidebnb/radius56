@@ -4214,6 +4214,63 @@
         "feed": "6b1810605d876135eec7fbad",
         "story": "6b18106ba198f3ba2e595c2e"
       }
+    },
+    {
+      "id": "ppko-6406249-koblenz-neuendorf-brandstiftungen",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6406249",
+      "postedAt": "2026-12-08T16:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-koblenz-neuendorf-brandstiftungen.png",
+        "public/social/2026-12-08-koblenz-neuendorf-brandstiftungen-2.png",
+        "public/social/2026-12-08-koblenz-neuendorf-brandstiftungen-3.png",
+        "public/social/2026-12-08-koblenz-neuendorf-brandstiftungen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-neuendorf-st-peter.jpg",
+        "urheber": "Michielverbeek",
+        "lizenz": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Koblenz-Neuendorf,_Pfarrkirche_Sankt_Peter_Dm_IMG_2267_2024-06-01_10.18.jpg"
+      }
+    },
+    {
+      "id": "kreis-nr-muellabfuhr-feiertage-2026-27",
+      "quelle": "Abfallwirtschaft Landkreis Neuwied (via Lebendiges Neuwied)",
+      "url": "https://www.lebendiges-neuwied.de/News-Verschobene-Muellabfuhr-und-Schliessung-der-item-9442.html",
+      "postedAt": "2026-12-08T16:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-kreis-nr-muellabfuhr-feiertage.png",
+        "public/social/2026-12-08-kreis-nr-muellabfuhr-feiertage-2.png",
+        "public/social/2026-12-08-kreis-nr-muellabfuhr-feiertage-3.png",
+        "public/social/2026-12-08-kreis-nr-muellabfuhr-feiertage-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      }
+    },
+    {
+      "id": "koblenz-caritas-heiligabend-in-gemeinschaft-2026-12-24",
+      "quelle": "Caritasverband Koblenz und Kirchengemeinden (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/heiligabend-in-gemeinschaft-wer-an-weihnachten-allein-ist-ist-in-koblenz-willkommen/",
+      "postedAt": "2026-12-08T16:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-08-koblenz-heiligabend-in-gemeinschaft.png",
+        "public/social/2026-12-08-koblenz-heiligabend-in-gemeinschaft-2.png",
+        "public/social/2026-12-08-koblenz-heiligabend-in-gemeinschaft-3.png",
+        "public/social/2026-12-08-koblenz-heiligabend-in-gemeinschaft-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/adventskranz-kerzen.jpg",
+        "urheber": "PHILIP János",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4229,6 +4286,6 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 24
+    "2026-12-08": 27
   }
 }
