@@ -4363,7 +4363,7 @@
       "id": "koblenz-verwaltung-zwischen-den-jahren-2026",
       "quelle": "Stadt Koblenz",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261208-stadtverwaltung-koblenz-schliesst-zwischen-weihnachten-und-neujahr/",
-      "postedAt": "2026-12-09T12:25+01:00",
+      "postedAt": "2026-12-09T12:11+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-09-koblenz-verwaltung-zwischen-den-jahren.png",
@@ -4377,6 +4377,10 @@
         "urheber": "Thomas Hummel",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Jesuitenplatz_(Koblenz)_02.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1937519ed241940f4e8e20",
+        "story": "6b19375c93670c79de1770cf"
       }
     }
   ],
