@@ -4485,6 +4485,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1945698f0a94e27994668d",
+        "story": "6b19457468f7037a5cd30e51"
       }
     },
     {
@@ -4505,6 +4509,10 @@
         "urheber": "Abaddon1337",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b19457c485ba4d17f001ced",
+        "story": "6b1945878f0a94e2799478e8"
       }
     }
   ],
