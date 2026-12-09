@@ -1,0 +1,523 @@
+{
+  "stand": "2026-12-09",
+  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken.",
+  "betriebe": [
+    {
+      "name": "Lohmann GmbH & Co. KG",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Industrie",
+      "website": "https://lohmann-tapes.com",
+      "karriereUrl": "https://lohmann-tapes.com/careers/vacancies",
+      "abruf": "lesbar",
+      "hinweis": "softgarden-Portal, Stellen in Neuwied"
+    },
+    {
+      "name": "Stadtverwaltung Neuwied",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Öffentlich",
+      "website": "https://www.neuwied.de",
+      "karriereUrl": "https://www.neuwied.de/karriere",
+      "abruf": "lesbar",
+      "hinweis": "Kita, Forst, duales Studium; Bewerbung über Interamt"
+    },
+    {
+      "name": "Kreisverwaltung Neuwied",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Öffentlich",
+      "website": "https://www.kreis-neuwied.de",
+      "karriereUrl": "https://www.kreis-neuwied.de/aktuelles/stellenangebote/",
+      "abruf": "nur Suche",
+      "hinweis": "Liste lädt per JavaScript – per WebSearch (kreis-neuwied.de, interamt) abdecken"
+    },
+    {
+      "name": "Stadtwerke Neuwied / Deichwelle Bäder",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Energie",
+      "website": "https://www.swn-neuwied.de",
+      "karriereUrl": "https://www.swn-neuwied.de/stellenanzeigen",
+      "abruf": "lesbar",
+      "hinweis": "u. a. Rettungsschwimmer, Bäderbetrieb"
+    },
+    {
+      "name": "Marienhaus Klinikum St. Elisabeth Neuwied",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.marienhaus.de",
+      "karriereUrl": "https://karriere.marienhaus.de/jobangebote",
+      "abruf": "lesbar",
+      "hinweis": "Portal der ganzen Gruppe – nur Arbeitsort Neuwied/Waldbreitbach nehmen"
+    },
+    {
+      "name": "Johanniter-Zentrum für Kinder- und Jugendpsychiatrie",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.johanniter.de",
+      "karriereUrl": "https://www.johanniter.de/johanniter-gmbh/default-a2baa27131/johanniter-zentrum-fuer-kinder-und-jugendpsychiatrie-neuwied-65/stellenangebote",
+      "abruf": "lesbar",
+      "hinweis": "Stellen in Neuwied (teils Sinzig – weglassen)"
+    },
+    {
+      "name": "Sparkasse Neuwied",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Dienstleistung",
+      "website": "https://www.sparkasse.de",
+      "karriereUrl": "https://www.sparkasse.de/jobboerse/sparkasse-neuwied.html",
+      "abruf": "nur Suche",
+      "hinweis": "Liste lädt per JavaScript"
+    },
+    {
+      "name": "Basalt-Actien-Gesellschaft (BAG)",
+      "ort": "Linz am Rhein",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Industrie",
+      "website": "",
+      "karriereUrl": "https://www.stepstone.de/cmp/de/Basalt-Actien-Gesellschaft-105419/jobs.html",
+      "abruf": "lesbar",
+      "hinweis": "StepStone-Profil; nur Stellen in Linz nehmen"
+    },
+    {
+      "name": "Autohaus Spies (VW)",
+      "ort": "Dierdorf",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Handel",
+      "website": "",
+      "karriereUrl": "https://www.volkswagen.de/de/haendler-werkstatt/autohaus-spies-dierdorf/karriere.html/__app/karriere.app",
+      "abruf": "lesbar",
+      "hinweis": "Kfz-Berufe"
+    },
+    {
+      "name": "Solvay Werk Bad Hönningen",
+      "ort": "Bad Hönningen",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Industrie",
+      "website": "https://www.solvay.com",
+      "karriereUrl": "https://www.solvay.com/de/germany/karriere",
+      "abruf": "nur Suche",
+      "hinweis": "Standort im Konzernportal suchen"
+    },
+    {
+      "name": "Heinrich-Haus gGmbH",
+      "ort": "Neuwied-Engers",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Soziales",
+      "website": "",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "Großer Sozialträger – per WebSearch „Heinrich-Haus Neuwied Stellenangebot“"
+    },
+    {
+      "name": "Debeka",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Dienstleistung",
+      "website": "https://www.debeka.de/",
+      "karriereUrl": "https://karriere.debeka.de/stellenmarkt",
+      "abruf": "nur Suche",
+      "hinweis": "Workday, robots-gesperrt – per WebSearch"
+    },
+    {
+      "name": "evm-Gruppe (Energieversorgung Mittelrhein)",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Energie",
+      "website": "https://karriere.evm.de/",
+      "karriereUrl": "https://jobs-karriere.evm.de/",
+      "abruf": "lesbar",
+      "hinweis": "ca. 30 Stellen; JSON-Feed jobs-karriere.evm.de/jobs.feed.json"
+    },
+    {
+      "name": "Canyon Bicycles",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Industrie",
+      "website": "https://careers.canyon.com/",
+      "karriereUrl": "https://careers.canyon.com/search/?q=&searchResultView=LIST",
+      "abruf": "nur Suche",
+      "hinweis": "Liste per JavaScript, Einzelanzeigen lesbar"
+    },
+    {
+      "name": "Sparkasse Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Dienstleistung",
+      "website": "",
+      "karriereUrl": "https://www.sparkasse.de/jobboerse/sparkasse-koblenz.html",
+      "abruf": "nur Suche",
+      "hinweis": "Liste per JavaScript"
+    },
+    {
+      "name": "CompuGroup Medical",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Industrie",
+      "website": "https://www.cgm.com/corp_de/karriere/karriere.html",
+      "karriereUrl": "https://cgm.wd3.myworkdayjobs.com/cgm",
+      "abruf": "nur Suche",
+      "hinweis": "Workday, nach Koblenz filtern"
+    },
+    {
+      "name": "Stabilus",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Industrie",
+      "website": "https://www.stabilus.com/career",
+      "karriereUrl": "https://www.stabilus.com/career/job-finder/job-selection-germany",
+      "abruf": "nur Suche",
+      "hinweis": "Liste dynamisch"
+    },
+    {
+      "name": "Gemeinschaftsklinikum Mittelrhein",
+      "ort": "Koblenz / Mayen",
+      "gebiet": "Koblenz",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.gk.de/",
+      "karriereUrl": "https://www.gk.de/beruf-und-karriere/aktuelle-stellenangebote",
+      "abruf": "lesbar",
+      "hinweis": "ca. 80 Stellen; nur Koblenz (Kemperhof, Ev. Stift) und Mayen nehmen, nicht Boppard/Nastätten"
+    },
+    {
+      "name": "Stadt Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Öffentlich",
+      "website": "https://www.koblenz.de/jobs-und-karriere/stellenangebote/",
+      "karriereUrl": "https://jobboerse.koblenz.de/fidelishcm/jobexchange/showJobOfferList.do?j=jobexchange&init=true",
+      "abruf": "nur Suche",
+      "hinweis": "Jobbörse braucht JavaScript"
+    },
+    {
+      "name": "koveb Koblenzer Verkehrsbetriebe",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Logistik",
+      "website": "https://www.koveb.de/",
+      "karriereUrl": "https://www.koveb.de/karriere/jobs/",
+      "abruf": "lesbar",
+      "hinweis": "Busfahrer separat: koveb.de/karriere/busfahrer/"
+    },
+    {
+      "name": "Hochschule Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Öffentlich",
+      "website": "https://www.hs-koblenz.de/",
+      "karriereUrl": "https://www.hs-koblenz.de/hochschule/karriere-personal/stellenausschreibungen/stellenangebote-der-hochschule",
+      "abruf": "nur Suche",
+      "hinweis": ""
+    },
+    {
+      "name": "Universität Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Öffentlich",
+      "website": "https://www.uni-koblenz.de/",
+      "karriereUrl": "https://www.uni-koblenz.de/de/karriere/stellen-fuer-mitarbeitende-in-technik-und-verwaltung",
+      "abruf": "lesbar",
+      "hinweis": "Technik/Verwaltung mit Fristen"
+    },
+    {
+      "name": "Caritasverband Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Soziales",
+      "website": "https://www.caritas-koblenz.de/",
+      "karriereUrl": "https://www.caritas-koblenz.de/arbeitsplatz-caritas/jobboerse",
+      "abruf": "nur Suche",
+      "hinweis": "Einzelanzeigen unter caritas-koblenz.de/jobs/…"
+    },
+    {
+      "name": "Diehls Hotel",
+      "ort": "Koblenz-Ehrenbreitstein",
+      "gebiet": "Koblenz",
+      "branche": "Gastro/Hotel",
+      "website": "https://diehls-hotel.de/",
+      "karriereUrl": "https://diehls-hotel.de/jobs/",
+      "abruf": "lesbar",
+      "hinweis": "Service, Ausbildung"
+    },
+    {
+      "name": "Elektro-Thomas",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Handwerk",
+      "website": "https://elektro-thomas-koblenz.de/",
+      "karriereUrl": "https://elektro-thomas-koblenz.de/karriere/stellenangebote/",
+      "abruf": "lesbar",
+      "hinweis": "Elektroniker, Ausbildung"
+    },
+    {
+      "name": "RHT Spedition Hartmann",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Logistik",
+      "website": "https://www.rhtkoblenz.de/",
+      "karriereUrl": "https://www.rhtkoblenz.de/karriere",
+      "abruf": "lesbar",
+      "hinweis": "Berufskraftfahrer CE"
+    },
+    {
+      "name": "Lebenshilfe Koblenz",
+      "ort": "Koblenz / Bendorf",
+      "gebiet": "Koblenz",
+      "branche": "Soziales",
+      "website": "https://lebenshilfe-koblenz.de",
+      "karriereUrl": "https://lebenshilfe-koblenz.de/jobs/",
+      "abruf": "lesbar",
+      "hinweis": "ca. 10 Stellen"
+    },
+    {
+      "name": "thyssenkrupp Rasselstein",
+      "ort": "Andernach",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Industrie",
+      "website": "",
+      "karriereUrl": "https://jobs.thyssenkrupp.com/de?businessArea=Steel%20Europe%3B&company=thyssenkrupp%20Rasselstein%20GmbH%3B",
+      "abruf": "lesbar",
+      "hinweis": "viele Ausbildungsplätze/duales Studium"
+    },
+    {
+      "name": "Trivium Packaging",
+      "ort": "Weißenthurm",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Industrie",
+      "website": "",
+      "karriereUrl": "https://jobs.triviumpackaging.com/location/44/weissenthurm",
+      "abruf": "lesbar",
+      "hinweis": "oft leer"
+    },
+    {
+      "name": "St. Nikolaus-Stiftshospital",
+      "ort": "Andernach",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.stiftshospital-andernach.de/karriere",
+      "karriereUrl": "https://www.stiftshospital-andernach.de/karriere/stellenangebote",
+      "abruf": "lesbar",
+      "hinweis": ""
+    },
+    {
+      "name": "Rhein-Mosel-Fachklinik",
+      "ort": "Andernach",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Gesundheit/Pflege",
+      "website": "",
+      "karriereUrl": "https://www.landeskrankenhaus.de/karriere/stellenangebote/stellenangebote.html?filter%5Bclient_id%5D%5B%5D=07",
+      "abruf": "lesbar",
+      "hinweis": ""
+    },
+    {
+      "name": "Stadtverwaltung Andernach",
+      "ort": "Andernach",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Öffentlich",
+      "website": "https://www.andernach.de",
+      "karriereUrl": "https://www.andernach.de/verwaltung/stellenausschreibungen/",
+      "abruf": "nur Suche",
+      "hinweis": "verweist auf Interamt"
+    },
+    {
+      "name": "Stadtverwaltung Bendorf",
+      "ort": "Bendorf",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Öffentlich",
+      "website": "https://www.bendorf.de",
+      "karriereUrl": "https://www.bendorf.de/verwaltung-rat/jobangebote/",
+      "abruf": "lesbar",
+      "hinweis": "Einzelstellen karriere.bendorf.de/jobposting/…"
+    },
+    {
+      "name": "Kreisverwaltung Mayen-Koblenz",
+      "ort": "Koblenz (Kreis MYK)",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Öffentlich",
+      "website": "https://www.kvmyk.de",
+      "karriereUrl": "https://karriere.kvmyk.de/",
+      "abruf": "nur Suche",
+      "hinweis": ""
+    },
+    {
+      "name": "Stadtverwaltung Lahnstein",
+      "ort": "Lahnstein",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Öffentlich",
+      "website": "https://www.lahnstein.de",
+      "karriereUrl": "https://www.lahnstein.de/karriere/",
+      "abruf": "nur Suche",
+      "hinweis": "Bewerberportal für Bots gesperrt"
+    },
+    {
+      "name": "Stadtverwaltung Mayen",
+      "ort": "Mayen",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Öffentlich",
+      "website": "https://www.mayen.de",
+      "karriereUrl": "https://interamt.de/koop/app/trefferliste?8&partner=323",
+      "abruf": "lesbar",
+      "hinweis": "Interamt Partner 323"
+    },
+    {
+      "name": "WHU – Otto Beisheim School of Management",
+      "ort": "Vallendar",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Dienstleistung",
+      "website": "https://whu.edu/en/about-whu/careers",
+      "karriereUrl": "https://www.whu.edu/de/ueber-die-whu/karriere/job/",
+      "abruf": "lesbar",
+      "hinweis": "nur Vallendar-Stellen"
+    },
+    {
+      "name": "Raben Group",
+      "ort": "Mülheim-Kärlich",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Logistik",
+      "website": "",
+      "karriereUrl": "https://www.stepstone.de/cmp/de/raben-group-193674/jobs/in-rheinland",
+      "abruf": "lesbar",
+      "hinweis": "nur Mülheim-Kärlich"
+    },
+    {
+      "name": "Kreissparkasse Mayen",
+      "ort": "Mayen",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Dienstleistung",
+      "website": "",
+      "karriereUrl": "https://www.sparkasse.de/jobboerse/57650010",
+      "abruf": "nur Suche",
+      "hinweis": ""
+    },
+    {
+      "name": "Klinik Lahnhöhe",
+      "ort": "Lahnstein",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Gesundheit/Pflege",
+      "website": "",
+      "karriereUrl": "https://aerztestellen.aerzteblatt.de/de/stellen/klinik-lahnhoehe-krankenhausgesellschaft-mbh-co-kg",
+      "abruf": "lesbar",
+      "hinweis": "nur Ärzte-Stellen"
+    },
+    {
+      "name": "IONOS",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Dienstleistung",
+      "website": "https://www.ionos.de",
+      "karriereUrl": "https://job-boards.eu.greenhouse.io/ionos",
+      "abruf": "lesbar",
+      "hinweis": "nur Montabaur-Stellen"
+    },
+    {
+      "name": "Kreisverwaltung Westerwaldkreis",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Öffentlich",
+      "website": "https://www.westerwaldkreis.de",
+      "karriereUrl": "https://www.westerwaldkreis.de/Stellenangebote.html",
+      "abruf": "nur Suche",
+      "hinweis": "Portal mein-check-in.de/westerwaldkreis"
+    },
+    {
+      "name": "Verbandsgemeinde Montabaur",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Öffentlich",
+      "website": "https://vg-montabaur.de",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "Einzel-PDFs unter /dokumente/aktuelles/stellenausschreibungen-ortsgemeinden/"
+    },
+    {
+      "name": "Verbandsgemeinde Selters",
+      "ort": "Selters",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Öffentlich",
+      "website": "https://www.selters-ww.de",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "Bereich /karriere/jobs/"
+    },
+    {
+      "name": "Katholisches Klinikum Koblenz-Montabaur",
+      "ort": "Koblenz / Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.kk-km.de",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "Anzeigen über medi-karriere.de/praktischarzt.de"
+    },
+    {
+      "name": "Sibelco Deutschland",
+      "ort": "Ransbach-Baumbach",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Industrie",
+      "website": "https://www.sibelco.com/sites/ransbach",
+      "karriereUrl": "https://sibelco.wd502.myworkdayjobs.com/Sibelco-Careers",
+      "abruf": "nur Suche",
+      "hinweis": "nach Ransbach filtern"
+    },
+    {
+      "name": "Steuler",
+      "ort": "Höhr-Grenzhausen",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Industrie",
+      "website": "",
+      "karriereUrl": "https://www.stepstone.de/cmp/de/Steuler-Services-GmbH-Co-KG-270842/jobs.html",
+      "abruf": "lesbar",
+      "hinweis": "auch Steuler-KCH-Profil"
+    },
+    {
+      "name": "Hotel Schloss Montabaur / ADG",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Gastro/Hotel",
+      "website": "https://hotelschlossmontabaur.de",
+      "karriereUrl": "https://vr.mein-check-in.de/adg-campus",
+      "abruf": "nur Suche",
+      "hinweis": "Hotel, Küche, Ausbildung"
+    },
+    {
+      "name": "Fashion Outlet Montabaur",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Handel",
+      "website": "",
+      "karriereUrl": "https://fashionunited.de/jobs-in-der-mode/arbeiten-bei/outlet-montabaur-stellenangebote",
+      "abruf": "lesbar",
+      "hinweis": "Sammelseite der Outlet-Shops"
+    },
+    {
+      "name": "AWO Seniorenzentrum Kannenbäckerland",
+      "ort": "Höhr-Grenzhausen",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.awo-jobs.de",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "auf awo-jobs.de nach „Kannenbäckerland“ suchen"
+    },
+    {
+      "name": "Goodlife Handwerksgruppe",
+      "ort": "Montabaur",
+      "gebiet": "Westerwald (nah)",
+      "branche": "Handwerk",
+      "website": "https://join.com/companies/goodlife-technik",
+      "karriereUrl": "",
+      "abruf": "nur Suche",
+      "hinweis": "SHK/Energiewende"
+    }
+  ],
+  "sammelseiten": [
+    {
+      "name": "praktischkommune.de – Montabaur",
+      "url": "https://praktischkommune.de/stadt/montabaur",
+      "hinweis": "Sammelseite regionaler Arbeitgeber, lesbar"
+    }
+  ]
+}

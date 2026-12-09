@@ -234,6 +234,8 @@ Ziel in der Startphase: Community aufbauen, nicht Geld verdienen. Deshalb:
      <Link>“) und `"abpinnErinnerung": "<Zeit>"` setzen. Jede Erinnerung nur einmal schicken.
    - **Sonntag, ca. 19 Uhr – Wochenrückblick:** die 3–5 wichtigsten Meldungen der Woche,
      dazu die beliebteste Antwort auf die Frage der Woche (ohne Nachnamen).
+   - **Mittwoch, ca. 12:45 Uhr – Jobs der Woche (Entscheidung Wladi, 09.12.2026):** siehe
+     Abschnitt „Jobs der Woche“ unten.
    Vor dem Anlegen eines festen Formats in data/posted.json prüfen, ob es diese Woche schon lief
    (id z. B. `frage-der-woche-2026-w48`).
 3. **Feed + Story immer zusammen:** Zu jedem Feed-Post dieselbe Meldung als Story (format "story")
@@ -243,3 +245,33 @@ Ziel in der Startphase: Community aufbauen, nicht Geld verdienen. Deshalb:
 5. **Folgen-Aufforderung sparsam:** höchstens einmal pro Tag „Folg @radius56.de für alles aus
    deinem Umkreis“ am Ende einer Caption.
 6. **Nachtruhe:** zwischen 22 und 6 Uhr nichts veröffentlichen.
+
+## Jobs der Woche (Entscheidung Wladi, 09.12.2026)
+
+Jeden **Mittwoch** ein Karussell mit offenen Stellen von Betrieben aus dem Umkreis – kostenlos für
+die Betriebe (Startphase), später ggf. bezahlter „Top-Job der Woche“ (dann als Anzeige gekennzeichnet).
+Läuft als eigene geplante Aufgabe („Radius56 – Jobs der Woche“), zählt als 1 Beitrag zum Tageslimit.
+
+- **Quelle:** `data/betriebe.json` (Betriebsliste mit Karriere-Seiten, Feld `abruf`: „lesbar“ = Seite
+  direkt abrufen, „nur Suche“ = per WebSearch, z. B. „<Betrieb> Stellenangebot <Ort>“). Zusätzlich
+  die `sammelseiten`. Bei jedem Lauf 2–3 neue Betriebe ergänzen, vor allem **Gastro, Handwerk,
+  Handel, Pflege** – nur mit URLs aus Suchergebnissen, Grenzgebiet weglassen.
+- **Auswahl:** 8 Stellen (mind. 6), bunt gemischt: Branchen, Orte (Neuwied, Koblenz, Andernach,
+  Westerwald …) und Einstiegsniveau (Ausbildung, Minijob/Teilzeit, Quereinstieg, Fachkraft).
+  Nur Stellen, die auf einer tatsächlich gelesenen Seite stehen und noch offen sind. Keine
+  Zeitarbeit, keine Stellen außerhalb des Gebiets. Keine Stelle zweimal innerhalb von 4 Wochen
+  (Abgleich über `stellen` in den letzten Einträgen `jobs-der-woche-*`).
+- **Gestaltung – nicht langweilig:** Titelkachel z. B. „8 Jobs“ / „Jobs der Woche“, farbe "blau",
+  Foto (Symbolbild Arbeitswelt, z. B. Werkstatt, Küche, Büro – keine erkennbaren Personen).
+  Wisch-Folien (max. 4) nach Thema statt Firmenliste, z. B. „Ohne Ausbildung“, „Handwerk & Technik“,
+  „Pflege & Soziales“, „Büro & Verwaltung“ – je 2 Stellen als Stichpunkte:
+  „Elektroniker (m/w/d) · Elektro-Thomas, Koblenz“ und darunter kurz das Besondere
+  („Vollzeit · Quereinstieg ok · bis 31.12. bewerben“). Gehalt nur, wenn es in der Anzeige steht.
+  Kein Logo, keine Fotos der Betriebe (ohne Erlaubnis), Texte in eigenen Worten.
+- **Caption:** 1–2 Sätze („8 offene Stellen zwischen Neuwied, Koblenz und Westerwald – von
+  Ausbildung bis Minijob.“) + „Mehr Infos: wischen 👉“, „Bewerben direkt auf der Karriereseite
+  des Betriebs. Angaben ohne Gewähr.“, Teilen-Aufruf („Schick das jemandem, der gerade was sucht“),
+  Hashtags z. B. #radius56 #jobsneuwied #jobskoblenz #ausbildung. Story mit Frage/Umfrage-Text
+  („Würdest du wechseln?“ als Kachel-Unterzeile).
+- **posted.json:** id `jobs-der-woche-<Jahr>-w<KW>`, `quelle` „Karriereseiten der Betriebe“,
+  zusätzlich `"stellen": [{"betrieb","titel","ort","url"}]`.
