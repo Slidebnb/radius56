@@ -4514,6 +4514,26 @@
         "feed": "6b19457c485ba4d17f001ced",
         "story": "6b1945878f0a94e2799478e8"
       }
+    },
+    {
+      "id": "koveb-fahrplanwechsel-2026-12-13",
+      "quelle": "Koblenzer Verkehrsbetriebe (koveb)",
+      "url": "https://www.koveb.de/aktuelles/neuer-fahrplan-der-koveb-zum-13-12-2026/",
+      "postedAt": "2026-12-09T16:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-koveb-fahrplanwechsel-13-12.png",
+        "public/social/2026-12-09-koveb-fahrplanwechsel-13-12-2.png",
+        "public/social/2026-12-09-koveb-fahrplanwechsel-13-12-3.png",
+        "public/social/2026-12-09-koveb-fahrplanwechsel-13-12-4.png",
+        "public/social/2026-12-09-koveb-fahrplanwechsel-13-12-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4530,6 +4550,6 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 10
+    "2026-12-09": 11
   }
 }
