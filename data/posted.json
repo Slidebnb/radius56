@@ -4466,6 +4466,46 @@
         "feed": "6b1942a1f3e8b9b7ac0a1574",
         "story": "6b1942ac73ef17ce77399c03"
       }
+    },
+    {
+      "id": "kreis-nr-nachtragshaushalt-2026-plus-5-9-mio",
+      "quelle": "Kreisverwaltung Neuwied",
+      "url": "https://www.kreis-neuwied.de/aktuelles/presse/nachtragshaushalt-2026-mit-positivem-ergebnis/",
+      "postedAt": "2026-12-09T13:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-kreis-nr-nachtragshaushalt-plus.png",
+        "public/social/2026-12-09-kreis-nr-nachtragshaushalt-plus-2.png",
+        "public/social/2026-12-09-kreis-nr-nachtragshaushalt-plus-3.png",
+        "public/social/2026-12-09-kreis-nr-nachtragshaushalt-plus-4.png",
+        "public/social/2026-12-09-kreis-nr-nachtragshaushalt-plus-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-luftbild-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      }
+    },
+    {
+      "id": "koblenz-schulen-heizung-st-castor-diesterweg-2026-12-08",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261208-waermeversorgung-an-grundschule-st-castor-und-der-foerderschule-diesterweg-kurzfristige-verbesserungen-und-langfristige-perspektiven/",
+      "postedAt": "2026-12-09T13:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-koblenz-schulen-heizung-st-castor-diesterweg.png",
+        "public/social/2026-12-09-koblenz-schulen-heizung-st-castor-diesterweg-2.png",
+        "public/social/2026-12-09-koblenz-schulen-heizung-st-castor-diesterweg-3.png",
+        "public/social/2026-12-09-koblenz-schulen-heizung-st-castor-diesterweg-4.png",
+        "public/social/2026-12-09-koblenz-schulen-heizung-st-castor-diesterweg-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/klassenzimmer-grundschule.jpg",
+        "urheber": "Abaddon1337",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4482,6 +4522,6 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 8
+    "2026-12-09": 10
   }
 }
