@@ -4237,7 +4237,7 @@
         "feed": "6b181df3800d63eb533a6909",
         "story": "6b181dfe8230dc0148e95026"
       },
-      "offen": "Feed NICHT veröffentlicht (Buffer-Fehler 'daily posting limit', 08.12. 16:10) – nur Story ist online; Feed am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
+      "nachgeholt": "Feed (bzw. Feed+Story) am 09.12. um 06:28 nachgeholt"
     },
     {
       "id": "kreis-nr-muellabfuhr-feiertage-2026-27",
@@ -4261,7 +4261,7 @@
         "feed": "6b181e0a800d63eb533a811d",
         "story": "6b181e158670b4ddc99ae771"
       },
-      "offen": "Feed NICHT veröffentlicht (Buffer-Fehler, Tageslimit 08.12.) – nur Story ist online; Feed am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
+      "nachgeholt": "Feed (bzw. Feed+Story) am 09.12. um 06:28 nachgeholt"
     },
     {
       "id": "koblenz-caritas-heiligabend-in-gemeinschaft-2026-12-24",
@@ -4285,13 +4285,13 @@
         "feed": "6b181e208230dc0148e9682f",
         "story": "6b181e2bf4c89940b4bc4c73"
       },
-      "offen": "Feed UND Story NICHT veröffentlicht (Buffer-Fehler, Tageslimit 08.12.) – beides am 09.12. ab 6 Uhr nachholen (Bilder Commit e4a16bc)"
+      "nachgeholt": "Feed (bzw. Feed+Story) am 09.12. um 06:28 nachgeholt"
     },
     {
       "id": "lahnstein-jagd-niederlahnstein-2026-12-18",
       "quelle": "Stadt Lahnstein (via News Koblenz)",
       "url": "https://news-koblenz.de/jagd-am-18-dezember-in-lahnstein_57858.html",
-      "postedAt": "2026-12-08T17:25+01:00",
+      "postedAt": "2026-12-09T06:32+01:00",
       "format": "feed+story",
       "foto": {
         "datei": "public/social/fotos/symbol-forstweg.jpg",
@@ -4305,13 +4305,17 @@
         "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-3.png",
         "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-story.png"
       ],
-      "offen": "NICHT veröffentlicht: Instagram-Tageslimit (50 Posts) am 08.12. erreicht – am 09.12. ab 6 Uhr nachholen (Bilder fertig, Commit 0ee64e1)"
+      "offen": "Nur Story NICHT veröffentlicht (Instagram-Tageslimit, 09.12. 06:32/06:38) – Feed ist online; Story per edit_post shareNow auf Buffer-Post 6b18e7f66c8b830c75013bf4 nachholen",
+      "bufferIds": {
+        "feed": "6b18e7eb94ff62185644a08b",
+        "story": "6b18e7f66c8b830c75013bf4"
+      }
     },
     {
       "id": "koblenz-k21-vollsperrung-verlaengert-2026-12-11",
       "quelle": "Stadt Koblenz",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261208-verlaengerung-der-vollsperrung-an-der-der-k21-wegen-arbeiten-an-einer-hochspannungsleitung/",
-      "postedAt": "2026-12-09T06:25+01:00",
+      "postedAt": "2026-12-09T06:32+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-09-koblenz-k21-vollsperrung-verlaengert.png",
@@ -4325,13 +4329,17 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b18e7d8ee4647a4ea5fd2e9",
+        "story": "6b18e7e36c8b830c75013804"
+      }
     },
     {
       "id": "pdko-6406389-koblenz-pfaffendorfer-bruecke-unfall-rhein",
       "quelle": "Polizeidirektion Koblenz",
       "url": "https://www.presseportal.de/blaulicht/pm/117712/6406399",
-      "postedAt": "2026-12-09T06:25+01:00",
+      "postedAt": "2026-12-09T06:31+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen.png",
@@ -4345,6 +4353,10 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b18e7b39deff8d778eeddd8",
+        "story": "6b18e7bee1411cd0877d830f"
       }
     }
   ],
@@ -4361,6 +4373,7 @@
     "2026-12-02": 22,
     "2026-12-03": 16,
     "2026-12-04": 13,
-    "2026-12-08": 24
+    "2026-12-08": 24,
+    "2026-12-09": 6
   }
 }
