@@ -4305,11 +4305,11 @@
         "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-3.png",
         "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-story.png"
       ],
-      "offen": "Nur Story NICHT veröffentlicht (Instagram-Tageslimit, 09.12. 06:32/06:38) – Feed ist online; Story per edit_post shareNow auf Buffer-Post 6b18e7f66c8b830c75013bf4 nachholen",
       "bufferIds": {
         "feed": "6b18e7eb94ff62185644a08b",
         "story": "6b18e7f66c8b830c75013bf4"
-      }
+      },
+      "storyNachgeholt": "2026-12-09T11:05+01:00"
     },
     {
       "id": "koblenz-k21-vollsperrung-verlaengert-2026-12-11",
