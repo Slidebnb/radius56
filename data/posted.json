@@ -4561,6 +4561,27 @@
         "feed": "6b197dad0ec17deb39ed1a26",
         "story": "6b197db8d134bdbfac29918e"
       }
+    },
+    {
+      "id": "ppko-6407123-vermisst-koblenz-arenberg-15-jaehriger",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6407123",
+      "postedAt": "2026-12-09T18:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-vermisst-koblenz-arenberg-15-jaehriger.png",
+        "public/social/2026-12-09-vermisst-koblenz-arenberg-15-jaehriger-2.png",
+        "public/social/2026-12-09-vermisst-koblenz-arenberg-15-jaehriger-3.png",
+        "public/social/2026-12-09-vermisst-koblenz-arenberg-15-jaehriger-4.png",
+        "public/social/2026-12-09-vermisst-koblenz-arenberg-15-jaehriger-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      },
+      "hinweis": "Vermisstenfahndung – bei Aufhebung Buffer-Posts löschen"
     }
   ],
   "feedCount": {
@@ -4577,6 +4598,6 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 12
+    "2026-12-09": 13
   }
 }
