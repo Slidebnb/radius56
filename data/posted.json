@@ -4538,6 +4538,25 @@
         "feed": "6b196f67a925a3fa9811412d",
         "story": "6b196f72ec9165b74cbbc2c4"
       }
+    },
+    {
+      "id": "pdnr-6407092-hausen-wied-falsche-ordnungsbeamte",
+      "quelle": "Polizeidirektion Neuwied (PI Straßenhaus)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6407092",
+      "postedAt": "2026-12-09T17:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-hausen-wied-falsche-ordnungsbeamte.png",
+        "public/social/2026-12-09-hausen-wied-falsche-ordnungsbeamte-2.png",
+        "public/social/2026-12-09-hausen-wied-falsche-ordnungsbeamte-3.png",
+        "public/social/2026-12-09-hausen-wied-falsche-ordnungsbeamte-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/rengsdorf-butterpfad-strasse.jpg",
+        "urheber": "Cyfal",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Butterpfad_near_Rengsdorf,_Germany,_view_in_eastern_direction.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4554,6 +4573,6 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 11
+    "2026-12-09": 12
   }
 }
