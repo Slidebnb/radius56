@@ -225,6 +225,13 @@ Ziel in der Startphase: Community aufbauen, nicht Geld verdienen. Deshalb:
      bereits gepostete Termine aus data/posted.json, die aufs Wochenende fallen. Karussell mit
      Wisch-Folien je Tag (z. B. „Samstag“, „Sa + So“, „Sonntag“, „Läuft schon“), je 3–4
      Stichpunkte mit Uhrzeit + Ort; hier sind 4 Folien erlaubt. Kachel z. B. „12 Tipps“.
+     **Anpinnen (Entscheidung Wladi, 09.12.2026):** „Dein Wochenende“ soll übers Wochenende oben
+     im Profil angepinnt sein. Buffer/Instagram-API können nicht anpinnen – das macht Wladi von
+     Hand. Deshalb: direkt nach dem Veröffentlichen per Push-Benachrichtigung melden
+     („Dein Wochenende ist online – bitte anpinnen: <Instagram-Link aus get_post externalLink>“)
+     und in posted.json beim Eintrag `"pinErinnerung": "<Zeit>"` setzen. Beim ersten Lauf am
+     **Montag** (ab 6 Uhr) per Push erinnern („Dein Wochenende vom <Datum> jetzt wieder lösen:
+     <Link>“) und `"abpinnErinnerung": "<Zeit>"` setzen. Jede Erinnerung nur einmal schicken.
    - **Sonntag, ca. 19 Uhr – Wochenrückblick:** die 3–5 wichtigsten Meldungen der Woche,
      dazu die beliebteste Antwort auf die Frage der Woche (ohne Nachnamen).
    Vor dem Anlegen eines festen Formats in data/posted.json prüfen, ob es diese Woche schon lief
