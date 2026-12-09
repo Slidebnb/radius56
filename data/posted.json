@@ -4306,6 +4306,46 @@
         "public/social/2026-12-18-lahnstein-jagd-niederlahnstein-story.png"
       ],
       "offen": "NICHT veröffentlicht: Instagram-Tageslimit (50 Posts) am 08.12. erreicht – am 09.12. ab 6 Uhr nachholen (Bilder fertig, Commit 0ee64e1)"
+    },
+    {
+      "id": "koblenz-k21-vollsperrung-verlaengert-2026-12-11",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261208-verlaengerung-der-vollsperrung-an-der-der-k21-wegen-arbeiten-an-einer-hochspannungsleitung/",
+      "postedAt": "2026-12-09T06:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-koblenz-k21-vollsperrung-verlaengert.png",
+        "public/social/2026-12-09-koblenz-k21-vollsperrung-verlaengert-2.png",
+        "public/social/2026-12-09-koblenz-k21-vollsperrung-verlaengert-3.png",
+        "public/social/2026-12-09-koblenz-k21-vollsperrung-verlaengert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
+    },
+    {
+      "id": "pdko-6406389-koblenz-pfaffendorfer-bruecke-unfall-rhein",
+      "quelle": "Polizeidirektion Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6406399",
+      "postedAt": "2026-12-09T06:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen.png",
+        "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen-2.png",
+        "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen-3.png",
+        "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen-4.png",
+        "public/social/2026-12-09-koblenz-pfaffendorfer-bruecke-unfall-zeugen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/pfaffendorfer-bruecke-koblenz-2014.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      }
     }
   ],
   "feedCount": {
