@@ -4382,6 +4382,86 @@
         "feed": "6b1937519ed241940f4e8e20",
         "story": "6b19375c93670c79de1770cf"
       }
+    },
+    {
+      "id": "jobs-der-woche-2026-w50",
+      "quelle": "Karriereseiten der Betriebe (via ausbildung.de, jobijoba.de)",
+      "url": [
+        "https://www.jobijoba.de/detailanzeige/9/709ea9d24aad4317aa02e7346e6c0c1d",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-frische-m-w-d-2027-bei-kaufland-in-andernach-72702b12-f4c5-4f50-a26e-e2f0eb7afacd/",
+        "https://www.ausbildung.de/stellen/ausbildung-mechatronik-m-w-d-bei-tesla-automation-gmbh-in-neuwied-b5d5f06d-c3db-4d13-9a8b-dbbd8ba22c04/",
+        "https://www.ausbildung.de/stellen/landschaftsgaertner-gaertner-m-w-d-bei-die-landschaftsgaertner-in-neuwied-0ed1deb0-28b9-48fe-9b80-fe8598e25bbf/",
+        "https://www.ausbildung.de/stellen/auszubildende-altenpflegehelfer-m-w-d-bei-heinrich-haus-ggmbh-in-neuwied-da1dd366-0852-444c-8acb-31a82a0f13f8/",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-hoerakustiker-m-w-d-konz-bei-geers-sonova-retail-deutschland-gmbh-in-neuwied-c7933664-0e0d-4800-ac0a-0143cbeebb23/",
+        "https://www.ausbildung.de/stellen/auszubildende-koch-in-m-w-d-start-2027-bei-thyssenkrupp-in-andernach-e6269d93-c0f9-4311-8ee8-04c94e4d4a40/",
+        "https://www.ausbildung.de/stellen/auszubildender-zur-fachkraft-fuer-lagerlogistik-2027-m-w-d-bei-energieversorgung-mittelrhein-ag-in-koblenz-e0ffad3b-1f1f-4f01-9d2a-76daacd50b52/"
+      ],
+      "postedAt": "2026-12-09T13:15+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-09-jobs-der-woche-w50.png",
+        "public/social/2026-12-09-jobs-der-woche-w50-2.png",
+        "public/social/2026-12-09-jobs-der-woche-w50-3.png",
+        "public/social/2026-12-09-jobs-der-woche-w50-4.png",
+        "public/social/2026-12-09-jobs-der-woche-w50-5.png",
+        "public/social/2026-12-09-jobs-der-woche-w50-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/werkzeug-werkbank-gruen.jpg",
+        "urheber": "Shixart1985",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Various_hand_tools_and_hardware_items_scattered_on_an_old_green_workbench_in_a_workshop.jpg"
+      },
+      "stellen": [
+        {
+          "betrieb": "Motel One Koblenz",
+          "titel": "Aushilfe Public Cleaning (m/w/d), Minijob",
+          "ort": "Koblenz",
+          "url": "https://www.jobijoba.de/detailanzeige/9/709ea9d24aad4317aa02e7346e6c0c1d"
+        },
+        {
+          "betrieb": "Kaufland",
+          "titel": "Ausbildung Verkäufer Frische (m/w/d) 2027",
+          "ort": "Andernach",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-frische-m-w-d-2027-bei-kaufland-in-andernach-72702b12-f4c5-4f50-a26e-e2f0eb7afacd/"
+        },
+        {
+          "betrieb": "Tesla Automation GmbH",
+          "titel": "Ausbildung Mechatronik (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-mechatronik-m-w-d-bei-tesla-automation-gmbh-in-neuwied-b5d5f06d-c3db-4d13-9a8b-dbbd8ba22c04/"
+        },
+        {
+          "betrieb": "Die Landschaftsgärtner (Hortus Klaus Neffgen)",
+          "titel": "Ausbildung Landschaftsgärtner (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/landschaftsgaertner-gaertner-m-w-d-bei-die-landschaftsgaertner-in-neuwied-0ed1deb0-28b9-48fe-9b80-fe8598e25bbf/"
+        },
+        {
+          "betrieb": "Heinrich-Haus gGmbH",
+          "titel": "Ausbildung Altenpflegehelfer (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/auszubildende-altenpflegehelfer-m-w-d-bei-heinrich-haus-ggmbh-in-neuwied-da1dd366-0852-444c-8acb-31a82a0f13f8/"
+        },
+        {
+          "betrieb": "GEERS (Sonova Retail Deutschland)",
+          "titel": "Ausbildung Hörakustiker (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-hoerakustiker-m-w-d-konz-bei-geers-sonova-retail-deutschland-gmbh-in-neuwied-c7933664-0e0d-4800-ac0a-0143cbeebb23/"
+        },
+        {
+          "betrieb": "thyssenkrupp Rasselstein GmbH",
+          "titel": "Ausbildung Koch (m/w/d) 2027",
+          "ort": "Andernach",
+          "url": "https://www.ausbildung.de/stellen/auszubildende-koch-in-m-w-d-start-2027-bei-thyssenkrupp-in-andernach-e6269d93-c0f9-4311-8ee8-04c94e4d4a40/"
+        },
+        {
+          "betrieb": "Energieversorgung Mittelrhein AG (evm)",
+          "titel": "Ausbildung Fachkraft für Lagerlogistik (m/w/d) 2027",
+          "ort": "Koblenz",
+          "url": "https://www.ausbildung.de/stellen/auszubildender-zur-fachkraft-fuer-lagerlogistik-2027-m-w-d-bei-energieversorgung-mittelrhein-ag-in-koblenz-e0ffad3b-1f1f-4f01-9d2a-76daacd50b52/"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -4398,6 +4478,6 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 7
+    "2026-12-09": 8
   }
 }

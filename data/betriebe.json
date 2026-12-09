@@ -1,6 +1,6 @@
 {
   "stand": "2026-12-09",
-  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken.",
+  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de.",
   "betriebe": [
     {
       "name": "Lohmann GmbH & Co. KG",
@@ -511,6 +511,36 @@
       "karriereUrl": "",
       "abruf": "nur Suche",
       "hinweis": "SHK/Energiewende"
+    },
+    {
+      "name": "Die Landschaftsgärtner (Hortus Klaus Neffgen GaLaBau)",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Handwerk",
+      "website": "",
+      "karriereUrl": "https://www.ausbildung.de/stellen/landschaftsgaertner-gaertner-m-w-d-bei-die-landschaftsgaertner-in-neuwied-0ed1deb0-28b9-48fe-9b80-fe8598e25bbf/",
+      "abruf": "lesbar",
+      "hinweis": "Ausbildung Landschaftsgärtner über ausbildung.de"
+    },
+    {
+      "name": "AWO Seniorenzentrum Haus der Generationen",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.awo-jobs.de",
+      "karriereUrl": "https://www.awo-jobs.de/stellenangebote/stellenangebot/167945-betreuungskraft-servicemitarbeiterin-im-pflegebereich-awo-seniorenzentrum-haus-der-generationen-in-neuwied?type=123",
+      "abruf": "lesbar",
+      "hinweis": "awo-jobs.de-Einzelanzeigen lesbar (teils gespeicherter Stand – Datum prüfen)"
+    },
+    {
+      "name": "Motel One Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Gastro/Hotel",
+      "website": "",
+      "karriereUrl": "https://www.stepstone.de/cmp/en/motel-one-gmbh-419562/work/in-coblenz",
+      "abruf": "nur Suche",
+      "hinweis": "Minijobs/Aushilfe; Einzelanzeigen über jobijoba.de lesbar"
     }
   ],
   "sammelseiten": [
