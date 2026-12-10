@@ -4604,7 +4604,11 @@
         "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-2.png",
         "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-3.png",
         "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1a5097eaf8fcd7acae51f3",
+        "story": "6b1a50a2c0e3979f17cfa8a1"
+      }
     }
   ],
   "feedCount": {
