@@ -4733,7 +4733,7 @@
       "id": "lahnstein-stauffenbergstrasse-vollsperrung-2026-12-18",
       "quelle": "Mobilitätsatlas Rheinland-Pfalz (via Antenne Koblenz)",
       "url": "https://antenne-koblenz.de/vollsperrung-in-lahnstein-was-autofahrer-zur-stauffenbergstrasse-wissen-muessen/",
-      "postedAt": "2026-12-10T21:25+01:00",
+      "postedAt": "2026-12-10T21:14+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-10-lahnstein-stauffenbergstrasse-vollsperrung.png",
@@ -4746,6 +4746,10 @@
         "urheber": "Uwe Barghaan",
         "lizenz": "CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1b082d699ba6992478dfd2",
+        "story": "6b1b0838299f10b829eb7f7e"
       }
     }
   ],
