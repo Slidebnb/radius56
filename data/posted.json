@@ -4705,6 +4705,25 @@
         "feed": "6b1ac26fa40cefe7b8d5b994",
         "story": "6b1ac27ab7365a90c6c02e61"
       }
+    },
+    {
+      "id": "montabaur-mons-tabor-bad-winterpause-2026-12-21",
+      "quelle": "Pressemitteilung vom 10.12.2026 (via WW-Kurier)",
+      "url": "https://www.ww-kurier.de/artikel/179409-winterpause-im-mons-tabor-bad--schwimmvergnuegen-ab-januar-wieder-moeglich",
+      "postedAt": "2026-12-10T18:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-10-montabaur-mons-tabor-bad-winterpause.png",
+        "public/social/2026-12-10-montabaur-mons-tabor-bad-winterpause-2.png",
+        "public/social/2026-12-10-montabaur-mons-tabor-bad-winterpause-3.png",
+        "public/social/2026-12-10-montabaur-mons-tabor-bad-winterpause-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schwimmbecken-startblock.jpg",
+        "urheber": "Markus Spiske",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4722,6 +4741,6 @@
     "2026-12-04": 13,
     "2026-12-08": 24,
     "2026-12-09": 13,
-    "2026-12-10": 5
+    "2026-12-10": 6
   }
 }
