@@ -4609,6 +4609,44 @@
         "feed": "6b1a5097eaf8fcd7acae51f3",
         "story": "6b1a50a2c0e3979f17cfa8a1"
       }
+    },
+    {
+      "id": "koblenz-loehr-taschendiebstahl-beratung-2026-12-15",
+      "quelle": "Stadt Koblenz & Polizeipräsidium Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261209-gemeinsam-gegen-taschendiebstahl-informations-und-beratungsstand-im-loehr-center/",
+      "postedAt": "2026-12-10T10:40+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/koblenz-innenstadt-einkaufsstrasse.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Evakuierung_03_Koblenz_2011.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung.png",
+        "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-2.png",
+        "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-3.png",
+        "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-story.png"
+      ]
+    },
+    {
+      "id": "neuwied-lohmann-halle-h3-feldkirchen-2026-12-10",
+      "quelle": "Lohmann (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179379-lohmann-baut-neue-halle-in-neuwied-und-holt-bereiche-zurueck",
+      "postedAt": "2026-12-10T10:40+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/lagerhalle-palettenregal.jpg",
+        "urheber": "BBCLCD",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vidmar_Pallet_Racking_1.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-10-neuwied-lohmann-halle-h3.png",
+        "public/social/2026-12-10-neuwied-lohmann-halle-h3-2.png",
+        "public/social/2026-12-10-neuwied-lohmann-halle-h3-3.png",
+        "public/social/2026-12-10-neuwied-lohmann-halle-h3-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -4626,6 +4664,6 @@
     "2026-12-04": 13,
     "2026-12-08": 24,
     "2026-12-09": 13,
-    "2026-12-10": 1
+    "2026-12-10": 3
   }
 }
