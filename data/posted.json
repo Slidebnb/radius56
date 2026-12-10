@@ -4586,6 +4586,25 @@
         "feed": "6b198c119538c72ed5a441a2",
         "story": "6b198c1ca338eb0dec0ff4fc"
       }
+    },
+    {
+      "id": "wwk-k127-ransbach-baumbach-wittgert-jagd-2026-12-12",
+      "quelle": "Kreisverwaltung Westerwaldkreis",
+      "url": "https://www.westerwaldkreis.de/aktuelles/presse/pressemitteilungen/2026/dezember/jagd-zwischen-ransbach-baumbach-und-wittgert/",
+      "postedAt": "2026-12-10T08:35+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/landstrasse-winter-baeume.jpg",
+        "urheber": "Dietmar Rabich",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Dernekamp,_Wirtschaftsweg_--_2021_--_9407.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd.png",
+        "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-2.png",
+        "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-3.png",
+        "public/social/2026-12-12-k127-ransbach-baumbach-wittgert-jagd-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -4602,6 +4621,7 @@
     "2026-12-03": 16,
     "2026-12-04": 13,
     "2026-12-08": 24,
-    "2026-12-09": 13
+    "2026-12-09": 13,
+    "2026-12-10": 1
   }
 }
