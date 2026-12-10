@@ -4627,7 +4627,11 @@
         "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-2.png",
         "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-3.png",
         "public/social/2026-12-15-koblenz-loehr-taschendiebstahl-beratung-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1a6dc09e60d6d5f69374a8",
+        "story": "6b1a6dcb1c984e8abe1795d6"
+      }
     },
     {
       "id": "neuwied-lohmann-halle-h3-feldkirchen-2026-12-10",
@@ -4646,7 +4650,11 @@
         "public/social/2026-12-10-neuwied-lohmann-halle-h3-2.png",
         "public/social/2026-12-10-neuwied-lohmann-halle-h3-3.png",
         "public/social/2026-12-10-neuwied-lohmann-halle-h3-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1a6dd59e60d6d5f6937e18",
+        "story": "6b1a6de05249862a54934b86"
+      }
     }
   ],
   "feedCount": {
