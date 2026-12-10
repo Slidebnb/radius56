@@ -4700,7 +4700,11 @@
         "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-2.png",
         "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-3.png",
         "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1ac26fa40cefe7b8d5b994",
+        "story": "6b1ac27ab7365a90c6c02e61"
+      }
     }
   ],
   "feedCount": {
