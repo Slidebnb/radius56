@@ -4681,6 +4681,26 @@
         "feed": "6b1a7a9b19d3d7db34a35cd5",
         "story": "6b1a7aa676a667c5365e470b"
       }
+    },
+    {
+      "id": "ppko-6407882-koblenz-luetzel-reizgas-bildungseinrichtung",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6407882",
+      "postedAt": "2026-12-10T16:25+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/klassenzimmer-grundschule.jpg",
+        "urheber": "Abaddon1337",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg",
+        "bearbeitet": "links beschnitten (Bildschirm mit Personen entfernt)"
+      },
+      "bilder": [
+        "public/social/2026-12-10-koblenz-luetzel-reizgas-schule.png",
+        "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-2.png",
+        "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-3.png",
+        "public/social/2026-12-10-koblenz-luetzel-reizgas-schule-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -4698,6 +4718,6 @@
     "2026-12-04": 13,
     "2026-12-08": 24,
     "2026-12-09": 13,
-    "2026-12-10": 4
+    "2026-12-10": 5
   }
 }
