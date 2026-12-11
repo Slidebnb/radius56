@@ -4877,6 +4877,46 @@
         "feed": "6b1c057c36ed94699253d07e",
         "story": "6b1c058836ed94699253d6d2"
       }
+    },
+    {
+      "id": "db-rechte-rheinstrecke-wiedereroeffnet-2026-12-11",
+      "quelle": "Deutsche Bahn (via NR-Kurier/dpa, rechter-rhein.deutschebahn.com)",
+      "url": "https://www.nr-kurier.de/artikel/179420-wieder-freie-fahrt--bahnstrecke-rechts-des-rheins-in-rheinland-pfalz-eroeffnet",
+      "url2": "https://rechter-rhein.deutschebahn.com/",
+      "postedAt": "2026-12-11T18:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-rechte-rheinstrecke-wieder-offen.png",
+        "public/social/2026-12-11-rechte-rheinstrecke-wieder-offen-2.png",
+        "public/social/2026-12-11-rechte-rheinstrecke-wieder-offen-3.png",
+        "public/social/2026-12-11-rechte-rheinstrecke-wieder-offen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-bahnhof.jpg",
+        "urheber": "Tohma",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Bahnhof.jpg"
+      }
+    },
+    {
+      "id": "kreis-nr-nahverkehrsplan-anhoerung-bis-2027-01-15",
+      "quelle": "Kreisverwaltung Neuwied",
+      "url": "https://www.kreis-neuwied.de/aktuelles/presse/kreis-neuwied-schreibt-nahverkehrsplan-fort/",
+      "postedAt": "2026-12-11T18:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-kreis-neuwied-nahverkehrsplan-mitreden.png",
+        "public/social/2026-12-11-kreis-neuwied-nahverkehrsplan-mitreden-2.png",
+        "public/social/2026-12-11-kreis-neuwied-nahverkehrsplan-mitreden-3.png",
+        "public/social/2026-12-11-kreis-neuwied-nahverkehrsplan-mitreden-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-bushaltestelle-winter.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -4895,6 +4935,6 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 5
+    "2026-12-11": 7
   }
 }
