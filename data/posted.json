@@ -4853,6 +4853,26 @@
         "feed": "6b1bdbf7e028284d3997f28e",
         "story": "6b1bdc02829a22c579abf4c3"
       }
+    },
+    {
+      "id": "ppko-6407991-pdko-6408542-koblenz-bahnhofsweg-einfahrtsverbot",
+      "quelle": "Polizeipräsidium Koblenz / Polizeidirektion Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6408542",
+      "url2": "https://www.presseportal.de/blaulicht/pm/117715/6407991",
+      "postedAt": "2026-12-11T15:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-koblenz-bahnhofsweg-einfahrtsverbot.png",
+        "public/social/2026-12-11-koblenz-bahnhofsweg-einfahrtsverbot-2.png",
+        "public/social/2026-12-11-koblenz-bahnhofsweg-einfahrtsverbot-3.png",
+        "public/social/2026-12-11-koblenz-bahnhofsweg-einfahrtsverbot-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-moselweiss-bahnhalt.jpg",
+        "urheber": "Christian Liebscher",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Clp_20140821_2862_Hp_Koblenz-Moselwei%C3%9F_Bstg.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4871,6 +4891,6 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 4
+    "2026-12-11": 5
   }
 }
