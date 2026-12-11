@@ -4829,6 +4829,26 @@
         "feed": "6b1bbfc55e6bcb8550aae99f",
         "story": "6b1bbfd05e6bcb8550aaea9a"
       }
+    },
+    {
+      "id": "neuwied-stadtrat-friedrichshof-grundstueckskaeufe-2026-12",
+      "quelle": "Stadt Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179426-neuwied-investiert-in-zukunft--stadtrat-beschliesst-grundstuecksankaeufe-am-friedrichshof",
+      "postedAt": "2026-12-11T12:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-neuwied-friedrichshof-gewerbegebiet.png",
+        "public/social/2026-12-11-neuwied-friedrichshof-gewerbegebiet-2.png",
+        "public/social/2026-12-11-neuwied-friedrichshof-gewerbegebiet-3.png",
+        "public/social/2026-12-11-neuwied-friedrichshof-gewerbegebiet-4.png",
+        "public/social/2026-12-11-neuwied-friedrichshof-gewerbegebiet-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/gewerbegebiet-acker-erschliessung.jpg",
+        "urheber": "Osse",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Gewerbegebiet_UderWest1.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4847,6 +4867,6 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 3
+    "2026-12-11": 4
   }
 }
