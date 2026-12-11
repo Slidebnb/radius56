@@ -4896,6 +4896,10 @@
         "urheber": "Tohma",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_Bahnhof.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b1c3018b64bd9c0f1d82d56",
+        "story": "6b1c3023f0acc85badd34832"
       }
     },
     {
@@ -4916,7 +4920,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b1c302e493a6639d486a229",
+        "story": "6b1c3039b64bd9c0f1d83ac8"
+      }
     }
   ],
   "feedCount": {
