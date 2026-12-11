@@ -4751,6 +4751,30 @@
         "feed": "6b1b082d699ba6992478dfd2",
         "story": "6b1b0838299f10b829eb7f7e"
       }
+    },
+    {
+      "id": "wochenende-2026-12-12-16-tipps",
+      "quelle": "Stadt Neuwied (Knuspermarkt), Veranstalter (via regioactive.de), Vereine aus bereits geposteten Terminen",
+      "url": "https://www.neuwied.de/knuspermarkt",
+      "urls": [
+        "https://www.regioactive.de/events/19496/koblenz/veranstaltungen-party-konzerte"
+      ],
+      "postedAt": "2026-12-11T06:14+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-dein-wochenende-16-tipps.png",
+        "public/social/2026-12-12-dein-wochenende-16-tipps-2.png",
+        "public/social/2026-12-12-dein-wochenende-16-tipps-3.png",
+        "public/social/2026-12-12-dein-wochenende-16-tipps-4.png",
+        "public/social/2026-12-12-dein-wochenende-16-tipps-5.png",
+        "public/social/2026-12-12-dein-wochenende-16-tipps-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4768,6 +4792,7 @@
     "2026-12-04": 13,
     "2026-12-08": 24,
     "2026-12-09": 13,
-    "2026-12-10": 7
+    "2026-12-10": 7,
+    "2026-12-11": 1
   }
 }
