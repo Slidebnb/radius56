@@ -4781,6 +4781,26 @@
       },
       "instagram": "https://www.instagram.com/p/Dgy9IxEjhtL/",
       "pinErinnerung": "2026-12-11T06:16+01:00"
+    },
+    {
+      "id": "db-moselstrecke-trier-koblenz-sperrung-2026-12-11-18",
+      "quelle": "Deutsche Bahn (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/eine-woche-ohne-zug-zwischen-trier-und-koblenz-was-auf-pendler-zukommt/",
+      "postedAt": "2026-12-11T07:17+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-moselstrecke-trier-koblenz-sperrung.png",
+        "public/social/2026-12-11-moselstrecke-trier-koblenz-sperrung-2.png",
+        "public/social/2026-12-11-moselstrecke-trier-koblenz-sperrung-3.png",
+        "public/social/2026-12-11-moselstrecke-trier-koblenz-sperrung-4.png",
+        "public/social/2026-12-11-moselstrecke-trier-koblenz-sperrung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bahnstrecke-oberleitung-zweigleisig.jpg",
+        "urheber": "Falk2",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:I09_441_Systemtrennstelle.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4799,6 +4819,6 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 1
+    "2026-12-11": 2
   }
 }
