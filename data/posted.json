@@ -4805,6 +4805,26 @@
         "feed": "6b1b959b04d05f6a73738c02",
         "story": "6b1b95a6f8a960ad80f006fd"
       }
+    },
+    {
+      "id": "vg-dierdorf-wasserpreis-2027-plus-17-cent",
+      "quelle": "NR-Kurier (Bericht aus dem VG-Rat Dierdorf)",
+      "url": "https://www.nr-kurier.de/artikel/179415-nach-patt-kommt-die-preiserhoehung--wasser-wird-in-dierdorf-teurer",
+      "postedAt": "2026-12-11T10:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-11-dierdorf-wasserpreis-steigt.png",
+        "public/social/2026-12-11-dierdorf-wasserpreis-steigt-2.png",
+        "public/social/2026-12-11-dierdorf-wasserpreis-steigt-3.png",
+        "public/social/2026-12-11-dierdorf-wasserpreis-steigt-4.png",
+        "public/social/2026-12-11-dierdorf-wasserpreis-steigt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/wasserhahn-leitungswasser.jpg",
+        "urheber": "Vien Hoang",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tap-gb0fe5d2cc_1920.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4823,6 +4843,6 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 2
+    "2026-12-11": 3
   }
 }
