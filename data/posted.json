@@ -4972,6 +4972,25 @@
         "feed": "6b1d10f66424bceeb20a5896",
         "story": "6b1d1101f30f22d706b8befc"
       }
+    },
+    {
+      "id": "neuwied-zoo-nachwuchs-nachtaffe-segelechse-2026-12-11",
+      "quelle": "Pressemitteilung vom 11.12.2026 (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179461-neue-tiere-und-nachwuchs-im-zoo-neuwied",
+      "postedAt": "2026-12-12T12:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-zoo-neuwied-nachwuchs-nachtaffe.png",
+        "public/social/2026-12-12-zoo-neuwied-nachwuchs-nachtaffe-2.png",
+        "public/social/2026-12-12-zoo-neuwied-nachwuchs-nachtaffe-3.png",
+        "public/social/2026-12-12-zoo-neuwied-nachwuchs-nachtaffe-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-zoo-eingang.jpg",
+        "urheber": "A.Savin",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Zoo-neuwied-eingang.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4991,6 +5010,6 @@
     "2026-12-09": 13,
     "2026-12-10": 7,
     "2026-12-11": 7,
-    "2026-12-12": 2
+    "2026-12-12": 3
   }
 }
