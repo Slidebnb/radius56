@@ -4995,6 +4995,45 @@
         "feed": "6b1d2e2cbc9ba00e3260e8f3",
         "story": "6b1d2e376424bceeb21210bd"
       }
+    },
+    {
+      "id": "koblenz-rizzastrasse-ibis-sanierung-ab-2026-12-12",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261211-sanierungsarbeiten-an-ehemaligen-hotelkomplex-fuehren-zu-geringfuegigen-verkehrseinschraenkungen-in-koblenz/",
+      "postedAt": "2026-12-12T14:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-koblenz-rizzastrasse-baustelle-ibis.png",
+        "public/social/2026-12-12-koblenz-rizzastrasse-baustelle-ibis-2.png",
+        "public/social/2026-12-12-koblenz-rizzastrasse-baustelle-ibis-3.png",
+        "public/social/2026-12-12-koblenz-rizzastrasse-baustelle-ibis-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/baukran-himmel.jpg",
+        "urheber": "PortlandAppraisalBlog",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tower_crane_rising_at_hollywoodHUB_construction_site,_Portland,_Oregon.jpg"
+      }
+    },
+    {
+      "id": "db-rechte-rheinstrecke-sperrung-sommer-2027-horchheim",
+      "quelle": "Deutsche Bahn (via Stadt Koblenz)",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261211-bauarbeiten-in-koblenz-horchheim-herstellung-der-neuen-brueckenteile-bis-zum-sommer/",
+      "postedAt": "2026-12-12T14:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-rechte-rheinstrecke-sperrung-sommer-2027.png",
+        "public/social/2026-12-12-rechte-rheinstrecke-sperrung-sommer-2027-2.png",
+        "public/social/2026-12-12-rechte-rheinstrecke-sperrung-sommer-2027-3.png",
+        "public/social/2026-12-12-rechte-rheinstrecke-sperrung-sommer-2027-4.png",
+        "public/social/2026-12-12-rechte-rheinstrecke-sperrung-sommer-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bahnstrecke-oberleitung-zweigleisig.jpg",
+        "urheber": "Falk2",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:I09_441_Systemtrennstelle.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5014,6 +5053,6 @@
     "2026-12-09": 13,
     "2026-12-10": 7,
     "2026-12-11": 7,
-    "2026-12-12": 3
+    "2026-12-12": 5
   }
 }
