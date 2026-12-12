@@ -4948,6 +4948,26 @@
         "feed": "6b1cd8b8bc9ba00e324a2f85",
         "story": "6b1cd8c3f30f22d706a94f8a"
       }
+    },
+    {
+      "id": "bendorf-stadtwerke-wasser-abgestellt-2026-12-14",
+      "quelle": "Stadtwerke Bendorf (via Stadt Bendorf)",
+      "url": "https://www.bendorf.de/stadt-buerger/aktuelles/information-der-stadtwerke-bendorf-wasserwerk/",
+      "postedAt": "2026-12-12T10:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-bendorf-wasser-abgestellt-14-12.png",
+        "public/social/2026-12-12-bendorf-wasser-abgestellt-14-12-2.png",
+        "public/social/2026-12-12-bendorf-wasser-abgestellt-14-12-3.png",
+        "public/social/2026-12-12-bendorf-wasser-abgestellt-14-12-4.png",
+        "public/social/2026-12-12-bendorf-wasser-abgestellt-14-12-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/wasserhahn-leitungswasser.jpg",
+        "urheber": "Vien Hoang",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tap-gb0fe5d2cc_1920.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4967,6 +4987,6 @@
     "2026-12-09": 13,
     "2026-12-10": 7,
     "2026-12-11": 7,
-    "2026-12-12": 1
+    "2026-12-12": 2
   }
 }
