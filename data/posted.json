@@ -5042,6 +5042,25 @@
         "feed": "6b1d495cbc9ba00e32699111",
         "story": "6b1d49676424bceeb21b19ae"
       }
+    },
+    {
+      "id": "dwd-glaette-nacht-koblenz-myk-2026-12-12",
+      "quelle": "Deutscher Wetterdienst (via WetterKontor)",
+      "url": "https://www.wetterkontor.de/warnungen/warnung.asp?id=MYK",
+      "postedAt": "2026-12-12T15:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-glaette-warnung-nacht-koblenz-myk.png",
+        "public/social/2026-12-12-glaette-warnung-nacht-koblenz-myk-2.png",
+        "public/social/2026-12-12-glaette-warnung-nacht-koblenz-myk-3.png",
+        "public/social/2026-12-12-glaette-warnung-nacht-koblenz-myk-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/landstrasse-winter-baeume.jpg",
+        "urheber": "Dietmar Rabich",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Dernekamp,_Wirtschaftsweg_--_2021_--_9407.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5061,6 +5080,6 @@
     "2026-12-09": 13,
     "2026-12-10": 7,
     "2026-12-11": 7,
-    "2026-12-12": 5
+    "2026-12-12": 6
   }
 }
