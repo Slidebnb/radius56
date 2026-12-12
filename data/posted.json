@@ -4925,6 +4925,25 @@
         "feed": "6b1c302e493a6639d486a229",
         "story": "6b1c3039b64bd9c0f1d83ac8"
       }
+    },
+    {
+      "id": "kreis-nr-kita-bedarfsplan-2026-12-11",
+      "quelle": "Kreisverwaltung Neuwied",
+      "url": "https://www.kreis-neuwied.de/aktuelles/presse/sinkende-kinderzahl-als-chance-fuer-die-kitas-nutzen/",
+      "postedAt": "2026-12-12T06:16+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-12-kreis-neuwied-kita-bedarfsplan.png",
+        "public/social/2026-12-12-kreis-neuwied-kita-bedarfsplan-2.png",
+        "public/social/2026-12-12-kreis-neuwied-kita-bedarfsplan-3.png",
+        "public/social/2026-12-12-kreis-neuwied-kita-bedarfsplan-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bauklotz-wagen-holz.jpg",
+        "urheber": "Hannes Grobe",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Building-bricks_hg.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -4943,6 +4962,7 @@
     "2026-12-08": 24,
     "2026-12-09": 13,
     "2026-12-10": 7,
-    "2026-12-11": 7
+    "2026-12-11": 7,
+    "2026-12-12": 1
   }
 }
