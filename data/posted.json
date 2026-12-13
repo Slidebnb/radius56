@@ -5204,7 +5204,11 @@
         "public/social/2026-12-13-koblenz-weihnachtscircus-3.png",
         "public/social/2026-12-13-koblenz-weihnachtscircus-4.png",
         "public/social/2026-12-13-koblenz-weihnachtscircus-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1ea928cc218f1d97ad3e2d",
+        "story": "6b1ea932cc218f1d97ad3eb8"
+      }
     }
   ],
   "feedCount": {
