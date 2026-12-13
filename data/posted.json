@@ -5142,7 +5142,7 @@
       "id": "pdnr-6408995-neuwied-eishalle-reizgas-zeugen",
       "quelle": "Polizeidirektion Neuwied",
       "url": "https://www.presseportal.de/blaulicht/pm/117709/6408995",
-      "postedAt": "2026-12-13T11:35+01:00",
+      "postedAt": "2026-12-13T11:16+01:00",
       "format": "feed+story",
       "foto": {
         "datei": "public/social/fotos/eisbahn-leer-symbol.jpg",
@@ -5156,7 +5156,11 @@
         "public/social/2026-12-13-neuwied-eishalle-reizgas-zeugen-3.png",
         "public/social/2026-12-13-neuwied-eishalle-reizgas-zeugen-4.png",
         "public/social/2026-12-13-neuwied-eishalle-reizgas-zeugen-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1e706257640054286dabae",
+        "story": "6b1e706dbee0e9daaed2e5d7"
+      }
     }
   ],
   "feedCount": {
