@@ -5209,6 +5209,26 @@
         "feed": "6b1ea928cc218f1d97ad3e2d",
         "story": "6b1ea932cc218f1d97ad3eb8"
       }
+    },
+    {
+      "id": "wochenrueckblick-2026-w50",
+      "quelle": "Radius56-Meldungen KW 50 (DB, koveb, Kreis Neuwied, Stadt Koblenz, Polizeipräsidium Koblenz u. a.)",
+      "url": "",
+      "postedAt": "2026-12-13T18:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-13-wochenrueckblick-kw50.png",
+        "public/social/2026-12-13-wochenrueckblick-kw50-2.png",
+        "public/social/2026-12-13-wochenrueckblick-kw50-3.png",
+        "public/social/2026-12-13-wochenrueckblick-kw50-4.png",
+        "public/social/2026-12-13-wochenrueckblick-kw50-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-deich-pegelturm.jpg",
+        "urheber": "Denkmalfotograf",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zum_Pegelturm.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5229,6 +5249,6 @@
     "2026-12-10": 7,
     "2026-12-11": 7,
     "2026-12-12": 6,
-    "2026-12-13": 6
+    "2026-12-13": 7
   }
 }
