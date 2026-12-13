@@ -5065,6 +5065,44 @@
         "feed": "6b1d57096424bceeb21f9d8b",
         "story": "6b1d5714f30f22d706ce6df7"
       }
+    },
+    {
+      "id": "ppko-6409005-6409019-koblenz-karthause-schuss-gaststaette",
+      "quelle": "Polizeipräsidium Koblenz",
+      "url": "https://www.presseportal.de/blaulicht/pm/117715/6409019",
+      "postedAt": "2026-12-13T06:40+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/koblenz-karthause-wohnsiedlung.jpg",
+        "urheber": "GDelhey",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wohnsiedlung_Koblenz_Karthause.JPG"
+      },
+      "bilder": [
+        "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette.png",
+        "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-2.png",
+        "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-3.png",
+        "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-story.png"
+      ]
+    },
+    {
+      "id": "pdnr-6409026-neuwied-taschendiebstahl-galerie-festnahmen",
+      "quelle": "Polizeidirektion Neuwied",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6409026",
+      "postedAt": "2026-12-13T06:40+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/geldboerse-leder-holztisch.jpg",
+        "urheber": "Eugenepik",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Leather_bi-fold_wallet_by_Eugene_Pik_(2021)_04.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen.png",
+        "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-2.png",
+        "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-3.png",
+        "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -5084,6 +5122,7 @@
     "2026-12-09": 13,
     "2026-12-10": 7,
     "2026-12-11": 7,
-    "2026-12-12": 6
+    "2026-12-12": 6,
+    "2026-12-13": 2
   }
 }
