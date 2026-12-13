@@ -5083,7 +5083,12 @@
         "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-2.png",
         "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-3.png",
         "public/social/2026-12-13-koblenz-karthause-schuss-gaststaette-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1e2ae52efac0defcf9bf0d",
+        "story": "6b1e2af0cc218f1d97866970"
+      },
+      "instagram": "https://www.instagram.com/p/Dg4HNVAllOI/"
     },
     {
       "id": "pdnr-6409026-neuwied-taschendiebstahl-galerie-festnahmen",
@@ -5102,7 +5107,11 @@
         "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-2.png",
         "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-3.png",
         "public/social/2026-12-13-neuwied-taschendiebstahl-galerie-festnahmen-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1e2af874fb13340932f11c",
+        "story": "6b1e2b034e5641fbcca1b9f6"
+      }
     }
   ],
   "feedCount": {
