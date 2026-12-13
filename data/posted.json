@@ -5180,7 +5180,11 @@
     "public/social/2026-12-13-koblenz-stadtverwaltung-feiertage-3.png",
     "public/social/2026-12-13-koblenz-stadtverwaltung-feiertage-4.png",
     "public/social/2026-12-13-koblenz-stadtverwaltung-feiertage-story.png"
-   ]
+   ],
+   "bufferIds": {
+    "feed": "6b1e7e374e5641fbccb91fa1",
+    "story": "6b1e7e43576400542871f707"
+   }
   }
  ],
  "feedCount": {
