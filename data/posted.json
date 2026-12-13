@@ -5132,7 +5132,11 @@
     "public/social/2026-12-13-koblenz-b9-unfall-cupra-flucht-3.png",
     "public/social/2026-12-13-koblenz-b9-unfall-cupra-flucht-4.png",
     "public/social/2026-12-13-koblenz-b9-unfall-cupra-flucht-story.png"
-   ]
+   ],
+   "bufferIds": {
+    "feed": "6b1e37f62efac0defcfd26fe",
+    "story": "6b1e3801bee0e9daaec25adb"
+   }
   }
  ],
  "feedCount": {
