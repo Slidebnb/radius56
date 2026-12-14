@@ -5306,6 +5306,44 @@
         "feed": "6b1fec5efd461260c4b747c3",
         "story": "6b1fec69fe7d8cce5ae2a114"
       }
+    },
+    {
+      "id": "koblenz-pfaffendorfer-bruecke-asphalt-ende-2026-12-16",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261214-asphaltarbeiten-an-der-pfaffendorfer-bruecke-werden-am-mittwoch-abgeschlossen/",
+      "postedAt": "2026-12-14T16:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-pfaffendorfer-bruecke-asphalt-ende.png",
+        "public/social/2026-12-14-pfaffendorfer-bruecke-asphalt-ende-2.png",
+        "public/social/2026-12-14-pfaffendorfer-bruecke-asphalt-ende-3.png",
+        "public/social/2026-12-14-pfaffendorfer-bruecke-asphalt-ende-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/pfaffendorfer-bruecke-koblenz-2014.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Pfaffendorfer_Br%C3%BCcke_01_Koblenz_2014.jpg"
+      }
+    },
+    {
+      "id": "koblenz-abfallratgeber-2027-verteilung",
+      "quelle": "Stadt Koblenz / Kommunaler Servicebetrieb Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261214-verteilung-des-abfallratgebers-2027-gestartet/",
+      "postedAt": "2026-12-14T16:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-koblenz-abfallratgeber-2027.png",
+        "public/social/2026-12-14-koblenz-abfallratgeber-2027-2.png",
+        "public/social/2026-12-14-koblenz-abfallratgeber-2027-3.png",
+        "public/social/2026-12-14-koblenz-abfallratgeber-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5327,6 +5365,6 @@
     "2026-12-11": 7,
     "2026-12-12": 6,
     "2026-12-13": 7,
-    "2026-12-14": 3
+    "2026-12-14": 5
   }
 }
