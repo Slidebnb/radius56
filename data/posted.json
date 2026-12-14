@@ -5234,6 +5234,26 @@
         "feed": "6b1ed2bf74fb133409654b51",
         "story": "6b1ed2cacc218f1d97ba4be0"
       }
+    },
+    {
+      "id": "kreis-nr-entsorgen-nach-weihnachten-2026-12-14",
+      "quelle": "Abfallwirtschaft Kreis Neuwied (Kreisverwaltung Neuwied)",
+      "url": "https://www.kreis-neuwied.de/aktuelles/presse/richtig-entsorgen-nach-dem-weihnachtsfest/",
+      "postedAt": "2026-12-14T10:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-kreis-nr-entsorgen-nach-weihnachten.png",
+        "public/social/2026-12-14-kreis-nr-entsorgen-nach-weihnachten-2.png",
+        "public/social/2026-12-14-kreis-nr-entsorgen-nach-weihnachten-3.png",
+        "public/social/2026-12-14-kreis-nr-entsorgen-nach-weihnachten-4.png",
+        "public/social/2026-12-14-kreis-nr-entsorgen-nach-weihnachten-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5254,6 +5274,7 @@
     "2026-12-10": 7,
     "2026-12-11": 7,
     "2026-12-12": 6,
-    "2026-12-13": 7
+    "2026-12-13": 7,
+    "2026-12-14": 1
   }
 }
