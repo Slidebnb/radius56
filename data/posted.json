@@ -5287,7 +5287,7 @@
       "id": "pdko-6409980-lahnstein-bahnbaustelle-einbruch-zeugen",
       "quelle": "Polizeidirektion Koblenz",
       "url": "https://www.presseportal.de/blaulicht/pm/117712/6409980",
-      "postedAt": "2026-12-14T14:40+01:00",
+      "postedAt": "2026-12-14T14:17+01:00",
       "format": "feed+story",
       "foto": {
         "datei": "public/social/fotos/gleisbaustelle-bagger-oberleitung.jpg",
@@ -5301,7 +5301,11 @@
         "public/social/2026-12-14-lahnstein-bahnbaustelle-einbruch-zeugen-3.png",
         "public/social/2026-12-14-lahnstein-bahnbaustelle-einbruch-zeugen-4.png",
         "public/social/2026-12-14-lahnstein-bahnbaustelle-einbruch-zeugen-story.png"
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b1fec5efd461260c4b747c3",
+        "story": "6b1fec69fe7d8cce5ae2a114"
+      }
     }
   ],
   "feedCount": {
