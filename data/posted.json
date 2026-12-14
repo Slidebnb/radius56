@@ -5258,6 +5258,26 @@
         "feed": "6b1fb41b93cc39e9b0dc8615",
         "story": "6b1fb42600de83e4f0c276ca"
       }
+    },
+    {
+      "id": "lahnstein-stadtverwaltung-feiertage-2026",
+      "quelle": "Stadt Lahnstein",
+      "url": "https://www.lahnstein.de/aktuelles/pressemeldungen/2026/dezember/oeffnungszeiten-der-stadtverwaltung-rund-um-die-feiertage/",
+      "postedAt": "2026-12-14T13:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-lahnstein-verwaltung-feiertage.png",
+        "public/social/2026-12-14-lahnstein-verwaltung-feiertage-2.png",
+        "public/social/2026-12-14-lahnstein-verwaltung-feiertage-3.png",
+        "public/social/2026-12-14-lahnstein-verwaltung-feiertage-4.png",
+        "public/social/2026-12-14-lahnstein-verwaltung-feiertage-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/lahnstein-altes-rathaus.jpg",
+        "urheber": "Uwe Barghaan",
+        "lizenz": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Oberlahnstein_Rathaus.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5279,6 +5299,6 @@
     "2026-12-11": 7,
     "2026-12-12": 6,
     "2026-12-13": 7,
-    "2026-12-14": 1
+    "2026-12-14": 2
   }
 }
