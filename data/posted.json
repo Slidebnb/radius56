@@ -5375,6 +5375,25 @@
         "feed": "6b20163d8bd4105bbb37b58d",
         "story": "6b2016483cf0e436772f067e"
       }
+    },
+    {
+      "id": "frage-der-woche-2026-w51",
+      "quelle": "Radius56 (eigenes Format)",
+      "url": "",
+      "postedAt": "2026-12-14T18:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-frage-der-woche-weihnachtsmarkt.png",
+        "public/social/2026-12-14-frage-der-woche-weihnachtsmarkt-2.png",
+        "public/social/2026-12-14-frage-der-woche-weihnachtsmarkt-3.png",
+        "public/social/2026-12-14-frage-der-woche-weihnachtsmarkt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-rathaus-weihnachtsmarkt.jpg",
+        "urheber": "Corradox",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Koblenz_Rathaus-Weihnachtsmarkt.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5396,6 +5415,6 @@
     "2026-12-11": 7,
     "2026-12-12": 6,
     "2026-12-13": 7,
-    "2026-12-14": 6
+    "2026-12-14": 7
   }
 }
