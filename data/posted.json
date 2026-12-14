@@ -5352,6 +5352,25 @@
         "feed": "6b20084fad671ac8bd71ca2e",
         "story": "6b20085aad671ac8bd71cb0e"
       }
+    },
+    {
+      "id": "neuwied-deichwelle-aqua-track-ferien-2026-12-23",
+      "quelle": "Deichwelle Neuwied (via News-Koblenz)",
+      "url": "https://news-koblenz.de/aqua-track-in-der-deichwelle-der-beliebte-hindernisparcours-ist-zurueck_57934.html",
+      "postedAt": "2026-12-14T17:15+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-14-neuwied-deichwelle-aqua-track-ferien.png",
+        "public/social/2026-12-14-neuwied-deichwelle-aqua-track-ferien-2.png",
+        "public/social/2026-12-14-neuwied-deichwelle-aqua-track-ferien-3.png",
+        "public/social/2026-12-14-neuwied-deichwelle-aqua-track-ferien-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schwimmbecken-startblock.jpg",
+        "urheber": "Markus Spiske",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5373,6 +5392,6 @@
     "2026-12-11": 7,
     "2026-12-12": 6,
     "2026-12-13": 7,
-    "2026-12-14": 5
+    "2026-12-14": 6
   }
 }
