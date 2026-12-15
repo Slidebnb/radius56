@@ -5423,6 +5423,26 @@
         "feed": "6b20e93974ffe4dab46279c2",
         "story": "6b20e943ef0a7640d3d68183"
       }
+    },
+    {
+      "id": "kreis-nr-dorfwettbewerb-unser-dorf-hat-zukunft-frist-2027-02-05",
+      "quelle": "Kreisverwaltung Neuwied",
+      "url": "https://www.kreis-neuwied.de/aktuelles/presse/neue-perspektiven-fuer-die-doerfer-im-landkreis/",
+      "postedAt": "2026-12-15T11:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-15-kreis-nr-dorfwettbewerb-2027.png",
+        "public/social/2026-12-15-kreis-nr-dorfwettbewerb-2027-2.png",
+        "public/social/2026-12-15-kreis-nr-dorfwettbewerb-2027-3.png",
+        "public/social/2026-12-15-kreis-nr-dorfwettbewerb-2027-4.png",
+        "public/social/2026-12-15-kreis-nr-dorfwettbewerb-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/oberraden-ansicht.jpg",
+        "urheber": "Matti Blume",
+        "lizenz": "CC BY 2.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Oberraden.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5445,6 +5465,6 @@
     "2026-12-12": 6,
     "2026-12-13": 7,
     "2026-12-14": 7,
-    "2026-12-15": 1
+    "2026-12-15": 2
   }
 }
