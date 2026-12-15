@@ -5447,6 +5447,26 @@
         "feed": "6b21135598ae9fbbd74f2648",
         "story": "6b2113608e263cfb2de9b213"
       }
+    },
+    {
+      "id": "koblenz-biotonne-vorverlegung-weihnachten-2026",
+      "quelle": "Stadt Koblenz / Kommunaler Servicebetrieb Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261215-vorverlegung-der-biotonnen-abfuhr-wegen-weihnachten/",
+      "postedAt": "2026-12-15T16:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-15-koblenz-biotonne-weihnachten.png",
+        "public/social/2026-12-15-koblenz-biotonne-weihnachten-2.png",
+        "public/social/2026-12-15-koblenz-biotonne-weihnachten-3.png",
+        "public/social/2026-12-15-koblenz-biotonne-weihnachten-4.png",
+        "public/social/2026-12-15-koblenz-biotonne-weihnachten-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5469,6 +5489,6 @@
     "2026-12-12": 6,
     "2026-12-13": 7,
     "2026-12-14": 7,
-    "2026-12-15": 2
+    "2026-12-15": 3
   }
 }
