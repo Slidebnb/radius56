@@ -5398,6 +5398,27 @@
         "feed": "6b2024464ffc4a8bbcdf97f6",
         "story": "6b20245298978e3d61aefcfa"
       }
+    },
+    {
+      "id": "neuwied-knuspermarkt-endspurt-tannenbaumverkauf-2026-12-22",
+      "quelle": "Stadt Neuwied (via News Koblenz)",
+      "url": "https://news-koblenz.de/endspurt-auf-dem-neuwieder-knuspermarkt_57922.html",
+      "postedAt": "2026-12-15T08:30+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-15-neuwied-knuspermarkt-endspurt.png",
+        "public/social/2026-12-15-neuwied-knuspermarkt-endspurt-2.png",
+        "public/social/2026-12-15-neuwied-knuspermarkt-endspurt-3.png",
+        "public/social/2026-12-15-neuwied-knuspermarkt-endspurt-4.png",
+        "public/social/2026-12-15-neuwied-knuspermarkt-endspurt-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-weihnachtsmarkt-stand.jpg",
+        "urheber": "Higgsfield (KI)",
+        "lizenz": "Symbolbild (KI)",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -5419,6 +5440,7 @@
     "2026-12-11": 7,
     "2026-12-12": 6,
     "2026-12-13": 7,
-    "2026-12-14": 7
+    "2026-12-14": 7,
+    "2026-12-15": 1
   }
 }
