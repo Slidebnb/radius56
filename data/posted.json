@@ -5580,7 +5580,11 @@
           "ort": "Neuwied",
           "url": "https://www.ausbildung.de/stellen/ausbildung-zum-industriekaufmann-m-w-d-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-d0d3872c-ad12-48db-add6-b3f80320266e/"
         }
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b227c0641a6a8b0dcfeac99",
+        "story": "6b227c11b0e87a7d3af7e541"
+      }
     }
   ],
   "feedCount": {
