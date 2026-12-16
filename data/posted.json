@@ -5608,6 +5608,26 @@
         "feed": "6b22b93f02c5bea5ba0e77ef",
         "story": "6b22b94a035811b39f944955"
       }
+    },
+    {
+      "id": "kreis-nr-muellgebuehren-2027-kreistag-2026-12-14",
+      "quelle": "Kreistag Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179606-muellgebuehren-im-kreis-neuwied-steigen-um-bis-zu-30-7-prozent",
+      "postedAt": "2026-12-16T20:35+01:00",
+      "format": "feed+story",
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      },
+      "bilder": [
+        "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027.png",
+        "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-2.png",
+        "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-3.png",
+        "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-4.png",
+        "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-story.png"
+      ]
     }
   ],
   "feedCount": {
@@ -5631,6 +5651,6 @@
     "2026-12-13": 7,
     "2026-12-14": 7,
     "2026-12-15": 3,
-    "2026-12-16": 3
+    "2026-12-16": 4
   }
 }
