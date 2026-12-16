@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-09",
-  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de.",
+  "stand": "2026-12-16",
+  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de. Fokus ab 16.12.2026: nur Stellen in Neuwied, Koblenz, Andernach, Bendorf (AUTOMATION.md „Fokus“).",
   "betriebe": [
     {
       "name": "Lohmann GmbH & Co. KG",
@@ -541,6 +541,36 @@
       "karriereUrl": "https://www.stepstone.de/cmp/en/motel-one-gmbh-419562/work/in-coblenz",
       "abruf": "nur Suche",
       "hinweis": "Minijobs/Aushilfe; Einzelanzeigen über jobijoba.de lesbar"
+    },
+    {
+      "name": "AWO Seniorenzentrum Vierwindenhöhe",
+      "ort": "Bendorf",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Gesundheit/Pflege",
+      "website": "https://www.awo-jobs.de",
+      "karriereUrl": "https://www.awo-jobs.de/stellenangebote/stellenangebot/182899-pflegehilfskraft-awo-seniorenzentrum-vierwindenhoehe",
+      "abruf": "lesbar",
+      "hinweis": "awo-jobs.de-Einzelanzeigen lesbar (abgelaufene zeigen „Stellen-ID ist leer“); Pflegehilfe, Hauswirtschaft, Betreuung; per WebSearch allowed_domains awo-jobs.de „Vierwindenhöhe“"
+    },
+    {
+      "name": "METRO Großmarkt Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Handel",
+      "website": "",
+      "karriereUrl": "https://www.jobijoba.de/Stellenangebote/Metro-Jobs-in-Koblenz",
+      "abruf": "lesbar",
+      "hinweis": "Einzelanzeigen über jobijoba.de lesbar; Teilzeit, Quereinstieg Frische/Fleisch"
+    },
+    {
+      "name": "Landgang im Fährhaus Koblenz",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Gastro/Hotel",
+      "website": "",
+      "karriereUrl": "https://www.jobijoba.de/detailanzeige/9/e47290e1d0ea1928d3db8616e922bbc3",
+      "abruf": "nur Suche",
+      "hinweis": "Service/Küche (Commis de Rang, Chef de Partie); Anzeigen über jobijoba.de Gastronomie-Jobs-in-Koblenz"
     }
   ],
   "sammelseiten": [
@@ -548,6 +578,16 @@
       "name": "praktischkommune.de – Montabaur",
       "url": "https://praktischkommune.de/stadt/montabaur",
       "hinweis": "Sammelseite regionaler Arbeitgeber, lesbar"
+    },
+    {
+      "name": "jobijoba.de – Gastronomie Koblenz",
+      "url": "https://www.jobijoba.de/Stellenangebote/Gastronomie-Jobs-in-Koblenz",
+      "hinweis": "lesbar, ~15 Anzeigen im Text; Zeitarbeit (ARWA, BUHL, STUDENTpartout) aussortieren"
+    },
+    {
+      "name": "ausbildung.de – Andernach ohne Mathe / Elektroniker",
+      "url": "https://www.ausbildung.de/staedte/andernach/ohne-mathe/",
+      "hinweis": "lesbar; Einzelanzeigen teils nur als gespeicherte Kopie"
     }
   ]
 }

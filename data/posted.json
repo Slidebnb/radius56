@@ -5501,6 +5501,86 @@
         "feed": "6b22652a2991220855a1963f",
         "story": "6b22653478083b44cb29abf5"
       }
+    },
+    {
+      "id": "jobs-der-woche-2026-w51",
+      "quelle": "Karriereseiten der Betriebe (via awo-jobs.de, ausbildung.de, jobijoba.de)",
+      "url": [
+        "https://www.jobijoba.de/detailanzeige/9/c566878ffd3f49420ea3d19b5854726e",
+        "https://www.jobijoba.de/detailanzeige/9/e47290e1d0ea1928d3db8616e922bbc3",
+        "https://www.awo-jobs.de/stellenangebote/stellenangebot/182899-pflegehilfskraft-awo-seniorenzentrum-vierwindenhoehe",
+        "https://www.awo-jobs.de/stellenangebote/stellenangebot/182897-mitarbeiterin-in-der-hauswirtschaft-awo-seniorenzentrum-vierwindenhoehe",
+        "https://www.jobijoba.de/detailanzeige/9/d82919fa25dc5b0ae3fd2aa3784e6489",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-m-w-d-andernach-bei-deichmann-se-in-andernach-3c3bc63b-c57f-4ae3-944d-6ef93acaa03d/",
+        "https://www.ausbildung.de/stellen/ausbildung-als-elektroniker-m-w-d-fuer-betriebstechnik-bei-eaton-industries-gmbh-in-neuwied-bb0af1a2-a9b5-4692-9a8a-84e147cafa9e/",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-industriekaufmann-m-w-d-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-d0d3872c-ad12-48db-add6-b3f80320266e/"
+      ],
+      "postedAt": "2026-12-16T13:20+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-16-jobs-der-woche-w51.png",
+        "public/social/2026-12-16-jobs-der-woche-w51-2.png",
+        "public/social/2026-12-16-jobs-der-woche-w51-3.png",
+        "public/social/2026-12-16-jobs-der-woche-w51-4.png",
+        "public/social/2026-12-16-jobs-der-woche-w51-5.png",
+        "public/social/2026-12-16-jobs-der-woche-w51-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/kueche-teller-toepfe.jpg",
+        "urheber": "Ka23 13",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Restaurant_kitchen_20260225_184602.jpg"
+      },
+      "stellen": [
+        {
+          "betrieb": "METRO Deutschland GmbH",
+          "titel": "Verkäufer Fleisch (m/w/d), 30 Std./Woche",
+          "ort": "Koblenz",
+          "url": "https://www.jobijoba.de/detailanzeige/9/c566878ffd3f49420ea3d19b5854726e"
+        },
+        {
+          "betrieb": "Landgang im Fährhaus Koblenz",
+          "titel": "Commis de Rang (m/w/d)",
+          "ort": "Koblenz",
+          "url": "https://www.jobijoba.de/detailanzeige/9/e47290e1d0ea1928d3db8616e922bbc3"
+        },
+        {
+          "betrieb": "AWO Seniorenzentrum Vierwindenhöhe",
+          "titel": "Pflegehilfskraft (m/w/d)",
+          "ort": "Bendorf",
+          "url": "https://www.awo-jobs.de/stellenangebote/stellenangebot/182899-pflegehilfskraft-awo-seniorenzentrum-vierwindenhoehe"
+        },
+        {
+          "betrieb": "AWO Seniorenzentrum Vierwindenhöhe",
+          "titel": "Mitarbeiter*in in der Hauswirtschaft (m/w/d)",
+          "ort": "Bendorf",
+          "url": "https://www.awo-jobs.de/stellenangebote/stellenangebot/182897-mitarbeiterin-in-der-hauswirtschaft-awo-seniorenzentrum-vierwindenhoehe"
+        },
+        {
+          "betrieb": "NORDSEE",
+          "titel": "Ausbildung Fachkraft für Gastronomie (m/w/d)",
+          "ort": "Koblenz",
+          "url": "https://www.jobijoba.de/detailanzeige/9/d82919fa25dc5b0ae3fd2aa3784e6489"
+        },
+        {
+          "betrieb": "Deichmann SE",
+          "titel": "Ausbildung zum Verkäufer (m/w/d)",
+          "ort": "Andernach",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-m-w-d-andernach-bei-deichmann-se-in-andernach-3c3bc63b-c57f-4ae3-944d-6ef93acaa03d/"
+        },
+        {
+          "betrieb": "Eaton Industries GmbH",
+          "titel": "Ausbildung Elektroniker für Betriebstechnik (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-als-elektroniker-m-w-d-fuer-betriebstechnik-bei-eaton-industries-gmbh-in-neuwied-bb0af1a2-a9b5-4692-9a8a-84e147cafa9e/"
+        },
+        {
+          "betrieb": "Lohmann & Rauscher GmbH & Co. KG",
+          "titel": "Ausbildung Industriekaufmann (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-industriekaufmann-m-w-d-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-d0d3872c-ad12-48db-add6-b3f80320266e/"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -5524,6 +5604,6 @@
     "2026-12-13": 7,
     "2026-12-14": 7,
     "2026-12-15": 3,
-    "2026-12-16": 1
+    "2026-12-16": 2
   }
 }
