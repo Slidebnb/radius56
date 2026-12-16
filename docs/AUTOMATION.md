@@ -3,6 +3,34 @@
 Gebiet: rund 30 km um Neuwied (Neuwied, Koblenz, Andernach, Bendorf, Vallendar, Lahnstein,
 Linz, Bad Hönningen, Dierdorf, Montabaur, Mayen-Koblenz). Instagram: @radius56.de über Buffer.
 
+## Fokus: nur 4 Städte + eigene, nützliche Infos (Entscheidung Wladi, 16.12.2026)
+
+**Gilt vor allen anderen Regeln, auch vor „Gebiet“ oben und Regel 1.**
+
+- **Nur noch Neuwied, Bendorf, Koblenz und Andernach** (jeweils mit ihren Stadtteilen, z. B.
+  Heddesdorf, Engers, Irlich, Ehrenbreitstein, Lützel, Güls, Metternich, Namedy, Sayn).
+  **Lahnstein ist raus.** Ebenfalls nicht mehr posten: Vallendar, Linz, Bad Hönningen,
+  Dierdorf, Montabaur, Westerwald, restlicher Kreis Mayen-Koblenz und alle übrigen Orte.
+- Kreis-/Landesmeldungen nur, wenn sie eine der vier Städte direkt betreffen (z. B. Sperrung
+  B 42 bei Neuwied, Unwetterwarnung für Koblenz). Echte Gefahrenlagen für eine der vier Städte
+  haben weiter Vorrang.
+- Quellen weiter abklappern, aber Treffer aus anderen Orten verwerfen. Montabaur-Polizei,
+  westerwaldkreis.de, ww-kurier.de und ak-kurier.de liefern fast nie etwas aus den vier
+  Städten – nur kurz prüfen.
+- **Keine unnötigen Sachen mehr.** Gepostet wird, was Leute in den vier Städten wirklich wissen
+  wollen und weitererzählen – Infos, die man nicht schon überall liest. Beispiele:
+  Neueröffnungen und Schließungen (Läden, Restaurants, Cafés, Bars), Neues in der Innenstadt,
+  was aus einem leerstehenden Gebäude oder einer Baustelle wird, große Bauprojekte, Preis- und
+  Gebührenänderungen, neue Angebote der Stadt, Sperrungen und Verkehr, wichtige Polizei- und
+  Feuerwehrmeldungen, große Events.
+- Weglassen: Routine-Meldungen ohne Folgen für die Leser, kleine Polizeimeldungen ohne
+  Zeugenwert, Ehrungen, Vereinsinterna, kleine Termine (die gehören ins „Dein Wochenende“).
+- Die Art Themen von lokalen Newsseiten wie Merkurist darf Vorbild sein – **Texte, Bilder und
+  Recherchen von Merkurist werden aber weiter nicht übernommen** (Regel 6 und „Quellen“ gelten).
+  Jede Meldung braucht eine selbst gelesene Quelle aus der Liste unten und wird in eigenen
+  Worten geschrieben.
+- Weniger, aber bessere Beiträge: 15 pro Tag ist eine Obergrenze, kein Ziel.
+
 ## Quellen
 
 **Frei verwendbar (mit Quellenangabe):**
