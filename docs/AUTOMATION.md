@@ -30,6 +30,13 @@ Linz, Bad Hönningen, Dierdorf, Montabaur, Mayen-Koblenz). Instagram: @radius56.
   Jede Meldung braucht eine selbst gelesene Quelle aus der Liste unten und wird in eigenen
   Worten geschrieben.
 - Weniger, aber bessere Beiträge: 15 pro Tag ist eine Obergrenze, kein Ziel.
+- **Teilbare Beiträge (Wladi, 16.12.2026 – über 100 Follower geknackt):** Bei der Auswahl
+  immer fragen: Würde jemand aus Neuwied, Bendorf, Koblenz oder Andernach das in die Story
+  oder an Freunde/Familie weiterschicken? Vorrang haben Infos, die man teilt: „Das muss meine
+  Familie wissen“ (Sperrungen, Warnungen, Änderungen), „Endlich!“/„Schade!“ (Eröffnungen,
+  Schließungen), „Da gehen wir hin“ (Events) und gute Nachrichten aus der Stadt. Titel klar
+  und konkret, Ort immer nennen. Ab und zu passend „Schick das jemandem aus <Stadt> 👉“ in der
+  Caption. Alles Übrige (Format, Fotos, Limits, Datenschutz, Quellen) bleibt wie es ist.
 
 ## Quellen
 
