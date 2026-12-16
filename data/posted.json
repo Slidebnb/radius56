@@ -5585,6 +5585,25 @@
         "feed": "6b227c0641a6a8b0dcfeac99",
         "story": "6b227c11b0e87a7d3af7e541"
       }
+    },
+    {
+      "id": "koblenz-goldgrube-froebelstrasse-kanalerneuerung-2027-01",
+      "quelle": "Stadt Koblenz / Eigenbetrieb Stadtentwässerung",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261216-kanalerneuerung-in-der-froebelstrasse-beginnt-im-januar/",
+      "postedAt": "2026-12-16T17:30+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-16-koblenz-goldgrube-froebelstrasse-kanal.png",
+        "public/social/2026-12-16-koblenz-goldgrube-froebelstrasse-kanal-2.png",
+        "public/social/2026-12-16-koblenz-goldgrube-froebelstrasse-kanal-3.png",
+        "public/social/2026-12-16-koblenz-goldgrube-froebelstrasse-kanal-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
     }
   ],
   "feedCount": {
@@ -5608,6 +5627,6 @@
     "2026-12-13": 7,
     "2026-12-14": 7,
     "2026-12-15": 3,
-    "2026-12-16": 2
+    "2026-12-16": 3
   }
 }
