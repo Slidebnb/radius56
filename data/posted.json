@@ -5627,7 +5627,11 @@
         "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-3.png",
         "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-4.png",
         "public/social/2026-12-16-kreis-neuwied-muellgebuehren-2027-story.png"
-      ]
+      ],
+      "buffer": {
+        "feed": "6b22e3901ec38a1df235527f",
+        "story": "6b22e39b6cc3958aef050552"
+      }
     }
   ],
   "feedCount": {
