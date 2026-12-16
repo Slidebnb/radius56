@@ -5471,6 +5471,32 @@
         "feed": "6b2159ccdd573595eddd819b",
         "story": "6b2159dc4f485d112ab49fbb"
       }
+    },
+    {
+      "id": "andernach-baustellen-in-der-pill-kurt-schumacher-kirchberg-stadion-2026-12",
+      "quelle": "Mobilitätsatlas Rheinland-Pfalz / Landesmeldestelle (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/in-der-pill-in-andernach-vollsperrung-bis-25-dezember/",
+      "urls": [
+        "https://antenne-koblenz.de/in-der-pill-in-andernach-vollsperrung-bis-25-dezember/",
+        "https://antenne-koblenz.de/busspur-in-der-andernacher-kurt-schumacher-strasse-am-17-dezember-gesperrt/",
+        "https://antenne-koblenz.de/kirchberg-in-andernach-baustelle-bremst-den-verkehr-bis-freitag/",
+        "https://antenne-koblenz.de/stadionstrasse-in-andernach-was-autofahrer-bis-18-dezember-wissen-sollten/"
+      ],
+      "postedAt": "2026-12-16T11:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-16-andernach-baustellen-bis-weihnachten.png",
+        "public/social/2026-12-16-andernach-baustellen-bis-weihnachten-2.png",
+        "public/social/2026-12-16-andernach-baustellen-bis-weihnachten-3.png",
+        "public/social/2026-12-16-andernach-baustellen-bis-weihnachten-4.png",
+        "public/social/2026-12-16-andernach-baustellen-bis-weihnachten-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-rheinanlagen-konrad-adenauer-allee.jpg",
+        "urheber": "Frank Vincentz",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_-_Konrad-Adenauer-Allee_-_Rheinanlagen_04_ies.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5493,6 +5519,7 @@
     "2026-12-12": 6,
     "2026-12-13": 7,
     "2026-12-14": 7,
-    "2026-12-15": 3
+    "2026-12-15": 3,
+    "2026-12-16": 1
   }
 }
