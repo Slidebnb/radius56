@@ -5778,7 +5778,7 @@
       "id": "neuwied-erlebnisrucksack-prinz-max-ab-2026-12-17",
       "quelle": "Stadt Neuwied, Amt für Stadtmarketing (via NR-Kurier)",
       "url": "https://www.nr-kurier.de/artikel/179605-das-geheimnis-des-prinzen---in-neuwied-beginnt-die-suche-nach-einem-unsichtbaren-schatz",
-      "postedAt": "2026-12-17T17:35+01:00",
+      "postedAt": "2026-12-17T17:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max.png",
@@ -5792,6 +5792,10 @@
         "urheber": "Thomas Hummel",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_028.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b240ac143faec031b7d44b1",
+        "story": "6b240acc587a3358294c32d5"
       }
     }
   ],
