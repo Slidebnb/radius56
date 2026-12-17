@@ -5797,6 +5797,25 @@
         "feed": "6b240ac143faec031b7d44b1",
         "story": "6b240acc587a3358294c32d5"
       }
+    },
+    {
+      "id": "koblenz-festungsaufzug-modernisiert-2026-12-17",
+      "quelle": "Stadt Koblenz / Koblenzer Verkehrsbetriebe (koveb)",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261217-koblenzer-festungsaufzug-wird-weiter-modernisiert/",
+      "postedAt": "2026-12-17T18:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-17-koblenz-festungsaufzug-modernisiert.png",
+        "public/social/2026-12-17-koblenz-festungsaufzug-modernisiert-2.png",
+        "public/social/2026-12-17-koblenz-festungsaufzug-modernisiert-3.png",
+        "public/social/2026-12-17-koblenz-festungsaufzug-modernisiert-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5821,6 +5840,6 @@
     "2026-12-14": 7,
     "2026-12-15": 3,
     "2026-12-16": 4,
-    "2026-12-17": 7
+    "2026-12-17": 8
   }
 }
