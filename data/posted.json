@@ -5773,6 +5773,26 @@
         "feed": "6b23e0f1eec4f32944cca57e",
         "story": "6b23e0fc8d934d231935c937"
       }
+    },
+    {
+      "id": "neuwied-erlebnisrucksack-prinz-max-ab-2026-12-17",
+      "quelle": "Stadt Neuwied, Amt für Stadtmarketing (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179605-das-geheimnis-des-prinzen---in-neuwied-beginnt-die-suche-nach-einem-unsichtbaren-schatz",
+      "postedAt": "2026-12-17T17:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max.png",
+        "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max-2.png",
+        "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max-3.png",
+        "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max-4.png",
+        "public/social/2026-12-17-neuwied-erlebnisrucksack-prinz-max-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-prinz-max-denkmal.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_028.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5797,6 +5817,6 @@
     "2026-12-14": 7,
     "2026-12-15": 3,
     "2026-12-16": 4,
-    "2026-12-17": 6
+    "2026-12-17": 7
   }
 }
