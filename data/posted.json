@@ -5678,6 +5678,26 @@
         "feed": "6b238c4a4de1011d2904d1b7",
         "story": "6b238c55b22d0a9fb25487ad"
       }
+    },
+    {
+      "id": "bendorf-stadtverwaltung-geschlossen-2026-12-28-2027-01-04",
+      "quelle": "Stadt Bendorf",
+      "url": "https://www.bendorf.de/stadt-buerger/aktuelles/stadtverwaltung-bleibt-zwischen-den-jahren-geschlossen-4/",
+      "postedAt": "2026-12-17T10:14:38+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-17-bendorf-stadtverwaltung-zu-28-12-04-01.png",
+        "public/social/2026-12-17-bendorf-stadtverwaltung-zu-28-12-04-01-2.png",
+        "public/social/2026-12-17-bendorf-stadtverwaltung-zu-28-12-04-01-3.png",
+        "public/social/2026-12-17-bendorf-stadtverwaltung-zu-28-12-04-01-4.png",
+        "public/social/2026-12-17-bendorf-stadtverwaltung-zu-28-12-04-01-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bendorf-luftbild.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bendorf_005.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5702,6 +5722,6 @@
     "2026-12-14": 7,
     "2026-12-15": 3,
     "2026-12-16": 4,
-    "2026-12-17": 2
+    "2026-12-17": 3
   }
 }
