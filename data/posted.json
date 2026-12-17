@@ -5650,6 +5650,10 @@
         "urheber": "Christian Liebscher",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Clp_20140821_2862_Hp_Koblenz-Moselwei%C3%9F_Bstg.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b238c364de1011d2904cf50",
+        "story": "6b238c407f34d5a51fe22eba"
       }
     },
     {
@@ -5669,6 +5673,10 @@
         "urheber": "Thomas Hummel",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Theater_(Koblenz)_01.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b238c4a4de1011d2904d1b7",
+        "story": "6b238c55b22d0a9fb25487ad"
       }
     }
   ],
