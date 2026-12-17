@@ -5750,6 +5750,25 @@
         "feed": "6b23c5b89cfaef84c0b7719d",
         "story": "6b23c5c36c3e598857379e94"
       }
+    },
+    {
+      "id": "neuwied-bauantrag-nur-noch-digital-ab-2027-01-01",
+      "quelle": "Stadt Neuwied (Pressemitteilung via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179632-neuwied-nimmt-bauantraege-ab-2027-nur-noch-digital-entgegen",
+      "postedAt": "2026-12-17T14:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-17-neuwied-bauantrag-nur-noch-digital-2027.png",
+        "public/social/2026-12-17-neuwied-bauantrag-nur-noch-digital-2027-2.png",
+        "public/social/2026-12-17-neuwied-bauantrag-nur-noch-digital-2027-3.png",
+        "public/social/2026-12-17-neuwied-bauantrag-nur-noch-digital-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/baukran-himmel.jpg",
+        "urheber": "PortlandAppraisalBlog",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tower_crane_rising_at_hollywoodHUB_construction_site,_Portland,_Oregon.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5774,6 +5793,6 @@
     "2026-12-14": 7,
     "2026-12-15": 3,
     "2026-12-16": 4,
-    "2026-12-17": 5
+    "2026-12-17": 6
   }
 }
