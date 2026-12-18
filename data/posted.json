@@ -5998,6 +5998,26 @@
         "feed": "6b255d40968b653692b6059d",
         "story": "6b255d4ba03edf1240c57e38"
       }
+    },
+    {
+      "id": "koblenz-stadtrat-2026-12-18-mietspiegel-oberwerth-haushalt-2027",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261218-letzte-stadtratssitzung-2026-mit-wichtigen-beschluessen-fuer-koblenz/",
+      "postedAt": "2026-12-18T19:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-18-koblenz-stadtrat-mietspiegel-oberwerth-haushalt-2027.png",
+        "public/social/2026-12-18-koblenz-stadtrat-mietspiegel-oberwerth-haushalt-2027-2.png",
+        "public/social/2026-12-18-koblenz-stadtrat-mietspiegel-oberwerth-haushalt-2027-3.png",
+        "public/social/2026-12-18-koblenz-stadtrat-mietspiegel-oberwerth-haushalt-2027-4.png",
+        "public/social/2026-12-18-koblenz-stadtrat-mietspiegel-oberwerth-haushalt-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-rathaus-portal-nacht.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Jesuitenplatz_(Koblenz)_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6023,6 +6043,6 @@
     "2026-12-15": 3,
     "2026-12-16": 4,
     "2026-12-17": 8,
-    "2026-12-18": 7
+    "2026-12-18": 8
   }
 }
