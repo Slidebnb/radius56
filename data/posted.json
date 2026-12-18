@@ -5974,6 +5974,26 @@
         "feed": "6b254ed9a836adf36fa31128",
         "story": "6b254ee4a836adf36fa315f6"
       }
+    },
+    {
+      "id": "neuwied-biathlon-tour-luisenplatz-2027-02-27",
+      "quelle": "Stadt Neuwied (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/biathlon-mitten-in-neuwied-der-luisenplatz-wird-zur-arena/",
+      "postedAt": "2026-12-18T17:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-18-neuwied-biathlon-luisenplatz-2027-02-27.png",
+        "public/social/2026-12-18-neuwied-biathlon-luisenplatz-2027-02-27-2.png",
+        "public/social/2026-12-18-neuwied-biathlon-luisenplatz-2027-02-27-3.png",
+        "public/social/2026-12-18-neuwied-biathlon-luisenplatz-2027-02-27-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-biathlon-scheiben.jpg",
+        "urheber": "Higgsfield (KI)",
+        "lizenz": "Symbolbild (KI)",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -5999,6 +6019,6 @@
     "2026-12-15": 3,
     "2026-12-16": 4,
     "2026-12-17": 8,
-    "2026-12-18": 6
+    "2026-12-18": 7
   }
 }
