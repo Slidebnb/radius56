@@ -5902,6 +5902,26 @@
     "feed": "6b24ec0d93eccca857c1a021",
     "story": "6b24ec1893eccca857c1a388"
    }
+  },
+  {
+   "id": "neuwied-ferienbetreuung-grundschule-rahmenkonzept-2026-12-17",
+   "quelle": "Stadt Neuwied (via NR-Kurier)",
+   "url": "https://www.nr-kurier.de/artikel/179659-neuwied-beschliesst-flexible-ferienbetreuung-fuer-alle-grundschuljahrgaenge",
+   "postedAt": "2026-12-18T10:50+01:00",
+   "format": "feed+story",
+   "bilder": [
+    "public/social/2026-12-18-neuwied-ferienbetreuung-grundschule.png",
+    "public/social/2026-12-18-neuwied-ferienbetreuung-grundschule-2.png",
+    "public/social/2026-12-18-neuwied-ferienbetreuung-grundschule-3.png",
+    "public/social/2026-12-18-neuwied-ferienbetreuung-grundschule-4.png",
+    "public/social/2026-12-18-neuwied-ferienbetreuung-grundschule-story.png"
+   ],
+   "foto": {
+    "datei": "public/social/fotos/bauklotz-wagen-holz.jpg",
+    "urheber": "Hannes Grobe",
+    "lizenz": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Building-bricks_hg.jpg"
+   }
   }
  ],
  "feedCount": {
@@ -5927,6 +5947,6 @@
   "2026-12-15": 3,
   "2026-12-16": 4,
   "2026-12-17": 8,
-  "2026-12-18": 3
+  "2026-12-18": 4
  }
 }
