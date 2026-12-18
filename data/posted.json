@@ -5820,6 +5820,34 @@
         "feed": "6b24189e917ccef3f2e39207",
         "story": "6b2418a9f3cc4cb5c3acb8e2"
       }
+    },
+    {
+      "id": "wochenende-2026-12-19-16-tipps",
+      "quelle": "Stadt Neuwied (Knuspermarkt), Stadt Koblenz (Torhaus Fort Asterstein), Veranstalter (via regioactive.de), bereits gepostete Termine",
+      "url": "https://www.regioactive.de/events/19496/koblenz/veranstaltungen-party-konzerte",
+      "urls": [
+        "https://www.regioactive.de/events/21583/neuwied/veranstaltungen-party-konzerte",
+        "https://www.regioactive.de/events/13674/andernach/veranstaltungen-party-konzerte",
+        "https://www.regioactive.de/location/koblenz/festung-ehrenbreitstein-jt768Z2Vzt",
+        "https://www.regioactive.de/location/koblenz/rhein-mosel-halle-JwCKFCNYBW",
+        "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261217-torhaus-am-fort-asterstein-taeglich-fuer-besucherinnen-und-besucher-geoeffnet/"
+      ],
+      "postedAt": "2026-12-18T06:17+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-19-dein-wochenende-16-tipps.png",
+        "public/social/2026-12-19-dein-wochenende-16-tipps-2.png",
+        "public/social/2026-12-19-dein-wochenende-16-tipps-3.png",
+        "public/social/2026-12-19-dein-wochenende-16-tipps-4.png",
+        "public/social/2026-12-19-dein-wochenende-16-tipps-5.png",
+        "public/social/2026-12-19-dein-wochenende-16-tipps-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-rathaus-portal-nacht.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Jesuitenplatz_(Koblenz)_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -5844,6 +5872,7 @@
     "2026-12-14": 7,
     "2026-12-15": 3,
     "2026-12-16": 4,
-    "2026-12-17": 8
+    "2026-12-17": 8,
+    "2026-12-18": 1
   }
 }
