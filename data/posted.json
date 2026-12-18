@@ -5926,6 +5926,26 @@
     "feed": "6b24fab593eccca857c6f95e",
     "story": "6b24fac0081fd37b14b71245"
    }
+  },
+  {
+   "id": "andernach-stadion-tribuene-foerderung-266200-2026-12-18",
+   "quelle": "Land Rheinland-Pfalz, Stadt Andernach (via Antenne Koblenz)",
+   "url": "https://antenne-koblenz.de/andernach-bekommt-geld-fuer-neue-stadiontribuene-und-plant-mehr/",
+   "postedAt": "2026-12-18T11:45+01:00",
+   "format": "feed+story",
+   "bilder": [
+    "public/social/2026-12-18-andernach-stadion-neue-tribuene.png",
+    "public/social/2026-12-18-andernach-stadion-neue-tribuene-2.png",
+    "public/social/2026-12-18-andernach-stadion-neue-tribuene-3.png",
+    "public/social/2026-12-18-andernach-stadion-neue-tribuene-4.png",
+    "public/social/2026-12-18-andernach-stadion-neue-tribuene-story.png"
+   ],
+   "foto": {
+    "datei": "public/social/fotos/andernach-stadion-bassenheimer-weg.jpg",
+    "urheber": "LigaDue",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:AndernachStadionAmBassenheimerWegEingang1.jpg"
+   }
   }
  ],
  "feedCount": {
@@ -5951,6 +5971,6 @@
   "2026-12-15": 3,
   "2026-12-16": 4,
   "2026-12-17": 8,
-  "2026-12-18": 4
+  "2026-12-18": 5
  }
 }
