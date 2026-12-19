@@ -6022,6 +6022,25 @@
         "feed": "6b257829e7c97fdf6b27fa30",
         "story": "6b25783444cf8408dad90666"
       }
+    },
+    {
+      "id": "neuwied-deichwelle-besucherrekord-300000-2026",
+      "quelle": "Deichwelle Bäder GmbH (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179709-deichwelle-neuwied-knackt-erstmals-marke-von-300-000-besuchern",
+      "postedAt": "2026-12-19T09:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-19-neuwied-deichwelle-besucherrekord-300000.png",
+        "public/social/2026-12-19-neuwied-deichwelle-besucherrekord-300000-2.png",
+        "public/social/2026-12-19-neuwied-deichwelle-besucherrekord-300000-3.png",
+        "public/social/2026-12-19-neuwied-deichwelle-besucherrekord-300000-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schwimmbecken-startblock.jpg",
+        "urheber": "Markus Spiske",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6047,6 +6066,7 @@
     "2026-12-15": 3,
     "2026-12-16": 4,
     "2026-12-17": 8,
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-19": 1
   }
 }
