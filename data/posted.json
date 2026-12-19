@@ -6027,7 +6027,7 @@
       "id": "neuwied-deichwelle-besucherrekord-300000-2026",
       "quelle": "Deichwelle Bäder GmbH (via NR-Kurier)",
       "url": "https://www.nr-kurier.de/artikel/179709-deichwelle-neuwied-knackt-erstmals-marke-von-300-000-besuchern",
-      "postedAt": "2026-12-19T09:35+01:00",
+      "postedAt": "2026-12-19T09:15+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-19-neuwied-deichwelle-besucherrekord-300000.png",
@@ -6040,6 +6040,10 @@
         "urheber": "Markus Spiske",
         "lizenz": "CC BY 2.0",
         "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b263d25a35e6e409dada012",
+        "story": "6b263d2f4d1fecd24a96cad3"
       }
     }
   ],
