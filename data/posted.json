@@ -6073,7 +6073,7 @@
       "id": "neuwied-deichkrone-sanierung-museum-cafe-bauantrag-2027",
       "quelle": "Stadt Neuwied (via NR-Kurier, neuwied.de/deichkrone)",
       "url": "https://www.nr-kurier.de/artikel/179719-neuwieder-deichkrone--sanierungsplaene-gehen-in-die-naechste-phase",
-      "postedAt": "2026-12-19T12:40+01:00",
+      "postedAt": "2026-12-19T12:18+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-19-neuwied-deichkrone-museum-cafe.png",
@@ -6087,6 +6087,10 @@
         "urheber": "Denkmalfotograf",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied,_Hochwasserschutzdeich_-_Blick_zur_Deichkrone.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b2667fa87352906be1c753b",
+        "story": "6b2668054d1fecd24aa707e5"
       }
     }
   ],
