@@ -6045,6 +6045,25 @@
         "feed": "6b263d25a35e6e409dada012",
         "story": "6b263d2f4d1fecd24a96cad3"
       }
+    },
+    {
+      "id": "koblenz-kesselheim-fritz-ludwig-strasse-kanalsanierung-2027-01-11",
+      "quelle": "Stadt Koblenz / Eigenbetrieb Stadtentwässerung",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261218-schmutzwasserkanalisation-in-der-fritz-ludwig-strasse-wird-saniert/",
+      "postedAt": "2026-12-19T10:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-19-koblenz-kesselheim-fritz-ludwig-kanal.png",
+        "public/social/2026-12-19-koblenz-kesselheim-fritz-ludwig-kanal-2.png",
+        "public/social/2026-12-19-koblenz-kesselheim-fritz-ludwig-kanal-3.png",
+        "public/social/2026-12-19-koblenz-kesselheim-fritz-ludwig-kanal-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-baustelle-strasse.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
     }
   ],
   "feedCount": {
@@ -6071,6 +6090,6 @@
     "2026-12-16": 4,
     "2026-12-17": 8,
     "2026-12-18": 8,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }
