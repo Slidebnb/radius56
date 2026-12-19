@@ -6092,6 +6092,26 @@
         "feed": "6b2667fa87352906be1c753b",
         "story": "6b2668054d1fecd24aa707e5"
       }
+    },
+    {
+      "id": "koblenz-heiligabend-in-gemeinschaft-2026-12-24",
+      "quelle": "Caritasverband Koblenz & Koblenzer Pfarreien (via caritas-koblenz.de, BEN-Kurier, Antenne Koblenz)",
+      "url": "https://www.caritas-koblenz.de/aktuelles/veranstaltungen-und-projekte/heiligabend-in-gemeinschaft/heiligabend-in-gemeinschaft",
+      "postedAt": "2026-12-19T16:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-19-koblenz-heiligabend-in-gemeinschaft.png",
+        "public/social/2026-12-19-koblenz-heiligabend-in-gemeinschaft-2.png",
+        "public/social/2026-12-19-koblenz-heiligabend-in-gemeinschaft-3.png",
+        "public/social/2026-12-19-koblenz-heiligabend-in-gemeinschaft-4.png",
+        "public/social/2026-12-19-koblenz-heiligabend-in-gemeinschaft-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/adventskranz-kerzen.jpg",
+        "urheber": "PHILIP János",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6118,6 +6138,6 @@
     "2026-12-16": 4,
     "2026-12-17": 8,
     "2026-12-18": 8,
-    "2026-12-19": 3
+    "2026-12-19": 4
   }
 }
