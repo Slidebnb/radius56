@@ -6116,6 +6116,25 @@
         "feed": "6b269ff73f69accb1cd17d5d",
         "story": "6b26a0027424fca923e8967d"
       }
+    },
+    {
+      "id": "andernach-stadtmuseum-seuchen-ausstellung-bis-2027-04-04",
+      "quelle": "Stadt Andernach (via Blick aktuell)",
+      "url": "https://www.blick-aktuell.de/Andernach/Kulturgeschichte-der-Medizin-Stadtmuseum-Andernach-zeigt-neue-Sonderausstellung-685381.html",
+      "postedAt": "2026-12-20T09:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-20-andernach-stadtmuseum-seuchen-ausstellung.png",
+        "public/social/2026-12-20-andernach-stadtmuseum-seuchen-ausstellung-2.png",
+        "public/social/2026-12-20-andernach-stadtmuseum-seuchen-ausstellung-3.png",
+        "public/social/2026-12-20-andernach-stadtmuseum-seuchen-ausstellung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-altstadt-gasse.jpg",
+        "urheber": "Asif Masimov masimovasif.net",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_Gasse.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6142,6 +6161,7 @@
     "2026-12-16": 4,
     "2026-12-17": 8,
     "2026-12-18": 8,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-20": 1
   }
 }
