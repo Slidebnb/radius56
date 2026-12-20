@@ -6139,6 +6139,25 @@
         "feed": "6b279045544619e160f3204c",
         "story": "6b279050ba690c34a12ecb76"
       }
+    },
+    {
+      "id": "koblenz-karthause-alexanderstrasse-vollsperrung-2026-12-21",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261218-vollsperrung-in-der-alexanderstrasse/",
+      "postedAt": "2026-12-20T12:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-20-koblenz-karthause-alexanderstrasse-sperrung.png",
+        "public/social/2026-12-20-koblenz-karthause-alexanderstrasse-sperrung-2.png",
+        "public/social/2026-12-20-koblenz-karthause-alexanderstrasse-sperrung-3.png",
+        "public/social/2026-12-20-koblenz-karthause-alexanderstrasse-sperrung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-karthause-wohnsiedlung.jpg",
+        "urheber": "GDelhey",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wohnsiedlung_Koblenz_Karthause.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -6166,6 +6185,6 @@
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 4,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
