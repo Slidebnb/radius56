@@ -6162,6 +6162,26 @@
         "feed": "6b27b8aa8853afb10b288057",
         "story": "6b27b8b58853afb10b288079"
       }
+    },
+    {
+      "id": "wochenrueckblick-2026-w51",
+      "quelle": "Radius56-Meldungen KW 51 (Stadt Koblenz, Stadt Neuwied, Land RLP, Polizeidirektion Neuwied u. a.)",
+      "url": "",
+      "postedAt": "2026-12-20T18:14+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-20-wochenrueckblick-kw51.png",
+        "public/social/2026-12-20-wochenrueckblick-kw51-2.png",
+        "public/social/2026-12-20-wochenrueckblick-kw51-3.png",
+        "public/social/2026-12-20-wochenrueckblick-kw51-4.png",
+        "public/social/2026-12-20-wochenrueckblick-kw51-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6189,6 +6209,6 @@
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 4,
-    "2026-12-20": 2
+    "2026-12-20": 3
   }
 }
