@@ -6187,6 +6187,27 @@
         "feed": "6b280d240a2e7b2b4282c6de",
         "story": "6b280d2fc7a6e541bd4f6234"
       }
+    },
+    {
+      "id": "bendorf-windenergie-pruefung-infoabend-2027-01-14",
+      "quelle": "Stadt Bendorf",
+      "url": "https://www.bendorf.de/stadt-buerger/aktuelles/stadt-bendorf-prueft-moeglichkeiten-fuer-windenergie/",
+      "postedAt": "2026-12-21T11:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-21-bendorf-windenergie-pruefung.png",
+        "public/social/2026-12-21-bendorf-windenergie-pruefung-2.png",
+        "public/social/2026-12-21-bendorf-windenergie-pruefung-3.png",
+        "public/social/2026-12-21-bendorf-windenergie-pruefung-4.png",
+        "public/social/2026-12-21-bendorf-windenergie-pruefung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-windraeder-waldhuegel.jpg",
+        "urheber": "Higgsfield (KI)",
+        "lizenz": "Symbolbild (KI)",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -6214,6 +6235,7 @@
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 4,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 1
   }
 }
