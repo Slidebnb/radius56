@@ -6207,7 +6207,11 @@
         "lizenz": "Symbolbild (KI)",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b28fd6d22096582b6284103",
+        "story": "6b28fd785c1101d8b8753c0a"
+      }
     }
   ],
   "feedCount": {
