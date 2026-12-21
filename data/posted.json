@@ -6241,7 +6241,7 @@
       "id": "frage-der-woche-2026-w52",
       "quelle": "Radius56 (eigenes Format)",
       "url": "",
-      "postedAt": "2026-12-21T18:40+01:00",
+      "postedAt": "2026-12-21T18:19+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-21-frage-der-woche-silvester.png",
@@ -6256,7 +6256,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b295f974dfb42af070fa256",
+        "story": "6b295fa14dfb42af070fa72e"
+      }
     }
   ],
   "feedCount": {
