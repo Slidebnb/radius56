@@ -6217,7 +6217,7 @@
       "id": "danke-100-follower-15000-aufrufe-2026-12-21",
       "quelle": "Radius56 (in eigener Sache)",
       "url": "",
-      "postedAt": "2026-12-21T12:35+01:00",
+      "postedAt": "2026-12-21T16:40+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-21-danke-100-follower.png",
@@ -6231,6 +6231,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b29484eb8d896cf2400a3e9",
+        "story": "6b2948598af02cd4f30d73b5"
       }
     }
   ],
