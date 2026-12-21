@@ -271,6 +271,8 @@ Ziel in der Startphase: Community aufbauen, nicht Geld verdienen. Deshalb:
      dazu die beliebteste Antwort auf die Frage der Woche (ohne Nachnamen).
    - **Mittwoch, ca. 12:45 Uhr – Jobs der Woche (Entscheidung Wladi, 09.12.2026):** siehe
      Abschnitt „Jobs der Woche“ unten.
+   - **Samstag, ca. 10 Uhr – Immos der Woche (Entscheidung Wladi, 21.12.2026):** die besten
+     Kaufobjekte der Woche, siehe Abschnitt „Immos der Woche“ unten.
    Vor dem Anlegen eines festen Formats in data/posted.json prüfen, ob es diese Woche schon lief
    (id z. B. `frage-der-woche-2026-w48`).
 3. **Feed + Story immer zusammen:** Zu jedem Feed-Post dieselbe Meldung als Story (format "story")
@@ -280,6 +282,35 @@ Ziel in der Startphase: Community aufbauen, nicht Geld verdienen. Deshalb:
 5. **Folgen-Aufforderung sparsam:** höchstens einmal pro Tag „Folg @radius56.de für alles aus
    deinem Umkreis“ am Ende einer Caption.
 6. **Nachtruhe:** zwischen 22 und 6 Uhr nichts veröffentlichen.
+
+## Immos der Woche (Entscheidung Wladi, 21.12.2026)
+
+Jeden **Samstag (ca. 10 Uhr)** ein Karussell mit den interessantesten **Kaufobjekten** (Häuser,
+Eigentumswohnungen, ggf. Baugrundstücke) – **nur Kaufen, keine Mietwohnungen**, nur aus Neuwied,
+Bendorf, Koblenz und Andernach (inkl. Stadtteile). Läuft als eigene geplante Aufgabe
+(„Radius56 – Immos der Woche“), zählt als 1 Beitrag zum Tageslimit.
+
+- **Quellen:** öffentliche Inserate auf Immobilienportalen (z. B. immowelt.de, immobilienscout24.de,
+  immonet.de, kleinanzeigen.de), Webseiten regionaler Makler, Sparkassen-/Volksbank-Immobilien.
+  Per WebSearch finden, nur Inserate aus tatsächlich gelesenen Seiten, die online und noch nicht
+  verkauft/reserviert sind.
+- **Auswahl:** 6–8 Objekte (mind. 5, sonst nicht posten), bunt gemischt: verschiedene Städte,
+  Preisklassen (Einsteiger-Wohnung bis Haus) und „Hingucker“ (Altbau, Rheinblick, besonders günstig
+  pro m²). Keine Dubletten zu den letzten 4 Wochen (Abgleich über `objekte` in `immos-der-woche-*`).
+- **Bilder (Entscheidung Wladi, 21.12.2026): eigene Kacheln + Link.** Fotos und Texte der Inserate
+  werden NIE übernommen (Urheberrecht Makler/Portal). Titelkachel mit lizenzfreiem Stadt-/Symbolfoto
+  (z. B. Häuserzeile, Schlüssel, Luftbild), Wisch-Folien nur mit Eckdaten in eigenen Worten.
+- **Folien (max. 4):** z. B. nach Stadt oder Preisklasse („Unter 250.000 €“, „Häuser“,
+  „Mit Rheinblick“) – je 2 Objekte als Stichpunkt: „3-Zi.-Wohnung, 78 m² · Neuwied-Heddesdorf ·
+  219.000 €“ plus kurz das Besondere („Balkon · Baujahr 1995 · provisionsfrei“).
+  **Datenschutz:** nur Stadtteil, keine Straße/Hausnummer, keine Namen von Privatverkäufern.
+- **Caption:** 1–2 Sätze + „Mehr Infos: wischen 👉“, „Inserate auf <Portal/Makler> – Angaben ohne
+  Gewähr, Stand <Datum>.“, Frage an die Leser („Welche würdet ihr nehmen?“), Hashtags z. B.
+  #radius56 #immobilienneuwied #immobilienkoblenz #eigenheim. Keine Werbung für einzelne Makler;
+  ein bezahlter „Top-Immo“-Platz wäre später als Anzeige zu kennzeichnen.
+- **Story:** Titelkachel im Story-Format.
+- **posted.json:** id `immos-der-woche-<Jahr>-w<KW>`, `quelle` „Immobilienportale / Makler“,
+  zusätzlich `"objekte": [{"art","ort","flaeche","zimmer","preis","url"}]`.
 
 ## Jobs der Woche (Entscheidung Wladi, 09.12.2026)
 
