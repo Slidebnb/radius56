@@ -6236,6 +6236,27 @@
         "feed": "6b29484eb8d896cf2400a3e9",
         "story": "6b2948598af02cd4f30d73b5"
       }
+    },
+    {
+      "id": "frage-der-woche-2026-w52",
+      "quelle": "Radius56 (eigenes Format)",
+      "url": "",
+      "postedAt": "2026-12-21T18:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-21-frage-der-woche-silvester.png",
+        "public/social/2026-12-21-frage-der-woche-silvester-2.png",
+        "public/social/2026-12-21-frage-der-woche-silvester-3.png",
+        "public/social/2026-12-21-frage-der-woche-silvester-4.png",
+        "public/social/2026-12-21-frage-der-woche-silvester-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -6264,6 +6285,6 @@
     "2026-12-18": 8,
     "2026-12-19": 4,
     "2026-12-20": 3,
-    "2026-12-21": 2
+    "2026-12-21": 3
   }
 }
