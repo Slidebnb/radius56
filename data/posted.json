@@ -6309,6 +6309,26 @@
         "feed": "6b2a3fb183d86b2a4af04d95",
         "story": "6b2a3fbc2d3c6270e2bdf192"
       }
+    },
+    {
+      "id": "koblenz-neuendorf-katzenhaus-ex-sparkasse-2026-12-22",
+      "quelle": "Koblenzer Katzenhilfe e.V. (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/neues-katzenhaus-in-neuendorf-aus-einer-sparkasse-wird-ein-zuhause-auf-zeit/",
+      "postedAt": "2026-12-22T15:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-22-koblenz-neuendorf-katzenhaus-ex-sparkasse.png",
+        "public/social/2026-12-22-koblenz-neuendorf-katzenhaus-ex-sparkasse-2.png",
+        "public/social/2026-12-22-koblenz-neuendorf-katzenhaus-ex-sparkasse-3.png",
+        "public/social/2026-12-22-koblenz-neuendorf-katzenhaus-ex-sparkasse-4.png",
+        "public/social/2026-12-22-koblenz-neuendorf-katzenhaus-ex-sparkasse-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/perserkatze-symbol.jpg",
+        "urheber": "Takashi(aes256)",
+        "lizenz": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Persian_in_Cat_Cafe.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6338,6 +6358,6 @@
     "2026-12-19": 4,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 2
+    "2026-12-22": 3
   }
 }
