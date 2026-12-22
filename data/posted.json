@@ -6261,6 +6261,26 @@
         "feed": "6b295f974dfb42af070fa256",
         "story": "6b295fa14dfb42af070fa72e"
       }
+    },
+    {
+      "id": "koblenz-luetzel-goethe-realschule-plus-erweiterungsbau-2026-12-21",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261221-fenstereinbau-und-innenausbau-gestartet-erweiterungsbau-der-goethe-realschule-plus-waechst/",
+      "postedAt": "2026-12-22T06:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-22-koblenz-luetzel-goethe-realschule-erweiterung.png",
+        "public/social/2026-12-22-koblenz-luetzel-goethe-realschule-erweiterung-2.png",
+        "public/social/2026-12-22-koblenz-luetzel-goethe-realschule-erweiterung-3.png",
+        "public/social/2026-12-22-koblenz-luetzel-goethe-realschule-erweiterung-4.png",
+        "public/social/2026-12-22-koblenz-luetzel-goethe-realschule-erweiterung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/baukran-himmel.jpg",
+        "urheber": "PortlandAppraisalBlog",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tower_crane_rising_at_hollywoodHUB_construction_site,_Portland,_Oregon.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6289,6 +6309,7 @@
     "2026-12-18": 8,
     "2026-12-19": 4,
     "2026-12-20": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2026-12-22": 1
   }
 }
