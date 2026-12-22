@@ -6285,6 +6285,26 @@
         "feed": "6b2a07b5b3b57be55d1e4018",
         "story": "6b2a07c063db521ce12505ec"
       }
+    },
+    {
+      "id": "koblenz-stadtverwaltung-zwischen-den-jahren-2026-12-28",
+      "quelle": "Stadt Koblenz (via News-Koblenz)",
+      "url": "https://news-koblenz.de/stadtverwaltung-koblenz-schliesst-zwischen-weihnachten-und-neujahr_57907.html",
+      "postedAt": "2026-12-22T10:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-22-koblenz-stadtverwaltung-zwischen-den-jahren.png",
+        "public/social/2026-12-22-koblenz-stadtverwaltung-zwischen-den-jahren-2.png",
+        "public/social/2026-12-22-koblenz-stadtverwaltung-zwischen-den-jahren-3.png",
+        "public/social/2026-12-22-koblenz-stadtverwaltung-zwischen-den-jahren-4.png",
+        "public/social/2026-12-22-koblenz-stadtverwaltung-zwischen-den-jahren-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-rathaus-portal-nacht.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Jesuitenplatz_(Koblenz)_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6314,6 +6334,6 @@
     "2026-12-19": 4,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 1
+    "2026-12-22": 2
   }
 }
