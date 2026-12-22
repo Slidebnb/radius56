@@ -6357,6 +6357,26 @@
         "feed": "6b2a945e9a04942bf8a43ce1",
         "story": "6b2a94692e1b306d3e2ccfa0"
       }
+    },
+    {
+      "id": "neuwied-wochenmarkt-kleins-gefluegelhof-ab-2027-01-08",
+      "quelle": "Stadt Neuwied (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/kleins-gefluegelhof-uebernimmt-den-stand-von-familie-tekin-in-neuwied/",
+      "postedAt": "2026-12-22T19:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-22-neuwied-wochenmarkt-neuer-gefluegelstand.png",
+        "public/social/2026-12-22-neuwied-wochenmarkt-neuer-gefluegelstand-2.png",
+        "public/social/2026-12-22-neuwied-wochenmarkt-neuer-gefluegelstand-3.png",
+        "public/social/2026-12-22-neuwied-wochenmarkt-neuer-gefluegelstand-4.png",
+        "public/social/2026-12-22-neuwied-wochenmarkt-neuer-gefluegelstand-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-eier-marktstand.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
     }
   ],
   "feedCount": {
@@ -6386,6 +6406,6 @@
     "2026-12-19": 4,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 4
+    "2026-12-22": 5
   }
 }
