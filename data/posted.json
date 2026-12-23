@@ -6561,6 +6561,46 @@
         "feed": "6b2bb81eaffece6c45243352",
         "story": "6b2bb82308c4107d9827408c"
       }
+    },
+    {
+      "id": "bendorf-stadtverwaltung-zwischen-den-jahren-2026-12-28",
+      "quelle": "Stadt Bendorf",
+      "url": "https://www.bendorf.de/stadt-buerger/aktuelles/stadtverwaltung-bleibt-zwischen-den-jahren-geschlossen-4/",
+      "postedAt": "2026-12-23T16:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-23-bendorf-stadtverwaltung-zwischen-den-jahren.png",
+        "public/social/2026-12-23-bendorf-stadtverwaltung-zwischen-den-jahren-2.png",
+        "public/social/2026-12-23-bendorf-stadtverwaltung-zwischen-den-jahren-3.png",
+        "public/social/2026-12-23-bendorf-stadtverwaltung-zwischen-den-jahren-4.png",
+        "public/social/2026-12-23-bendorf-stadtverwaltung-zwischen-den-jahren-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bendorf-luftbild.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bendorf_005.jpg"
+      }
+    },
+    {
+      "id": "neuwied-heiligabend-gemeinsames-essen-friedrich-spee-haus-2026-12-24",
+      "quelle": "Ev. und kath. Kirchengemeinde Neuwied, Caritas, Diakonie (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/heiligabend-nicht-allein-gemeinsames-essen-in-neuwied/",
+      "postedAt": "2026-12-23T16:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-23-neuwied-heiligabend-gemeinsames-essen.png",
+        "public/social/2026-12-23-neuwied-heiligabend-gemeinsames-essen-2.png",
+        "public/social/2026-12-23-neuwied-heiligabend-gemeinsames-essen-3.png",
+        "public/social/2026-12-23-neuwied-heiligabend-gemeinsames-essen-4.png",
+        "public/social/2026-12-23-neuwied-heiligabend-gemeinsames-essen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/adventskranz-kerzen.jpg",
+        "urheber": "PHILIP János",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6591,6 +6631,6 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 7
   }
 }
