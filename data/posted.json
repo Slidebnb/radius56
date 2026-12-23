@@ -6386,7 +6386,7 @@
       "id": "koblenz-restmuell-freitagsreviere-neujahr-2027-01-02",
       "quelle": "Kommunaler Servicebetrieb Koblenz (Stadt Koblenz)",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261222-nachverlegung-der-leerung-der-restmuelltonnen-in-den-freitags-revieren-wegen-neujahr/",
-      "postedAt": "2026-12-23T06:35+01:00",
+      "postedAt": "2026-12-23T06:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-23-koblenz-restmuell-neujahr.png",
@@ -6399,6 +6399,10 @@
         "urheber": "HAL-Guandu",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b2b5934a30292cd834d4c2f",
+        "story": "6b2b593fe4cc67a486e9ec94"
       }
     }
   ],
