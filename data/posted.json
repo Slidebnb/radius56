@@ -6556,7 +6556,11 @@
           "ort": "Neuwied",
           "url": "https://www.ausbildung.de/stellen/ausbildung-bankkaufmann-w-m-d-vollzeit-teilzeit-neuwied-01-08-2027-bei-targobank-in-neuwied-a2667d5c-fce9-4512-9746-17630476b0db/"
         }
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b2bb81eaffece6c45243352",
+        "story": "6b2bb82308c4107d9827408c"
+      }
     }
   ],
   "feedCount": {
