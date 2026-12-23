@@ -6477,6 +6477,86 @@
         "feed": "6b2bad7be6c8c01e3aa1312f",
         "story": "6b2bad86f246ed45ed15902f"
       }
+    },
+    {
+      "id": "jobs-der-woche-2026-w52",
+      "quelle": "Karriereseiten der Betriebe (via ausbildung.de, awo-jobs.de, jobijoba.de)",
+      "url": [
+        "https://www.jobijoba.de/detailanzeige/9/b3f32aebf99148ceb2fa7bcea74b8fcf",
+        "https://www.awo-jobs.de/stellenangebote/stellenangebot/167945-betreuungskraft-servicemitarbeiterin-im-pflegebereich-awo-seniorenzentrum-haus-der-generationen-in-neuwied",
+        "https://www.awo-jobs.de/stellenangebote/stellenangebot/146110-pflegefachkraft-awo-seniorenzentrum-laubach",
+        "https://www.awo-jobs.de/stellenangebote/stellenangebot/187929-kita-sozialarbeiterin",
+        "https://www.ausbildung.de/stellen/2027-ausbildung-konstruktionsmechaniker-in-m-w-d-fachrichtung-stahl-und-metallbau-bei-ago-stahlbau-neuwied-gmbh-in-neuwied-f88c08e9-9f43-4a30-8f1f-8f7223e69727/",
+        "https://www.ausbildung.de/stellen/ausbildung-land-und-baumaschinenmechatroniker-m-w-d-2024-bei-beutlhauser-holding-gmbh-in-andernach-900e5dbe-b4d0-4830-9bfd-b92f1513f7c5/",
+        "https://www.ausbildung.de/stellen/ausbildung-finanzwirt-in-m-w-d-finanzamt-neuwied-bei-finanzverwaltung-rheinland-pfalz-in-neuwied-2eac40f5-eb4e-428b-9bd5-ca26cfe730dc/",
+        "https://www.ausbildung.de/stellen/ausbildung-bankkaufmann-w-m-d-vollzeit-teilzeit-neuwied-01-08-2027-bei-targobank-in-neuwied-a2667d5c-fce9-4512-9746-17630476b0db/"
+      ],
+      "postedAt": "2026-12-23T13:30+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-23-jobs-der-woche-w52.png",
+        "public/social/2026-12-23-jobs-der-woche-w52-2.png",
+        "public/social/2026-12-23-jobs-der-woche-w52-3.png",
+        "public/social/2026-12-23-jobs-der-woche-w52-4.png",
+        "public/social/2026-12-23-jobs-der-woche-w52-5.png",
+        "public/social/2026-12-23-jobs-der-woche-w52-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/lagerhalle-palettenregal.jpg",
+        "urheber": "BBCLCD",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vidmar_Pallet_Racking_1.jpg"
+      },
+      "stellen": [
+        {
+          "betrieb": "Unique Oil & Food Mellendorf GmbH (Schnitzelhaus Autohof Koblenz-Metternich)",
+          "titel": "Servicekraft / Kellner (m/w/d), Voll-/Teilzeit oder Minijob",
+          "ort": "Koblenz-Metternich",
+          "url": "https://www.jobijoba.de/detailanzeige/9/b3f32aebf99148ceb2fa7bcea74b8fcf"
+        },
+        {
+          "betrieb": "AWO Seniorenzentrum Haus der Generationen",
+          "titel": "Betreuungskraft / Servicemitarbeiter*in im Pflegebereich (m/w/d), Teilzeit",
+          "ort": "Neuwied",
+          "url": "https://www.awo-jobs.de/stellenangebote/stellenangebot/167945-betreuungskraft-servicemitarbeiterin-im-pflegebereich-awo-seniorenzentrum-haus-der-generationen-in-neuwied"
+        },
+        {
+          "betrieb": "AWO Seniorenzentrum Laubach",
+          "titel": "Pflegefachkraft (m/w/d)",
+          "ort": "Koblenz",
+          "url": "https://www.awo-jobs.de/stellenangebote/stellenangebot/146110-pflegefachkraft-awo-seniorenzentrum-laubach"
+        },
+        {
+          "betrieb": "AWO Bezirksverband Rheinland (Kitas Neuwied)",
+          "titel": "Kita-Sozialarbeiter*in (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.awo-jobs.de/stellenangebote/stellenangebot/187929-kita-sozialarbeiterin"
+        },
+        {
+          "betrieb": "AGO Stahlbau Neuwied GmbH",
+          "titel": "Ausbildung Konstruktionsmechaniker (m/w/d) Stahl- und Metallbau 2027",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/2027-ausbildung-konstruktionsmechaniker-in-m-w-d-fachrichtung-stahl-und-metallbau-bei-ago-stahlbau-neuwied-gmbh-in-neuwied-f88c08e9-9f43-4a30-8f1f-8f7223e69727/"
+        },
+        {
+          "betrieb": "Beutlhauser Holding GmbH",
+          "titel": "Ausbildung Land- und Baumaschinenmechatroniker (m/w/d) 2027",
+          "ort": "Andernach",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-land-und-baumaschinenmechatroniker-m-w-d-2024-bei-beutlhauser-holding-gmbh-in-andernach-900e5dbe-b4d0-4830-9bfd-b92f1513f7c5/"
+        },
+        {
+          "betrieb": "Finanzverwaltung Rheinland-Pfalz (Finanzamt Neuwied)",
+          "titel": "Ausbildung Finanzwirt (m/w/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-finanzwirt-in-m-w-d-finanzamt-neuwied-bei-finanzverwaltung-rheinland-pfalz-in-neuwied-2eac40f5-eb4e-428b-9bd5-ca26cfe730dc/"
+        },
+        {
+          "betrieb": "TARGOBANK",
+          "titel": "Ausbildung Bankkaufmann (w/m/d) Vollzeit/Teilzeit 2027",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-bankkaufmann-w-m-d-vollzeit-teilzeit-neuwied-01-08-2027-bei-targobank-in-neuwied-a2667d5c-fce9-4512-9746-17630476b0db/"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -6507,6 +6587,6 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 4
+    "2026-12-23": 5
   }
 }

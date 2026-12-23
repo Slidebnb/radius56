@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-16",
-  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de. Fokus ab 16.12.2026: nur Stellen in Neuwied, Koblenz, Andernach, Bendorf (AUTOMATION.md „Fokus“).",
+  "stand": "2026-12-23",
+  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de. Fokus ab 16.12.2026: nur Stellen in Neuwied, Koblenz, Andernach, Bendorf (AUTOMATION.md „Fokus“). Stand 23.12.2026: ausbildung.de-Städteseiten (/staedte/<stadt>/handwerk/ u. ä.) liefern aktuelle Einzel-URLs; jobijoba-Ortslabel 'Koblenz' oft falsch (Anzeigentext prüfen); awo-jobs-Altanzeigen oft 'Stellen-ID ist leer'; caritas-koblenz.de ROBOTS_UNREACHABLE.",
   "betriebe": [
     {
       "name": "Lohmann GmbH & Co. KG",
@@ -571,6 +571,36 @@
       "karriereUrl": "https://www.jobijoba.de/detailanzeige/9/e47290e1d0ea1928d3db8616e922bbc3",
       "abruf": "nur Suche",
       "hinweis": "Service/Küche (Commis de Rang, Chef de Partie); Anzeigen über jobijoba.de Gastronomie-Jobs-in-Koblenz"
+    },
+    {
+      "name": "AGO Stahlbau Neuwied GmbH",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Handwerk",
+      "website": "",
+      "karriereUrl": "https://www.ausbildung.de/stellen/2027-ausbildung-konstruktionsmechaniker-in-m-w-d-fachrichtung-stahl-und-metallbau-bei-ago-stahlbau-neuwied-gmbh-in-neuwied-f88c08e9-9f43-4a30-8f1f-8f7223e69727/",
+      "abruf": "lesbar",
+      "hinweis": "Stahl-/Metallbau; Ausbildung Konstruktionsmechaniker und Maschinen- und Anlagenführer über ausbildung.de (Slug mit '2027-' vorne, alter Slug ohne lädt nicht)"
+    },
+    {
+      "name": "Schnitzelhaus im Shell Autohof Koblenz (Unique Oil & Food Mellendorf GmbH)",
+      "ort": "Koblenz-Metternich",
+      "gebiet": "Koblenz",
+      "branche": "Gastro/Hotel",
+      "website": "",
+      "karriereUrl": "https://www.jobijoba.de/detailanzeige/9/b3f32aebf99148ceb2fa7bcea74b8fcf",
+      "abruf": "nur Suche",
+      "hinweis": "Servicekräfte Voll-/Teilzeit/Minijob, Quereinstieg; Anzeigen über jobijoba.de Kellner-Jobs-in-Koblenz"
+    },
+    {
+      "name": "Beutlhauser (Baumaschinen)",
+      "ort": "Andernach",
+      "gebiet": "Mayen-Koblenz / Lahnstein",
+      "branche": "Handwerk",
+      "website": "",
+      "karriereUrl": "https://www.ausbildung.de/stellen/ausbildung-land-und-baumaschinenmechatroniker-m-w-d-2024-bei-beutlhauser-holding-gmbh-in-andernach-900e5dbe-b4d0-4830-9bfd-b92f1513f7c5/",
+      "abruf": "lesbar",
+      "hinweis": "Land-/Baumaschinenmechatroniker, Kaufleute Groß- und Außenhandel; über ausbildung.de"
     }
   ],
   "sammelseiten": [
