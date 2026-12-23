@@ -6404,6 +6404,27 @@
         "feed": "6b2b5934a30292cd834d4c2f",
         "story": "6b2b593fe4cc67a486e9ec94"
       }
+    },
+    {
+      "id": "koblenz-stadtarchiv-historische-roentgenbilder-2026-12-22",
+      "quelle": "Stadt Koblenz / Stadtarchiv",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261222-ein-stueck-medizingeschichte-historische-roentgenaufnahmen-im-stadtarchiv-entdeckt/",
+      "postedAt": "2026-12-23T08:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-23-koblenz-roentgenbilder-stadtarchiv.png",
+        "public/social/2026-12-23-koblenz-roentgenbilder-stadtarchiv-2.png",
+        "public/social/2026-12-23-koblenz-roentgenbilder-stadtarchiv-3.png",
+        "public/social/2026-12-23-koblenz-roentgenbilder-stadtarchiv-4.png",
+        "public/social/2026-12-23-koblenz-roentgenbilder-stadtarchiv-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-roentgen-glasplatten-archiv.jpg",
+        "urheber": "Higgsfield (KI)",
+        "lizenz": "Symbolbild (KI)",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -6434,6 +6455,6 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 5,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
