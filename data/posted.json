@@ -6637,7 +6637,7 @@
       "id": "koblenz-kaiserin-augusta-denkmal-umfeld-pflaster-2027",
       "quelle": "Stadt Koblenz",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261223-umfeld-des-kaiserin-augusta-denkmals-wird-neugestaltet/",
-      "postedAt": "2026-12-24T07:45+01:00",
+      "postedAt": "2026-12-24T07:23+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-24-koblenz-kaiserin-augusta-denkmal-umfeld.png",
@@ -6652,7 +6652,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b2cba3819ced2050a97ec83",
+        "story": "6b2cba42f4651c6202dbb42e"
+      }
     }
   ],
   "feedCount": {
