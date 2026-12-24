@@ -6681,6 +6681,25 @@
         "feed": "6b2cc6b6a67e7d5caa78f71f",
         "story": "6b2cc6c1f3f624c49fc57a51"
       }
+    },
+    {
+      "id": "neuwied-stadtbibliothek-vdi-technothek-2026-12-23",
+      "quelle": "Stadt Neuwied / VDI Mittelrhein (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179888-neuwieder-stadtbibliothek-eroeffnet--vdi-technothek-",
+      "postedAt": "2026-12-24T13:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-24-neuwied-stadtbibliothek-technothek.png",
+        "public/social/2026-12-24-neuwied-stadtbibliothek-technothek-2.png",
+        "public/social/2026-12-24-neuwied-stadtbibliothek-technothek-3.png",
+        "public/social/2026-12-24-neuwied-stadtbibliothek-technothek-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/roboter-bausatz.jpg",
+        "urheber": "Andy Dingley",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Faraduino_buggy.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6712,6 +6731,6 @@
     "2026-12-21": 3,
     "2026-12-22": 5,
     "2026-12-23": 8,
-    "2026-12-24": 2
+    "2026-12-24": 3
   }
 }
