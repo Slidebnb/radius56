@@ -6786,6 +6786,102 @@
         "feed": "6b2f4e4a9150bd720a8a75e7",
         "story": "6b2f4e5573b72b98a4f8cabf"
       }
+    },
+    {
+      "id": "immos-der-woche-2026-w52",
+      "quelle": "Immobilienportale / Makler (via kleinanzeigen.de)",
+      "url": [
+        "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-mit-charme-und-viel-raum-zur-entfaltung-in-andernach-miesenheim-/3350292487-208-4944",
+        "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-im-souterrain-mit-terrasse-garten-und-garage-auf-der-horchheimer-hoehe/3539833796-196-5423",
+        "https://www.kleinanzeigen.de/s-anzeige/provisionsfreie-sehr-moderne-eigentumswohnung-mit-traumhaftem-rheinblick/3444330905-196-5037",
+        "https://www.kleinanzeigen.de/s-anzeige/3-zkb-in-altbauvilla-in-top-lage/3493851527-196-5420",
+        "https://www.kleinanzeigen.de/s-anzeige/wohnen-im-familienfreundlichen-andernach-namedy/3588384515-208-4944",
+        "https://www.kleinanzeigen.de/s-anzeige/113-qm-eigentumswohnung-aufzug-tiefgarage-balkon/3562101958-196-5412",
+        "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-balkon-im-quartier-rheinblick/2798237320-196-5412",
+        "https://www.kleinanzeigen.de/s-anzeige/attraktive-maisonette-mit-grossem-balkon-blick-ueber-die-stadt-im-kfw-40-energiesparhaus-stadtmitte/3531415027-196-5425"
+      ],
+      "postedAt": "2026-12-26T10:45+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-26-immos-der-woche-w52.png",
+        "public/social/2026-12-26-immos-der-woche-w52-2.png",
+        "public/social/2026-12-26-immos-der-woche-w52-3.png",
+        "public/social/2026-12-26-immos-der-woche-w52-4.png",
+        "public/social/2026-12-26-immos-der-woche-w52-5.png",
+        "public/social/2026-12-26-immos-der-woche-w52-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-luftbild-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      },
+      "objekte": [
+        {
+          "art": "Einfamilienhaus",
+          "ort": "Andernach-Miesenheim",
+          "flaeche": "130 m²",
+          "zimmer": 5,
+          "preis": 227000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-mit-charme-und-viel-raum-zur-entfaltung-in-andernach-miesenheim-/3350292487-208-4944"
+        },
+        {
+          "art": "Eigentumswohnung (Souterrain)",
+          "ort": "Koblenz-Horchheimer Höhe",
+          "flaeche": "76 m²",
+          "zimmer": 2,
+          "preis": 299000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-im-souterrain-mit-terrasse-garten-und-garage-auf-der-horchheimer-hoehe/3539833796-196-5423"
+        },
+        {
+          "art": "Eigentumswohnung",
+          "ort": "Bendorf",
+          "flaeche": "98 m²",
+          "zimmer": 4,
+          "preis": 319000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfreie-sehr-moderne-eigentumswohnung-mit-traumhaftem-rheinblick/3444330905-196-5037"
+        },
+        {
+          "art": "Eigentumswohnung (Altbauvilla)",
+          "ort": "Koblenz-Vorstadt",
+          "flaeche": "88 m²",
+          "zimmer": 3,
+          "preis": 355000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/3-zkb-in-altbauvilla-in-top-lage/3493851527-196-5420"
+        },
+        {
+          "art": "Einfamilienhaus freistehend",
+          "ort": "Andernach-Namedy",
+          "flaeche": "163 m²",
+          "zimmer": 7,
+          "preis": 385000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-im-familienfreundlichen-andernach-namedy/3588384515-208-4944"
+        },
+        {
+          "art": "Eigentumswohnung",
+          "ort": "Neuwied",
+          "flaeche": "113 m²",
+          "zimmer": 3,
+          "preis": 415000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/113-qm-eigentumswohnung-aufzug-tiefgarage-balkon/3562101958-196-5412"
+        },
+        {
+          "art": "Eigentumswohnung (Neubau)",
+          "ort": "Neuwied",
+          "flaeche": "113 m²",
+          "zimmer": 4,
+          "preis": 437736,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-balkon-im-quartier-rheinblick/2798237320-196-5412"
+        },
+        {
+          "art": "Maisonette (Neubau KfW 40)",
+          "ort": "Koblenz",
+          "flaeche": "108,5 m²",
+          "zimmer": 3,
+          "preis": 521000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/attraktive-maisonette-mit-grossem-balkon-blick-ueber-die-stadt-im-kfw-40-energiesparhaus-stadtmitte/3531415027-196-5425"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -6819,6 +6915,6 @@
     "2026-12-23": 8,
     "2026-12-24": 3,
     "2026-12-25": 1,
-    "2026-12-26": 2
+    "2026-12-26": 3
   }
 }
