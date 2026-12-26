@@ -6756,7 +6756,12 @@
         "urheber": "giggel",
         "lizenz": "CC BY 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Die_Mosel_bei_Lay_-_Koblenz-G%C3%BCls_%E2%80%93_Karthause_und_Moselwei%C3%9F_(von_vorne)_-_panoramio.jpg"
-      }
+      },
+      "bufferIds": {
+        "feed": "6b2f4e366a8dfd2bf7133e24",
+        "story": "6b2f4e4120526577bba4d3df"
+      },
+      "instagram": "https://www.instagram.com/p/DhZldj0FYwd/"
     },
     {
       "id": "neuwied-zoo-humboldtpinguin-weibchen-halle-2026-12-25",
@@ -6776,6 +6781,10 @@
         "urheber": "A.Savin",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Zoo-neuwied-eingang.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b2f4e4a9150bd720a8a75e7",
+        "story": "6b2f4e5573b72b98a4f8cabf"
       }
     }
   ],
