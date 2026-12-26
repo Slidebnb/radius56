@@ -6800,7 +6800,7 @@
         "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-balkon-im-quartier-rheinblick/2798237320-196-5412",
         "https://www.kleinanzeigen.de/s-anzeige/attraktive-maisonette-mit-grossem-balkon-blick-ueber-die-stadt-im-kfw-40-energiesparhaus-stadtmitte/3531415027-196-5425"
       ],
-      "postedAt": "2026-12-26T10:45+01:00",
+      "postedAt": "2026-12-26T10:08+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-26-immos-der-woche-w52.png",
@@ -6881,7 +6881,11 @@
           "preis": 521000,
           "url": "https://www.kleinanzeigen.de/s-anzeige/attraktive-maisonette-mit-grossem-balkon-blick-ueber-die-stadt-im-kfw-40-energiesparhaus-stadtmitte/3531415027-196-5425"
         }
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b2f84056a8dfd2bf7254b0f",
+        "story": "6b2f841020526577bbb633de"
+      }
     }
   ],
   "feedCount": {
