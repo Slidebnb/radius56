@@ -6917,7 +6917,7 @@
       "id": "wochenrueckblick-2026-w52",
       "quelle": "Radius56-Meldungen KW 52 (Stadt Koblenz, Stadt Neuwied, Stadt Bendorf, Zoo Neuwied u. a.)",
       "url": "",
-      "postedAt": "2026-12-27T18:40+01:00",
+      "postedAt": "2026-12-27T18:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-27-wochenrueckblick-kw52.png",
@@ -6931,6 +6931,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b3147cb4276e63d639e52e6",
+        "story": "6b3147d6cd21efd262a75b2c"
       }
     }
   ],
