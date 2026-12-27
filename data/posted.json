@@ -6891,7 +6891,7 @@
       "id": "koblenz-silvester-keine-extra-verbotszonen-2026-12-27",
       "quelle": "Stadt Koblenz auf dpa-Anfrage (via Antenne Koblenz)",
       "url": "https://antenne-koblenz.de/silvester-in-koblenz-feuerwehr-im-regelbetrieb-mehr-personal-am-neujahrsmorgen/",
-      "postedAt": "2026-12-27T09:50+01:00",
+      "postedAt": "2026-12-27T09:15+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen.png",
@@ -6906,7 +6906,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b30c92508ffecf39ed5cfe0",
+        "story": "6b30c930c0bef71c691f7f10"
+      }
     }
   ],
   "feedCount": {
