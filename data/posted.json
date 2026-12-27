@@ -6886,6 +6886,27 @@
         "feed": "6b2f84056a8dfd2bf7254b0f",
         "story": "6b2f841020526577bbb633de"
       }
+    },
+    {
+      "id": "koblenz-silvester-keine-extra-verbotszonen-2026-12-27",
+      "quelle": "Stadt Koblenz auf dpa-Anfrage (via Antenne Koblenz)",
+      "url": "https://antenne-koblenz.de/silvester-in-koblenz-feuerwehr-im-regelbetrieb-mehr-personal-am-neujahrsmorgen/",
+      "postedAt": "2026-12-27T09:50+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen.png",
+        "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen-2.png",
+        "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen-3.png",
+        "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen-4.png",
+        "public/social/2026-12-27-koblenz-silvester-keine-extra-verbotszonen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -6919,6 +6940,7 @@
     "2026-12-23": 8,
     "2026-12-24": 3,
     "2026-12-25": 1,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-27": 1
   }
 }
