@@ -6912,6 +6912,26 @@
         "story": "6b30c930c0bef71c691f7f10"
       },
       "instagram": "https://www.instagram.com/p/DhcefGXFj68/"
+    },
+    {
+      "id": "wochenrueckblick-2026-w52",
+      "quelle": "Radius56-Meldungen KW 52 (Stadt Koblenz, Stadt Neuwied, Stadt Bendorf, Zoo Neuwied u. a.)",
+      "url": "",
+      "postedAt": "2026-12-27T18:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-27-wochenrueckblick-kw52.png",
+        "public/social/2026-12-27-wochenrueckblick-kw52-2.png",
+        "public/social/2026-12-27-wochenrueckblick-kw52-3.png",
+        "public/social/2026-12-27-wochenrueckblick-kw52-4.png",
+        "public/social/2026-12-27-wochenrueckblick-kw52-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-luftbild-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6946,6 +6966,6 @@
     "2026-12-24": 3,
     "2026-12-25": 1,
     "2026-12-26": 3,
-    "2026-12-27": 1
+    "2026-12-27": 2
   }
 }
