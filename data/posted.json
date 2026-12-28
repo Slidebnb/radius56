@@ -6973,7 +6973,7 @@
       "urls": [
         "https://www.nr-kurier.de/artikel/179975-fuehrerscheinstelle-im-kreis-neuwied-bleibt-bis-30--dezember-geschlossen"
       ],
-      "postedAt": "2026-12-28T11:50+01:00",
+      "postedAt": "2026-12-28T11:23+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-28-neuwied-fuehrerscheinstelle-geschlossen.png",
@@ -6986,6 +6986,10 @@
         "urheber": "Wolkenkratzer",
         "lizenz": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b32387d1ba997d5163fe5e3",
+        "story": "6b323888566862e1b5c09009"
       }
     }
   ],
