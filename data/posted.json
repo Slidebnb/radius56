@@ -6736,7 +6736,8 @@
         "story": "6b2dfc95b153ef714d07c549"
       },
       "instagram": "https://www.instagram.com/p/DhXAmTZEfUI/",
-      "pinErinnerung": "2026-12-25T06:20+01:00"
+      "pinErinnerung": "2026-12-25T06:20+01:00",
+      "abpinnErinnerung": "2026-12-28T06:12+01:00"
     },
     {
       "id": "pdko-6416308-koblenz-lay-e-scooter-flucht-2026-12-25",
@@ -6936,6 +6937,30 @@
         "feed": "6b3147cb4276e63d639e52e6",
         "story": "6b3147d6cd21efd262a75b2c"
       }
+    },
+    {
+      "id": "koblenz-wertstoffhof-schliesstage-jahreswechsel-2026",
+      "quelle": "Kommunaler Servicebetrieb Koblenz",
+      "url": "https://servicebetrieb.koblenz.de/presse/2026-12-02-schliesstage-verwaltung-und-aussenanlagen-weihnachten-bis-02-1-2028/",
+      "urls": [
+        "https://servicebetrieb.koblenz.de/abfallwirtschaft/wertstoffhof/",
+        "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261222-nachverlegung-der-leerung-der-restmuelltonnen-in-den-freitags-revieren-wegen-neujahr/"
+      ],
+      "postedAt": "2026-12-28T06:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel.png",
+        "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel-2.png",
+        "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel-3.png",
+        "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel-4.png",
+        "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/wertstoffhof-tor-winter.jpg",
+        "urheber": "ManuelB701",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wertstoffhof_von_Laubenheim_am_Rhein.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -6970,6 +6995,7 @@
     "2026-12-24": 3,
     "2026-12-25": 1,
     "2026-12-26": 3,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   }
 }
