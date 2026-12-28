@@ -6965,6 +6965,28 @@
         "feed": "6b31f0b3ff2c8162dab70851",
         "story": "6b31f0bd65381f754b8a05e0"
       }
+    },
+    {
+      "id": "kreis-nr-fuehrerscheinstelle-geschlossen-2026-12-28-31",
+      "quelle": "Kreisverwaltung Neuwied (via NR-Kurier)",
+      "url": "https://www.kreis-neuwied.de/ueber-uns/dienstgebaeude-oeffnungszeiten/",
+      "urls": [
+        "https://www.nr-kurier.de/artikel/179975-fuehrerscheinstelle-im-kreis-neuwied-bleibt-bis-30--dezember-geschlossen"
+      ],
+      "postedAt": "2026-12-28T11:50+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-28-neuwied-fuehrerscheinstelle-geschlossen.png",
+        "public/social/2026-12-28-neuwied-fuehrerscheinstelle-geschlossen-2.png",
+        "public/social/2026-12-28-neuwied-fuehrerscheinstelle-geschlossen-3.png",
+        "public/social/2026-12-28-neuwied-fuehrerscheinstelle-geschlossen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-luftbild-rhein.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Neuwied_003.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7000,6 +7022,6 @@
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   }
 }
