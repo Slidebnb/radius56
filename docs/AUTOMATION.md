@@ -298,8 +298,22 @@ Bendorf, Koblenz und Andernach (inkl. Stadtteile). Läuft als eigene geplante Au
   Preisklassen (Einsteiger-Wohnung bis Haus) und „Hingucker“ (Altbau, Rheinblick, besonders günstig
   pro m²). Keine Dubletten zu den letzten 4 Wochen (Abgleich über `objekte` in `immos-der-woche-*`).
 - **Bilder (Entscheidung Wladi, 21.12.2026): eigene Kacheln + Link.** Fotos und Texte der Inserate
-  werden NIE übernommen (Urheberrecht Makler/Portal). Titelkachel mit lizenzfreiem Stadt-/Symbolfoto
+  werden ohne schriftliche Erlaubnis NIE übernommen (Ausnahme siehe „Echte Objektfotos“ unten) (Urheberrecht Makler/Portal). Titelkachel mit lizenzfreiem Stadt-/Symbolfoto
   (z. B. Häuserzeile, Schlüssel, Luftbild), Wisch-Folien nur mit Eckdaten in eigenen Worten.
+- **Echte Objektfotos nur mit Erlaubnis (Entscheidung Wladi, 28.12.2026):** Fotos aus Exposés
+  dürfen genutzt werden, **wenn der Makler/Verkäufer schriftlich zugestimmt hat** (E-Mail oder DM
+  reicht). Zustimmungen stehen in `data/makler.json` (`"erlaubnis": true`, `"seit"`, `"nachweis"`,
+  `"credit"`). Ohne Eintrag dort: kein Exposé-Foto, auch nicht „verändert“. Anfragetext für Makler:
+  `docs/makler-anfrage.md` (Wladi verschickt ihn selbst).
+  - Objekte von Maklern mit Erlaubnis bevorzugen; sie bekommen eine **eigene Folie mit Foto**:
+    in post.json pro Folie `"bild"` (Datei unter `public/social/fotos/makler-<name>-<objekt>.jpg`,
+    max. ~2000 px), `"bildCredit": "Foto: <Makler>"` und 1 Objekt (Titel + 2 Stichpunkte).
+    Objekte ohne Erlaubnis kommen wie bisher zu zweit auf eine Textfolie. Insgesamt max. 4 Folien.
+  - Bild ansehen: keine Personen, keine Kennzeichen, keine Hausnummern/Straßenschilder erkennbar
+    (sonst anderes Exposé-Foto oder Ausschnitt per `bildPosition`).
+  - posted.json: beim Objekt `"foto": {"datei", "credit", "quelle": "<Exposé-URL>"}`.
+  - Neue Makler aus dem Lauf in `data/makler.json` mit `"erlaubnis": false` ergänzen (Name, Webseite
+    aus dem Inserat, keine Privatverkäufer), damit Wladi weiß, wen er anschreiben kann.
 - **Folien (max. 4):** z. B. nach Stadt oder Preisklasse („Unter 250.000 €“, „Häuser“,
   „Mit Rheinblick“) – je 2 Objekte als Stichpunkt: „3-Zi.-Wohnung, 78 m² · Neuwied-Heddesdorf ·
   219.000 €“ plus kurz das Besondere („Balkon · Baujahr 1995 · provisionsfrei“).

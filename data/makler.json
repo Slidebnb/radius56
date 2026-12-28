@@ -1,0 +1,59 @@
+{
+  "hinweis": "Makler für 'Immos der Woche'. Exposé-Fotos nur bei erlaubnis=true (schriftliche Zustimmung). Keine Privatverkäufer eintragen.",
+  "makler": [
+    {
+      "name": "VON POLL IMMOBILIEN Koblenz",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/3-zkb-in-altbauvilla-in-top-lage/3493851527-196-5420"
+    },
+    {
+      "name": "IMMOTAS GmbH & Co. KG",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-im-souterrain-mit-terrasse-garten-und-garage-auf-der-horchheimer-hoehe/3539833796-196-5423"
+    },
+    {
+      "name": "Scherf Profi Immobilien Service GmbH",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/attraktive-maisonette-mit-grossem-balkon-blick-ueber-die-stadt-im-kfw-40-energiesparhaus-stadtmitte/3531415027-196-5425"
+    },
+    {
+      "name": "SL Immobilien GmbH & Co. KG",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/provisionsfreie-sehr-moderne-eigentumswohnung-mit-traumhaftem-rheinblick/3444330905-196-5037"
+    },
+    {
+      "name": "IFA Gesellschaft für Immobilien mbH & Co. KG",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-balkon-im-quartier-rheinblick/2798237320-196-5412"
+    },
+    {
+      "name": "Immobilienteam Pees IVD",
+      "gesehen": "2026-12-26",
+      "erlaubnis": false,
+      "seit": null,
+      "nachweis": null,
+      "credit": null,
+      "inseratBeispiel": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-mit-charme-und-viel-raum-zur-entfaltung-in-andernach-miesenheim-/3350292487-208-4944"
+    }
+  ]
+}

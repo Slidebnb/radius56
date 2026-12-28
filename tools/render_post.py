@@ -21,7 +21,9 @@ post.json:
   "quelle": "Polizeipräsidium Koblenz",   # steht unten auf der letzten Wisch-Folie
   "slides": [                 # nur Feed: 2-3 Wisch-Folien mit den Details (Karussell)
     {"titel": "Was ist passiert?", "punkte": ["…", "…", "…"]},
-    {"titel": "Was heißt das für euch?", "text": "…"}
+    {"titel": "Was heißt das für euch?", "text": "…"},
+    {"titel": "…", "punkte": ["…"], "bild": "public/social/fotos/…jpg",   # optional: Foto oben auf der Folie
+     "bildCredit": "Foto: …"}     # Pflicht bei Folienfoto
   ]
 }
 
@@ -145,8 +147,22 @@ def render_slides(data, page, tmp):
             inhalt = f"<p>{html.escape(sl.get('text', ''))}</p>"
         letzte = i == gesamt
         footer = (f"Quelle: {data['quelle']}" if data.get("quelle") else "") if letzte else "Weiter wischen →"
+        foto_html, post_class = "", ""
+        if sl.get("bild"):
+            # Objektfoto (z. B. Exposé-Foto) NUR mit schriftlicher Erlaubnis, siehe docs/AUTOMATION.md
+            sbild = (ROOT / sl["bild"]).resolve()
+            if not sbild.exists():
+                sys.exit(f"Folienbild nicht gefunden: {sbild}")
+            if not sl.get("bildCredit"):
+                sys.exit(f"Folie {i}: bildCredit fehlt (Pflicht, wenn ein Foto genutzt wird)")
+            foto_html = (f'<div class="foto" style="background-image:url(\'{sbild.as_uri()}\');'
+                         f'background-position:{sl.get("bildPosition", "center")}">'
+                         f'<div class="cr">{html.escape(sl["bildCredit"])}</div></div>')
+            post_class = "mitfoto"
         werte = {
             "FONT_DIR": (ROOT / "node_modules" / "@fontsource" / "archivo" / "files").as_uri(),
+            "FOTO_HTML": foto_html,
+            "POST_CLASS": post_class,
             "BG": FARBEN.get(farbe, FARBEN["navy"]),
             "FARBE": farbe,
             "PUNKT": "#C2410C" if farbe == "orange" else "#F97316",
