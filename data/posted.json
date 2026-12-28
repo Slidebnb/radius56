@@ -6946,7 +6946,7 @@
         "https://servicebetrieb.koblenz.de/abfallwirtschaft/wertstoffhof/",
         "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261222-nachverlegung-der-leerung-der-restmuelltonnen-in-den-freitags-revieren-wegen-neujahr/"
       ],
-      "postedAt": "2026-12-28T06:40+01:00",
+      "postedAt": "2026-12-28T06:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-28-koblenz-wertstoffhof-schliesstage-jahreswechsel.png",
@@ -6960,6 +6960,10 @@
         "urheber": "ManuelB701",
         "lizenz": "CC0",
         "url": "https://commons.wikimedia.org/wiki/File:Wertstoffhof_von_Laubenheim_am_Rhein.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b31f0b3ff2c8162dab70851",
+        "story": "6b31f0bd65381f754b8a05e0"
       }
     }
   ],
