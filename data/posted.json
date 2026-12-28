@@ -6991,6 +6991,30 @@
         "feed": "6b32387d1ba997d5163fe5e3",
         "story": "6b323888566862e1b5c09009"
       }
+    },
+    {
+      "id": "neuwied-kein-boellerverbot-silvester-2026",
+      "quelle": "Stadt Neuwied / OB Jan Einig (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179978-neuwied-verzichtet-auf-eigenes-boellerverbot--einig-ruft-zu-ruecksicht-auf",
+      "urls": [
+        "https://antenne-koblenz.de/kein-boellerverbot-in-neuwied-ruecksicht-statt-verbot-zum-jahreswechsel/"
+      ],
+      "postedAt": "2026-12-28T14:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-28-neuwied-kein-boellerverbot-silvester.png",
+        "public/social/2026-12-28-neuwied-kein-boellerverbot-silvester-2.png",
+        "public/social/2026-12-28-neuwied-kein-boellerverbot-silvester-3.png",
+        "public/social/2026-12-28-neuwied-kein-boellerverbot-silvester-4.png",
+        "public/social/2026-12-28-neuwied-kein-boellerverbot-silvester-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -7026,6 +7050,6 @@
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 2
+    "2026-12-28": 3
   }
 }
