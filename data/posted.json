@@ -7014,7 +7014,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b326129d281bb90e86293ed",
+        "story": "6b32613a08f19e7bb3fcfbe9"
+      }
     }
   ],
   "feedCount": {
