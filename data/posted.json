@@ -7043,6 +7043,26 @@
         "feed": "6b329909b3ada3398671526a",
         "story": "6b329915342c77b8813caf1a"
       }
+    },
+    {
+      "id": "neuwied-freizeitplaner-2027-online-2027-01-04",
+      "quelle": "Jugendämter Stadt und Kreis Neuwied (via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/179970-freizeitplaner-fuer-stadt-und-kreis-neuwied-geht-am-4--januar-2027-online",
+      "postedAt": "2026-12-28T20:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-28-neuwied-freizeitplaner-2027.png",
+        "public/social/2026-12-28-neuwied-freizeitplaner-2027-2.png",
+        "public/social/2026-12-28-neuwied-freizeitplaner-2027-3.png",
+        "public/social/2026-12-28-neuwied-freizeitplaner-2027-4.png",
+        "public/social/2026-12-28-neuwied-freizeitplaner-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/neuwied-schloss-park.jpg",
+        "urheber": "Thomas Hummel",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuwied_34.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7078,6 +7098,6 @@
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 4
+    "2026-12-28": 5
   }
 }
