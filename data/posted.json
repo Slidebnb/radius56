@@ -7067,6 +7067,31 @@
         "feed": "6b32b6da61da62bb5d29529f",
         "story": "6b32b6e526472f34b87a4050"
       }
+    },
+    {
+      "id": "silvester-feiern-neuwied-koblenz-2026-12-31",
+      "quelle": "Veranstalter-Angaben (via meinestadt.de), Kath. Kirchengemeinde St. Matthias (via Antenne Koblenz), Stadt Koblenz",
+      "url": "https://veranstaltungen.meinestadt.de/koblenz/partys-feiern/alle",
+      "urls": [
+        "https://veranstaltungen.meinestadt.de/neuwied",
+        "https://antenne-koblenz.de/halbe-stunde-orgel-zum-jahreswechsel-mitternachtslaeuten-in-neuwied-am-rhein/",
+        "https://www.koblenz.de/"
+      ],
+      "postedAt": "2026-12-29T11:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-29-silvester-feiern-neuwied-koblenz.png",
+        "public/social/2026-12-29-silvester-feiern-neuwied-koblenz-2.png",
+        "public/social/2026-12-29-silvester-feiern-neuwied-koblenz-3.png",
+        "public/social/2026-12-29-silvester-feiern-neuwied-koblenz-4.png",
+        "public/social/2026-12-29-silvester-feiern-neuwied-koblenz-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      }
     }
   ],
   "feedCount": {
@@ -7102,6 +7127,7 @@
     "2026-12-25": 1,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 5
+    "2026-12-28": 5,
+    "2026-12-29": 1
   }
 }
