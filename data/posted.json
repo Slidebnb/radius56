@@ -7096,6 +7096,30 @@
         "feed": "6b33886e13c76ae062397372",
         "story": "6b3388797ea0379e2233f9b4"
       }
+    },
+    {
+      "id": "koblenz-sperrungen-januar-2027-ruesternallee-schiesserweg-carl-spaeter",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261229-einschraenkungen-durch-arbeiten-an-gasleitungen-in-der-ruesternallee/",
+      "urls": [
+        "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261229-temporaere-vollsperrung-zwischen-carl-spaeter-strasse-und-otto-schoenhagen-strasse/",
+        "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261223-sperrung-im-schiesserweg/"
+      ],
+      "postedAt": "2026-12-29T14:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-29-koblenz-baustellen-januar-2027.png",
+        "public/social/2026-12-29-koblenz-baustellen-januar-2027-2.png",
+        "public/social/2026-12-29-koblenz-baustellen-januar-2027-3.png",
+        "public/social/2026-12-29-koblenz-baustellen-januar-2027-4.png",
+        "public/social/2026-12-29-koblenz-baustellen-januar-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-karthause-wohnsiedlung.jpg",
+        "urheber": "GDelhey",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wohnsiedlung_Koblenz_Karthause.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -7132,6 +7156,6 @@
     "2026-12-26": 3,
     "2026-12-27": 2,
     "2026-12-28": 5,
-    "2026-12-29": 1
+    "2026-12-29": 2
   }
 }
