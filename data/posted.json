@@ -7229,6 +7229,27 @@
         "feed": "6b34f392066df54c82787b92",
         "story": "6b34f39d897ea29066797783"
       }
+    },
+    {
+      "id": "koblenz-charlottenstrasse-gulisastrasse-sperrungen-2027-01",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261230-sondierungsarbeiten-erfordern-halbseitige-sperrung-in-der-charlottenstrasse/",
+      "url2": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261230-naechster-bauabschnitt-in-der-gulisastrasse-steht-an/",
+      "postedAt": "2026-12-30T13:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar.png",
+        "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar-2.png",
+        "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar-3.png",
+        "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar-4.png",
+        "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/festung-ehrenbreitstein-koblenz.jpg",
+        "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7266,6 +7287,6 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 2
+    "2026-12-30": 3
   }
 }
