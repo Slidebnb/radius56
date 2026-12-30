@@ -7254,6 +7254,26 @@
         "feed": "6b34f5f8efeef029ca06e94e",
         "story": "6b34f602066df54c8279d3b6"
       }
+    },
+    {
+      "id": "neuwied-sportfoerderung-richtlinie-2027-2026-12-30",
+      "quelle": "Stadt Neuwied (Pressemitteilung via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/180031-neuwied-foerdert-sportvereine-ab-2027-mit-neuem-zuschussmodell",
+      "postedAt": "2026-12-30T15:19+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-neuwied-sportfoerderung-2027.png",
+        "public/social/2026-12-30-neuwied-sportfoerderung-2027-2.png",
+        "public/social/2026-12-30-neuwied-sportfoerderung-2027-3.png",
+        "public/social/2026-12-30-neuwied-sportfoerderung-2027-4.png",
+        "public/social/2026-12-30-neuwied-sportfoerderung-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/schwimmbecken-startblock.jpg",
+        "urheber": "Markus Spiske",
+        "lizenz": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pool_starting_block_line_8.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7291,6 +7311,6 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 3
+    "2026-12-30": 4
   }
 }
