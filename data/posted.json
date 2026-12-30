@@ -7235,7 +7235,7 @@
       "quelle": "Stadt Koblenz",
       "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261230-sondierungsarbeiten-erfordern-halbseitige-sperrung-in-der-charlottenstrasse/",
       "url2": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261230-naechster-bauabschnitt-in-der-gulisastrasse-steht-an/",
-      "postedAt": "2026-12-30T13:40+01:00",
+      "postedAt": "2026-12-30T13:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-30-koblenz-baustellen-ehrenbreitstein-guels-januar.png",
@@ -7249,6 +7249,10 @@
         "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:20130826_Festung_Ehrenbreitstein_02.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b34f5f8efeef029ca06e94e",
+        "story": "6b34f602066df54c8279d3b6"
       }
     }
   ],
