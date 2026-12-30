@@ -7303,6 +7303,25 @@
         "feed": "6b354a53066df54c82a37598",
         "story": "6b354a5f066df54c82a37ace"
       }
+    },
+    {
+      "id": "koblenz-tonnen-rhythmus-bio-rest-2027",
+      "quelle": "Kommunaler Servicebetrieb Koblenz",
+      "url": "https://servicebetrieb.koblenz.de/abfallwirtschaft/neues-fuer/neues-fuer-2027/",
+      "postedAt": "2026-12-30T20:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-koblenz-tonnen-rhythmus-2027.png",
+        "public/social/2026-12-30-koblenz-tonnen-rhythmus-2027-2.png",
+        "public/social/2026-12-30-koblenz-tonnen-rhythmus-2027-3.png",
+        "public/social/2026-12-30-koblenz-tonnen-rhythmus-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/muelltonnen-papier-bio-rest.jpg",
+        "urheber": "HAL-Guandu",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7340,6 +7359,6 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 5
+    "2026-12-30": 6
   }
 }
