@@ -7124,6 +7124,25 @@
         "feed": "6b33b2abee76f8b08ef35dca",
         "story": "6b33b2b583506ddaddbc197e"
       }
+    },
+    {
+      "id": "neuwied-feldkirchen-lohmann-neue-halle-2026-12-29",
+      "quelle": "Lohmann (Pressemitteilung via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/180016-lohmann-baut-neue-halle-am-stammsitz-in-neuwied-feldkirchen",
+      "postedAt": "2026-12-30T10:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-neuwied-lohmann-neue-halle-feldkirchen.png",
+        "public/social/2026-12-30-neuwied-lohmann-neue-halle-feldkirchen-2.png",
+        "public/social/2026-12-30-neuwied-lohmann-neue-halle-feldkirchen-3.png",
+        "public/social/2026-12-30-neuwied-lohmann-neue-halle-feldkirchen-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/lagerhalle-palettenregal.jpg",
+        "urheber": "BBCLCD",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vidmar_Pallet_Racking_1.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7160,6 +7179,7 @@
     "2026-12-26": 3,
     "2026-12-27": 2,
     "2026-12-28": 5,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2026-12-30": 1
   }
 }
