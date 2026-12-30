@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-23",
-  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de. Fokus ab 16.12.2026: nur Stellen in Neuwied, Koblenz, Andernach, Bendorf (AUTOMATION.md „Fokus“). Stand 23.12.2026: ausbildung.de-Städteseiten (/staedte/<stadt>/handwerk/ u. ä.) liefern aktuelle Einzel-URLs; jobijoba-Ortslabel 'Koblenz' oft falsch (Anzeigentext prüfen); awo-jobs-Altanzeigen oft 'Stellen-ID ist leer'; caritas-koblenz.de ROBOTS_UNREACHABLE.",
+  "stand": "2026-12-30",
+  "hinweis": "Betriebsliste für „Jobs der Woche“ (Mittwoch). Wird bei jedem Jobs-Lauf ergänzt (Ziel: Gastro, Handwerk, Handel ausbauen). abruf: lesbar = Seite direkt abrufbar; nur Suche = per WebSearch abdecken. Abruf-Tipp (09.12.2026): Direkte Karriere-URLs aus dieser Datei sind für WebFetch gesperrt (PROVENANCE_REQUIRED) – erst per WebSearch finden, dann die Treffer-URL lesen. Gut lesbar: ausbildung.de (Einzelanzeigen + /staedte/neuwied/), awo-jobs.de, jobijoba.de; nicht lesbar: hogapage, praktischkommune, join.com, kimeta, meist arbeitsagentur.de. Fokus ab 16.12.2026: nur Stellen in Neuwied, Koblenz, Andernach, Bendorf (AUTOMATION.md „Fokus“). Stand 23.12.2026: ausbildung.de-Städteseiten (/staedte/<stadt>/handwerk/ u. ä.) liefern aktuelle Einzel-URLs; jobijoba-Ortslabel 'Koblenz' oft falsch (Anzeigentext prüfen); awo-jobs-Altanzeigen oft 'Stellen-ID ist leer'; caritas-koblenz.de ROBOTS_UNREACHABLE. Stand 30.12.2026: stepstone.de-Suchseiten (/jobs/teilzeit/in-neuwied, /jobs/quereinsteiger/in-koblenz) lesbar, Einzelanzeigen dort PROVENANCE_REQUIRED; hogapage-Koblenz zeigt viel Zeitarbeit (BUHL, STUDENTpartout); medi-karriere Stiftshospital Andernach 0 Stellen.",
   "betriebe": [
     {
       "name": "Lohmann GmbH & Co. KG",
@@ -601,6 +601,36 @@
       "karriereUrl": "https://www.ausbildung.de/stellen/ausbildung-land-und-baumaschinenmechatroniker-m-w-d-2024-bei-beutlhauser-holding-gmbh-in-andernach-900e5dbe-b4d0-4830-9bfd-b92f1513f7c5/",
       "abruf": "lesbar",
       "hinweis": "Land-/Baumaschinenmechatroniker, Kaufleute Groß- und Außenhandel; über ausbildung.de"
+    },
+    {
+      "name": "Weisgerber GmbH (CELSEO)",
+      "ort": "Koblenz",
+      "gebiet": "Koblenz",
+      "branche": "Handwerk",
+      "website": "",
+      "karriereUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-anlagenmechaniker-fuer-sanitaer-heizungs-und-klimatechnik-m-w-d-bei-celseo-in-koblenz-7b01b768-679e-417f-87ed-a86173589766/",
+      "abruf": "lesbar",
+      "hinweis": "SHK-Fachbetrieb; Ausbildung Anlagenmechaniker SHK über ausbildung.de"
+    },
+    {
+      "name": "Scheffel Backwaren GmbH",
+      "ort": "Neuwied-Engers / Andernach",
+      "gebiet": "Kreis Neuwied / Mayen-Koblenz",
+      "branche": "Handel",
+      "website": "",
+      "karriereUrl": "https://www.stepstone.de/jobs/teilzeit/in-neuwied",
+      "abruf": "nur Suche",
+      "hinweis": "Bäckerei-Filialen; Verkäufer Voll-/Teilzeit, viele Filialen außerhalb der 4 Städte (Vallendar, Rengsdorf …) – nur Engers/Andernach nehmen; StepStone-Suchseite lesbar"
+    },
+    {
+      "name": "Porta Gaststätten (porta-Unternehmensgruppe)",
+      "ort": "Neuwied",
+      "gebiet": "Kreis Neuwied",
+      "branche": "Gastro/Hotel",
+      "website": "",
+      "karriereUrl": "https://www.ausbildung.de/stellen/ausbildung-zur-fachkraft-fuer-gastronomie-2027-w-m-d-2-jaehrig-bei-porta-unternehmensgruppe-in-neuwied-ea4509a6-12ef-49c4-abff-17f9c8c89831/",
+      "abruf": "lesbar",
+      "hinweis": "Restaurant im Möbelhaus; Ausbildung Fachkraft für Gastronomie, auch Verkäufer/Lager/Büro über ausbildung.de"
     }
   ],
   "sammelseiten": [

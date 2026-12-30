@@ -7147,6 +7147,84 @@
         "feed": "6b34cbfe57756705bfb1178a",
         "story": "6b34cc08ea7c68aecb0c2189"
       }
+    },
+    {
+      "id": "jobs-der-woche-2026-w53",
+      "quelle": "Karriereseiten der Betriebe (via ausbildung.de, stepstone.de, jobijoba.de)",
+      "url": [
+        "https://www.stepstone.de/jobs/teilzeit/in-neuwied",
+        "https://www.stepstone.de/jobs/quereinsteiger/in-koblenz",
+        "https://www.jobijoba.de/detailanzeige/9/6b190f4477f3e4a56bdf9b3dc014fefd",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-anlagenmechaniker-fuer-sanitaer-heizungs-und-klimatechnik-m-w-d-bei-celseo-in-koblenz-7b01b768-679e-417f-87ed-a86173589766/",
+        "https://www.ausbildung.de/stellen/ausbildung-zur-fachkraft-fuer-gastronomie-2027-w-m-d-2-jaehrig-bei-porta-unternehmensgruppe-in-neuwied-ea4509a6-12ef-49c4-abff-17f9c8c89831/",
+        "https://www.ausbildung.de/stellen/ausbildung-zum-elektroniker-m-w-d-fuer-betriebstechnik-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-31e8a9e2-71f7-4960-b8e0-e4f1a086502c/"
+      ],
+      "postedAt": "2026-12-30T13:30+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-jobs-der-woche-w53.png",
+        "public/social/2026-12-30-jobs-der-woche-w53-2.png",
+        "public/social/2026-12-30-jobs-der-woche-w53-3.png",
+        "public/social/2026-12-30-jobs-der-woche-w53-4.png",
+        "public/social/2026-12-30-jobs-der-woche-w53-5.png",
+        "public/social/2026-12-30-jobs-der-woche-w53-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/loetpistole-werkzeug.jpg",
+        "urheber": "VANOCE2022",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:TRAFOPAJKA_20260102_142243.jpg"
+      },
+      "stellen": [
+        {
+          "betrieb": "Scheffel Backwaren GmbH",
+          "titel": "Verkäufer (m/w/d) Bäckerei – Engers & Andernach",
+          "ort": "Neuwied-Engers / Andernach",
+          "url": "https://www.stepstone.de/stellenangebote--Verkaeufer-m-w-d-Baeckerei-Engers-Andernach-56566-Neuwied-Scheffel-Backwaren-GmbH--14777167-inline.html"
+        },
+        {
+          "betrieb": "Motel One Koblenz",
+          "titel": "Barmitarbeiter (m/w/d)",
+          "ort": "Koblenz",
+          "url": "https://www.jobijoba.de/detailanzeige/9/6b190f4477f3e4a56bdf9b3dc014fefd"
+        },
+        {
+          "betrieb": "Weisgerber GmbH (CELSEO)",
+          "titel": "Ausbildung Anlagenmechaniker SHK (m/w/d) 2027",
+          "ort": "Koblenz",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-anlagenmechaniker-fuer-sanitaer-heizungs-und-klimatechnik-m-w-d-bei-celseo-in-koblenz-7b01b768-679e-417f-87ed-a86173589766/"
+        },
+        {
+          "betrieb": "Schindler Deutschland AG & Co. KG",
+          "titel": "Elektriker / Mechatroniker / Energieelektroniker als Monteur (m/w/d)",
+          "ort": "Koblenz",
+          "url": "https://www.stepstone.de/stellenangebote--Elektriker-Mechatroniker-Energieelektroniker-m-w-d-als-Monteurin-im-Grossraum-Koblenz-Koblenz-Ernst-Sachs-Strasse-6-Schindler-Deutschland-AG-Co-KG--14866157-inline.html"
+        },
+        {
+          "betrieb": "Johanniter-Unfall-Hilfe e.V.",
+          "titel": "Integrationshilfe (w/m/d)",
+          "ort": "Koblenz",
+          "url": "https://www.stepstone.de/stellenangebote--Integrationshilfe-w-m-d-Koblenz-Johanniter-Unfall-Hilfe-e-V--14859284-inline.html"
+        },
+        {
+          "betrieb": "Adler Modemärkte GmbH",
+          "titel": "Verkäufer / Kassierer (m/w/d) Teilzeit",
+          "ort": "Koblenz",
+          "url": "https://www.stepstone.de/stellenangebote--Verkaeufer-Kassierer-m-w-d-Teilzeit-Koblenz-Adler-Modemaerkte-GmbH--14833479-inline.html"
+        },
+        {
+          "betrieb": "porta-Unternehmensgruppe (Porta Gaststätten Neuwied)",
+          "titel": "Ausbildung Fachkraft für Gastronomie 2027 (w/m/d)",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zur-fachkraft-fuer-gastronomie-2027-w-m-d-2-jaehrig-bei-porta-unternehmensgruppe-in-neuwied-ea4509a6-12ef-49c4-abff-17f9c8c89831/"
+        },
+        {
+          "betrieb": "Lohmann & Rauscher GmbH & Co. KG",
+          "titel": "Ausbildung Elektroniker für Betriebstechnik (m/w/d) 2027",
+          "ort": "Neuwied",
+          "url": "https://www.ausbildung.de/stellen/ausbildung-zum-elektroniker-m-w-d-fuer-betriebstechnik-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-31e8a9e2-71f7-4960-b8e0-e4f1a086502c/"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -7184,6 +7262,6 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 2
   }
 }
