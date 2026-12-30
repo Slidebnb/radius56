@@ -7308,7 +7308,7 @@
       "id": "koblenz-tonnen-rhythmus-bio-rest-2027",
       "quelle": "Kommunaler Servicebetrieb Koblenz",
       "url": "https://servicebetrieb.koblenz.de/abfallwirtschaft/neues-fuer/neues-fuer-2027/",
-      "postedAt": "2026-12-30T20:35+01:00",
+      "postedAt": "2026-12-30T20:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2026-12-30-koblenz-tonnen-rhythmus-2027.png",
@@ -7321,6 +7321,10 @@
         "urheber": "HAL-Guandu",
         "lizenz": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:3MuelltonnenDeutschland.jpg"
+      },
+      "bufferIds": {
+        "feed": "6b3558980ddb17bb3e0789ca",
+        "story": "6b3558a32d966fc1e3c7aba0"
       }
     }
   ],
