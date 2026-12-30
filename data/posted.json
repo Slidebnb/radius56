@@ -7224,7 +7224,11 @@
           "ort": "Neuwied",
           "url": "https://www.ausbildung.de/stellen/ausbildung-zum-elektroniker-m-w-d-fuer-betriebstechnik-bei-lohmann-rauscher-gmbh-co-kg-in-neuwied-31e8a9e2-71f7-4960-b8e0-e4f1a086502c/"
         }
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b34f392066df54c82787b92",
+        "story": "6b34f39d897ea29066797783"
+      }
     }
   ],
   "feedCount": {
