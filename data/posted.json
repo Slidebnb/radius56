@@ -7278,6 +7278,27 @@
         "feed": "6b35132f1ce30ac4b7eeb9d7",
         "story": "6b35133abb0f54f22d5419b1"
       }
+    },
+    {
+      "id": "neuwied-marienhaus-unfallchirurgen-feuerwerk-tipps-2026-12-30",
+      "quelle": "Marienhaus Klinikum Neuwied-Waldbreitbach (Pressemitteilung via NR-Kurier)",
+      "url": "https://www.nr-kurier.de/artikel/180040-silvesterfeuerwerk--neuwieder-unfallchirurgen-warnen-vor-verletzungen",
+      "postedAt": "2026-12-30T19:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-30-neuwied-unfallchirurgen-feuerwerk-tipps.png",
+        "public/social/2026-12-30-neuwied-unfallchirurgen-feuerwerk-tipps-2.png",
+        "public/social/2026-12-30-neuwied-unfallchirurgen-feuerwerk-tipps-3.png",
+        "public/social/2026-12-30-neuwied-unfallchirurgen-feuerwerk-tipps-4.png",
+        "public/social/2026-12-30-neuwied-unfallchirurgen-feuerwerk-tipps-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -7315,6 +7336,6 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 4
+    "2026-12-30": 5
   }
 }
