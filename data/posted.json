@@ -7355,6 +7355,26 @@
         "feed": "6b35f3525871fb99d5b43b3d",
         "story": "6b35f35c5871fb99d5b43f48"
       }
+    },
+    {
+      "id": "koblenz-biber-rueckkehr-baumschutz-2026-12-30",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261230-stadt-reagiert-auf-rueckkehr-des-bibers/",
+      "postedAt": "2026-12-31T14:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-31-koblenz-biber-zurueck.png",
+        "public/social/2026-12-31-koblenz-biber-zurueck-2.png",
+        "public/social/2026-12-31-koblenz-biber-zurueck-3.png",
+        "public/social/2026-12-31-koblenz-biber-zurueck-4.png",
+        "public/social/2026-12-31-koblenz-biber-zurueck-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/biber-nagespuren-baum-ufer.jpg",
+        "urheber": "Peter Cooper Jr.",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Claire_Birtz_Wildlife_Sanctuary,_tree_that_beavers_have_gnawed_on_by_Morse_Pond_2025-11-08.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7393,6 +7413,6 @@
     "2026-12-28": 5,
     "2026-12-29": 2,
     "2026-12-30": 6,
-    "2026-12-31": 1
+    "2026-12-31": 2
   }
 }
