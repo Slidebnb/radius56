@@ -7326,6 +7326,31 @@
         "feed": "6b3558980ddb17bb3e0789ca",
         "story": "6b3558a32d966fc1e3c7aba0"
       }
+    },
+    {
+      "id": "koveb-vrm-preise-ab-2027-01-01",
+      "quelle": "Koblenzer Verkehrsbetriebe (koveb)",
+      "url": [
+        "https://www.koveb.de/verkehrs-infos/neuer-fahrplan-der-koveb/",
+        "https://www.koveb.de/tickets-tarife/",
+        "https://www.koveb.de/tickets-tarife/2027-tarifuebersicht.pdf"
+      ],
+      "postedAt": "2026-12-31T07:50+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2026-12-31-koblenz-bus-preise-2027.png",
+        "public/social/2026-12-31-koblenz-bus-preise-2027-2.png",
+        "public/social/2026-12-31-koblenz-bus-preise-2027-3.png",
+        "public/social/2026-12-31-koblenz-bus-preise-2027-4.png",
+        "public/social/2026-12-31-koblenz-bus-preise-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-bushaltestelle-winter.jpg",
+        "urheber": "Symbolbild (KI, Higgsfield)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
     }
   ],
   "feedCount": {
@@ -7363,6 +7388,7 @@
     "2026-12-27": 2,
     "2026-12-28": 5,
     "2026-12-29": 2,
-    "2026-12-30": 6
+    "2026-12-30": 6,
+    "2026-12-31": 1
   }
 }
