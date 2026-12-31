@@ -7350,7 +7350,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "bufferIds": {
+        "feed": "6b35f3525871fb99d5b43b3d",
+        "story": "6b35f35c5871fb99d5b43f48"
+      }
     }
   ],
   "feedCount": {
