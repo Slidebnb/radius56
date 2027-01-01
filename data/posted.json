@@ -7392,7 +7392,7 @@
         "https://www.eventfinder.de/veranstaltungen-andernach.php",
         "https://www.romantischer-rhein.de/en/a-ice-house"
       ],
-      "postedAt": "2027-01-01T06:40+01:00",
+      "postedAt": "2027-01-01T06:16+01:00",
       "format": "feed+story",
       "bilder": [
         "public/social/2027-01-02-dein-wochenende-11-tipps.png",
@@ -7407,7 +7407,13 @@
         "urheber": "Holger Weinandt",
         "lizenz": "CC BY-SA 3.0 de",
         "url": "https://commons.wikimedia.org/wiki/File:Rhein-Mosel-Halle_02_Koblenz_2013.jpg"
-      }
+      },
+      "bufferIds": {
+        "feed": "6b3736a55871fb99d53dc6e4",
+        "story": "6b3736b11ce30ac4b7da1b6c"
+      },
+      "instagram": "https://www.instagram.com/p/DhpB-XigFyN/",
+      "pinErinnerung": "2027-01-01T06:19+01:00"
     }
   ],
   "feedCount": {
