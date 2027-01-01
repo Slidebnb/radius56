@@ -7434,7 +7434,11 @@
         "lizenz": "KI-generiert",
         "url": ""
       },
-      "ki": true
+      "ki": true,
+      "buffer": {
+        "feed": "6b3744db85d68a419c0c7d1e",
+        "story": "6b3744e5bb0f54f22d460e88"
+      }
     },
     {
       "id": "pdnr-6418757-neuwied-boellerwurf-sandkauler-weg-2027-01-01",
