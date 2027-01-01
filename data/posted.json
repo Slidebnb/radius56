@@ -7474,6 +7474,26 @@
         "feed": "6b377cb857624d7ef7ac0184",
         "story": "6b377cc31ce30ac4b7f4fc27"
       }
+    },
+    {
+      "id": "koblenz-mietspiegel-2027-2028-ab-2027-01-01",
+      "quelle": "Stadt Koblenz",
+      "url": "https://www.koblenz.de/rathaus/verwaltung/pressemeldungen/261221-neuer-mietspiegel-fuer-koblenz-ab-januar-erhaeltlich/",
+      "postedAt": "2027-01-01T13:25+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-01-koblenz-mietspiegel-2027.png",
+        "public/social/2027-01-01-koblenz-mietspiegel-2027-2.png",
+        "public/social/2027-01-01-koblenz-mietspiegel-2027-3.png",
+        "public/social/2027-01-01-koblenz-mietspiegel-2027-4.png",
+        "public/social/2027-01-01-koblenz-mietspiegel-2027-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/koblenz-karthause-wohnsiedlung.jpg",
+        "urheber": "GDelhey",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wohnsiedlung_Koblenz_Karthause.JPG"
+      }
     }
   ],
   "feedCount": {
@@ -7513,6 +7533,6 @@
     "2026-12-29": 2,
     "2026-12-30": 6,
     "2026-12-31": 2,
-    "2027-01-01": 3
+    "2027-01-01": 4
   }
 }
