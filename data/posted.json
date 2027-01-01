@@ -7414,6 +7414,35 @@
       },
       "instagram": "https://www.instagram.com/p/DhpB-XigFyN/",
       "pinErinnerung": "2027-01-01T06:19+01:00"
+    },
+    {
+      "id": "pdko-6418769-koblenz-silvester-bilanz-2027",
+      "quelle": "Polizeidirektion Koblenz; Polizeidirektion Neuwied (pm 6418757)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117712/6418769",
+      "postedAt": "2027-01-01T07:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-01-koblenz-silvester-bilanz.png",
+        "public/social/2027-01-01-koblenz-silvester-bilanz-2.png",
+        "public/social/2027-01-01-koblenz-silvester-bilanz-3.png",
+        "public/social/2027-01-01-koblenz-silvester-bilanz-4.png",
+        "public/social/2027-01-01-koblenz-silvester-bilanz-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/ki-silvester-feuerwerk-fluss.jpg",
+        "urheber": "Higgsfield (KI-Symbolbild)",
+        "lizenz": "KI-generiert",
+        "url": ""
+      },
+      "ki": true
+    },
+    {
+      "id": "pdnr-6418757-neuwied-boellerwurf-sandkauler-weg-2027-01-01",
+      "quelle": "Polizeidirektion Neuwied",
+      "url": "https://www.presseportal.de/blaulicht/pm/117709/6418757",
+      "postedAt": "2027-01-01T07:35+01:00",
+      "format": "feed+story",
+      "hinweis": "als Folie 4 im Beitrag pdko-6418769-koblenz-silvester-bilanz-2027"
     }
   ],
   "feedCount": {
@@ -7453,6 +7482,6 @@
     "2026-12-29": 2,
     "2026-12-30": 6,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 2
   }
 }
