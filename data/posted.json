@@ -7447,6 +7447,29 @@
       "postedAt": "2027-01-01T07:35+01:00",
       "format": "feed+story",
       "hinweis": "als Folie 4 im Beitrag pdko-6418769-koblenz-silvester-bilanz-2027"
+    },
+    {
+      "id": "koblenz-trinkwasser-preis-gaestebeitrag-ab-2027-01-01",
+      "quelle": "Vereinigte Wasserwerke Mittelrhein (via Antenne Koblenz); Stadt Koblenz (Gästebeitrag)",
+      "url": [
+        "https://antenne-koblenz.de/trinkwasser-in-koblenz-lahnstein-und-vallendar-wird-ab-2027-teurer/",
+        "https://www.koblenz.de/rathaus/verwaltung/aemter-und-abteilungen-a-z/kaemmerei-und-steueramt/gaestebeitrag/"
+      ],
+      "postedAt": "2027-01-01T11:35+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-01-koblenz-wasser-gaestebeitrag.png",
+        "public/social/2027-01-01-koblenz-wasser-gaestebeitrag-2.png",
+        "public/social/2027-01-01-koblenz-wasser-gaestebeitrag-3.png",
+        "public/social/2027-01-01-koblenz-wasser-gaestebeitrag-4.png",
+        "public/social/2027-01-01-koblenz-wasser-gaestebeitrag-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/wasserhahn-leitungswasser.jpg",
+        "urheber": "Vien Hoang",
+        "lizenz": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tap-gb0fe5d2cc_1920.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7486,6 +7509,6 @@
     "2026-12-29": 2,
     "2026-12-30": 6,
     "2026-12-31": 2,
-    "2027-01-01": 2
+    "2027-01-01": 3
   }
 }
