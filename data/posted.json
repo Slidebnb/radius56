@@ -7379,6 +7379,35 @@
         "feed": "6b36561e6fcef7f14c8b8cf7",
         "story": "6b3656290ddb17bb3e6ed568"
       }
+    },
+    {
+      "id": "wochenende-2027-01-02-11-tipps",
+      "quelle": "Veranstalter (via regioactive.de, eventfinder.de, romantischer-rhein.de), Stadt Koblenz, Koblenzer Weihnachtsmarkt (bereits gepostet)",
+      "url": "https://www.regioactive.de/events/19496/koblenz/veranstaltungen-party-konzerte",
+      "urls": [
+        "https://www.regioactive.de/events/21583/neuwied/veranstaltungen-party-konzerte",
+        "https://www.regioactive.de/location/koblenz/cafe-hahn-mzNq4TlqSf",
+        "https://www.regioactive.de/location/koblenz/rhein-mosel-halle-JwCKFCNYBW",
+        "https://www.regioactive.de/sonstige/family-day-new-year-special-koblenz-2027-01-01-TWqG58lGtY",
+        "https://www.eventfinder.de/veranstaltungen-andernach.php",
+        "https://www.romantischer-rhein.de/en/a-ice-house"
+      ],
+      "postedAt": "2027-01-01T06:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-02-dein-wochenende-11-tipps.png",
+        "public/social/2027-01-02-dein-wochenende-11-tipps-2.png",
+        "public/social/2027-01-02-dein-wochenende-11-tipps-3.png",
+        "public/social/2027-01-02-dein-wochenende-11-tipps-4.png",
+        "public/social/2027-01-02-dein-wochenende-11-tipps-5.png",
+        "public/social/2027-01-02-dein-wochenende-11-tipps-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/rhein-mosel-halle-koblenz.jpg",
+        "urheber": "Holger Weinandt",
+        "lizenz": "CC BY-SA 3.0 de",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhein-Mosel-Halle_02_Koblenz_2013.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7417,6 +7446,7 @@
     "2026-12-28": 5,
     "2026-12-29": 2,
     "2026-12-30": 6,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
   }
 }
