@@ -7552,6 +7552,83 @@
         "feed": "6b38b2bd7dc5efb273b0c4ad",
         "story": "6b38b2c85491fab3509a73eb"
       }
+    },
+    {
+      "id": "immos-der-woche-2026-w53",
+      "quelle": "Immobilienportale / Makler (via kleinanzeigen.de)",
+      "url": [
+        "https://www.kleinanzeigen.de/s-anzeige/freistehendes-einfamilienhaus-mit-hofflaeche/3609411992-208-5037",
+        "https://www.kleinanzeigen.de/s-anzeige/wieder-zu-haben-platz-fuer-die-familie-in-heddesdorf/3587344334-208-5412",
+        "https://www.kleinanzeigen.de/s-anzeige/frisch-renoviert-in-koblenz-horchheim-jetzt-sind-sie-dran-/3533137543-196-5423",
+        "https://www.kleinanzeigen.de/s-anzeige/charmantes-einfamilienhaus-in-andernach/3463603243-208-4944",
+        "https://www.kleinanzeigen.de/s-anzeige/von-privat-doppelhaus-mit-blick-und-waermepumpe/3612512646-208-5037",
+        "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-neubauwohnung-mit-105-m-in-niederbieber-kfw-40-plus-aufzug-und-wellnessbereich/3609337384-196-5413"
+      ],
+      "postedAt": "2027-01-02T10:03+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-02-immos-der-woche-w53.png",
+        "public/social/2027-01-02-immos-der-woche-w53-2.png",
+        "public/social/2027-01-02-immos-der-woche-w53-3.png",
+        "public/social/2027-01-02-immos-der-woche-w53-4.png",
+        "public/social/2027-01-02-immos-der-woche-w53-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/bendorf-luftbild.jpg",
+        "urheber": "Wolkenkratzer",
+        "lizenz": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bendorf_005.jpg"
+      },
+      "objekte": [
+        {
+          "art": "Einfamilienhaus freistehend",
+          "ort": "Bendorf-Sayn",
+          "flaeche": "136 m²",
+          "zimmer": 7,
+          "preis": 169000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/freistehendes-einfamilienhaus-mit-hofflaeche/3609411992-208-5037"
+        },
+        {
+          "art": "Haus (Altbau)",
+          "ort": "Neuwied-Heddesdorf",
+          "flaeche": "173 m²",
+          "zimmer": 6,
+          "preis": 240000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/wieder-zu-haben-platz-fuer-die-familie-in-heddesdorf/3587344334-208-5412"
+        },
+        {
+          "art": "Eigentumswohnung",
+          "ort": "Koblenz-Horchheim",
+          "flaeche": "102 m²",
+          "zimmer": 4,
+          "preis": 249000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/frisch-renoviert-in-koblenz-horchheim-jetzt-sind-sie-dran-/3533137543-196-5423"
+        },
+        {
+          "art": "Doppelhaushälfte",
+          "ort": "Andernach",
+          "flaeche": "163 m²",
+          "zimmer": 7,
+          "preis": 299000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/charmantes-einfamilienhaus-in-andernach/3463603243-208-4944"
+        },
+        {
+          "art": "Doppelhaus (privat, VB)",
+          "ort": "Bendorf",
+          "flaeche": "165 m²",
+          "zimmer": 6,
+          "preis": 349000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/von-privat-doppelhaus-mit-blick-und-waermepumpe/3612512646-208-5037"
+        },
+        {
+          "art": "Eigentumswohnung (Neubau)",
+          "ort": "Neuwied-Niederbieber",
+          "flaeche": "105 m²",
+          "zimmer": 3,
+          "preis": 439000,
+          "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-neubauwohnung-mit-105-m-in-niederbieber-kfw-40-plus-aufzug-und-wellnessbereich/3609337384-196-5413"
+        }
+      ]
     }
   ],
   "feedCount": {
@@ -7592,6 +7669,6 @@
     "2026-12-30": 6,
     "2026-12-31": 2,
     "2027-01-01": 5,
-    "2027-01-02": 1
+    "2027-01-02": 2
   }
 }
