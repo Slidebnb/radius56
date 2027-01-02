@@ -7628,7 +7628,11 @@
           "preis": 439000,
           "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-neubauwohnung-mit-105-m-in-niederbieber-kfw-40-plus-aufzug-und-wellnessbereich/3609337384-196-5413"
         }
-      ]
+      ],
+      "bufferIds": {
+        "feed": "6b38bd9157624d7ef73add5f",
+        "story": "6b38bd9c57624d7ef73ade2c"
+      }
     }
   ],
   "feedCount": {
