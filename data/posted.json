@@ -7526,6 +7526,28 @@
         "feed": "6b37d2ae4ded4d9c9107bac8",
         "story": "6b37d2b957624d7ef7d40394"
       }
+    },
+    {
+      "id": "andernach-hochstrasse-vollsperrung-2027-01-01-bis-12-10",
+      "quelle": "Mobilitätsatlas Rheinland-Pfalz (via Antenne Koblenz / news.de)",
+      "url": "https://antenne-koblenz.de/hochstrasse-in-andernach-vollsperrung-bis-dezember-2027/",
+      "urls": [
+        "https://www.news.de/auto/860308102/verkehrsmeldung-rp-andernach-mayen-koblenz-zur-verkehrsstoerung-wegen-baustelle-sperrung-von-01-01-2027-bis-10-12-2027-einschraenkungen-im-verkehr-rheinland-pfalz-staugefahr-auf-hochstrasse/1/"
+      ],
+      "postedAt": "2027-01-02T09:40+01:00",
+      "format": "feed+story",
+      "bilder": [
+        "public/social/2027-01-02-andernach-hochstrasse-vollsperrung.png",
+        "public/social/2027-01-02-andernach-hochstrasse-vollsperrung-2.png",
+        "public/social/2027-01-02-andernach-hochstrasse-vollsperrung-3.png",
+        "public/social/2027-01-02-andernach-hochstrasse-vollsperrung-story.png"
+      ],
+      "foto": {
+        "datei": "public/social/fotos/andernach-altstadt-gasse.jpg",
+        "urheber": "Asif Masimov masimovasif.net",
+        "lizenz": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Andernach_Gasse.jpg"
+      }
     }
   ],
   "feedCount": {
@@ -7565,6 +7587,7 @@
     "2026-12-29": 2,
     "2026-12-30": 6,
     "2026-12-31": 2,
-    "2027-01-01": 5
+    "2027-01-01": 5,
+    "2027-01-02": 1
   }
 }
